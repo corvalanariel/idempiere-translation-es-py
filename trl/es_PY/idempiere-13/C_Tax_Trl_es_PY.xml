@@ -30,8 +30,8 @@
   <value column="Description" original="Used when Business Partners are exempt from tax">Utilizado cuando los socios comerciales son exentos de impuestos</value>
   <value column="TaxIndicator" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-2f7e-7559-9185-452d69cdc22e">
-  <value column="Name" original="Standard">Estándar</value>
+ <row trl="N" uuid="01a26d2b-2a82-74da-8107-d6e91301a3ee">
+  <value column="Name" original="Standard">Standard</value>
   <value column="Description" original=""/>
   <value column="TaxIndicator" original=""/>
  </row>

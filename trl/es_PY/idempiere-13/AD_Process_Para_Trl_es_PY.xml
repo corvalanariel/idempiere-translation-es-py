@@ -859,4 +859,25 @@ this field define where request, error,.. occupy.</value>
   <value column="Placeholder" original=""/>
   <value column="Placeholder2" original=""/>
  </row>
+ <row id="200528" trl="N">
+  <value column="Name" original="Delete existing view components">Delete existing view components</value>
+  <value column="Description" original="Delete the existing view components and view columns before creating them from the database. If not selected, the process fails when the table already has view components">Delete the existing view components and view columns before creating them from the database. If not selected, the process fails when the table already has view components</value>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+  <value column="Placeholder2" original=""/>
+ </row>
+ <row id="200529" trl="N">
+  <value column="Name" original="Create Columns from DB">Create Columns from DB</value>
+  <value column="Description" original="Create the view columns as AD_Column in the dictionary">Create the view columns as AD_Column in the dictionary</value>
+  <value column="Help" original="The result is the same as running the Create Columns from DB process manually">The result is the same as running the Create Columns from DB process manually</value>
+  <value column="Placeholder" original=""/>
+  <value column="Placeholder2" original=""/>
+ </row>
+ <row id="200530" trl="N">
+  <value column="Name" original="Remove PostgreSQL casts">Remove PostgreSQL casts</value>
+  <value column="Description" original="Remove the PostgreSQL type casts (::type) so the view definition can be used on Oracle. The process log lists where casts were removed, review them ">Remove the PostgreSQL type casts (::type) so the view definition can be used on Oracle. The process log lists where casts were removed, review them </value>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+  <value column="Placeholder2" original=""/>
+ </row>
 </idempiereTrl>

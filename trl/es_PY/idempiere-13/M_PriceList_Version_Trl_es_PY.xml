@@ -18,7 +18,7 @@
  <row id="200000" trl="Y">
   <value column="Name" original="Import 2003">Importación 2003</value>
  </row>
- <row trl="N" uuid="01a187e1-3018-7618-8c63-e58f56d53c39">
-  <value column="Name" original="29/10/2026">29/10/2026</value>
+ <row trl="N" uuid="01a26d2b-2bd6-7026-b6c4-9299e9a03d24">
+  <value column="Name" original="12/12/2026">12/12/2026</value>
  </row>
 </idempiereTrl>

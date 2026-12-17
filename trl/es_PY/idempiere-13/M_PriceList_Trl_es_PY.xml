@@ -16,7 +16,7 @@
   <value column="Name" original="Import">Importar</value>
   <value column="Description" original="Import Prices in EUR">Precios de Importación en EUR</value>
  </row>
- <row trl="N" uuid="01a187e1-2ffa-7590-8ce9-ae3a2da85722">
+ <row trl="N" uuid="01a26d2b-2ba2-757d-aae6-0571cf576ddc">
   <value column="Name" original="Estándar">Estándar</value>
   <value column="Description" original=""/>
  </row>

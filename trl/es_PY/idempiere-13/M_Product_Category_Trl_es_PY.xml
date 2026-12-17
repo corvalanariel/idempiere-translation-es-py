@@ -56,7 +56,7 @@
   <value column="Name" original="Computers">Computadoras</value>
   <value column="Description" original=""/>
  </row>
- <row trl="N" uuid="01a187e1-2f62-7fc5-9a0b-b078d80cc98a">
+ <row trl="N" uuid="01a26d2b-2a5b-7c4e-ac7e-0c0458abcc13">
   <value column="Name" original="Estándar">Estándar</value>
   <value column="Description" original=""/>
  </row>

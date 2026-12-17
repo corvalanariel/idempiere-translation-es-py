@@ -463,7 +463,7 @@ Por favor cambie la caja PDV solo después de completar la transacción</value>
   <value column="MsgTip" original=""/>
  </row>
  <row id="216" trl="Y">
-  <value column="MsgText" original="Record not deleted - dependent record found">Registro no borrado - un registro dependiente fue encontrado</value>
+  <value column="MsgText" original="Record could not be deleted, inserted or updated - because of dependent record">Registro no borrado - un registro dependiente fue encontrado</value>
   <value column="MsgTip" original=""/>
  </row>
  <row id="217" trl="Y">
@@ -8020,7 +8020,7 @@ La columna de la vista {0} existe en la base de datos, pero no está definida en
   <value column="MsgTip" original=""/>
  </row>
  <row id="200838" trl="Y">
-  <value column="MsgText" original="Record not deleted - there are dependent records in the table {0} for the column {1}">Registro no eliminado: existen registros dependientes en la tabla {0} para la columna {1}</value>
+  <value column="MsgText" original="Record could not be deleted, inserted or updated - because of dependent records in the table {0} for the column {1}">Registro no eliminado: existen registros dependientes en la tabla {0} para la columna {1}</value>
   <value column="MsgTip" original=""/>
  </row>
  <row id="200845" trl="Y">
@@ -8497,6 +8497,18 @@ Utilice el formulario Conciliación de Hechos Contables (Manual) para eliminar l
  <row id="201069" trl="Y">
   <value column="MsgText" original="Disallowed duplicate entry for: {0}">Entrada duplicada no permitida para: {0}</value>
   <value column="MsgTip" original="An entry exists in AD_ImpFormat_Row that is incompatible with one being attempted to save.">Existe una entrada en AD_ImpFormat_Row incompatible con la que se intenta guardar.</value>
+ </row>
+ <row id="201073" trl="N">
+  <value column="MsgText" original="View {0} does not exist in the database">View {0} does not exist in the database</value>
+  <value column="MsgTip" original=""/>
+ </row>
+ <row id="201074" trl="N">
+  <value column="MsgText" original="The view definition cannot be converted to view components: {0}">The view definition cannot be converted to view components: {0}</value>
+  <value column="MsgTip" original=""/>
+ </row>
+ <row id="201075" trl="N">
+  <value column="MsgText" original="PostgreSQL casts removed, review: {0}">PostgreSQL casts removed, review: {0}</value>
+  <value column="MsgTip" original=""/>
  </row>
  <row id="520010" trl="Y">
   <value column="MsgText" original="1 Rupee">1 Rupia</value>

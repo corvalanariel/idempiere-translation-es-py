@@ -2500,4 +2500,9 @@ Crear Menú: si se selecciona, crea el registro de menú para la nueva ventana.]
   <value column="Description" original=""/>
   <value column="Help" original=""/>
  </row>
+ <row id="200174" trl="N">
+  <value column="Name" original="Create View Components from Database">Create View Components from Database</value>
+  <value column="Description" original="Read the view definition from the database and create the view components and view columns">Read the view definition from the database and create the view components and view columns</value>
+  <value column="Help" original=""/>
+ </row>
 </idempiereTrl>
