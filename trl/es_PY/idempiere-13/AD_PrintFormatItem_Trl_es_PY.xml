@@ -210,9 +210,9 @@
   <value column="PrintName" original=""/>
   <value column="PrintNameSuffix" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-398a-7c6d-9fba-947df371db34">
-  <value column="Name" original="VendorProductNo">No. de Producto del Proveedor</value>
-  <value column="PrintName" original="VendorProductNo">No. de Producto del Proveedor</value>
+ <row trl="N" uuid="01a26d2b-3f7a-7882-8f3d-5c9265bb8b24">
+  <value column="Name" original="VendorProductNo">VendorProductNo</value>
+  <value column="PrintName" original="VendorProductNo">VendorProductNo</value>
   <value column="PrintNameSuffix" original=""/>
  </row>
 </idempiereTrl>

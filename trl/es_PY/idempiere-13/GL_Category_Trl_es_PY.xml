@@ -40,52 +40,52 @@
   <value column="Name" original="Distribution">Distribución</value>
   <value column="PrintName" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-2803-7694-b5d2-f33ea529e336">
-  <value column="Name" original="Standard">Estándar</value>
+ <row trl="N" uuid="01a26d2b-19c9-78e3-9fa1-b38d5ae8099b">
+  <value column="Name" original="Standard">Standard</value>
   <value column="PrintName" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-2816-79d0-9427-f0bb04b2d338">
-  <value column="Name" original="None">Ninguno</value>
+ <row trl="N" uuid="01a26d2b-19f4-77bb-b7b6-30d391760c82">
+  <value column="Name" original="None">None</value>
   <value column="PrintName" original=""/>
  </row>
- <row trl="N" uuid="01a187e1-281d-7c87-b943-b4db439d2eb8">
+ <row trl="N" uuid="01a26d2b-19ff-704e-a087-8e6c54dd9460">
   <value column="Name" original="Manual">Manual</value>
   <value column="PrintName" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-2823-7fa8-adf5-69d6a9df8ebd">
-  <value column="Name" original="AR Invoice">Factura de Cliente</value>
+ <row trl="N" uuid="01a26d2b-1a08-77f3-bf37-9d16b586f0e2">
+  <value column="Name" original="AR Invoice">AR Invoice</value>
   <value column="PrintName" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-2829-7a2e-8388-1c8cd413acc3">
-  <value column="Name" original="AR Receipt">Cobro de Cliente</value>
+ <row trl="N" uuid="01a26d2b-1a12-7830-ab8e-02e6a6d19ddc">
+  <value column="Name" original="AR Receipt">AR Receipt</value>
   <value column="PrintName" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-282f-770a-9851-f39a7da91ed5">
-  <value column="Name" original="Material Management">Gestión de Materiales</value>
+ <row trl="N" uuid="01a26d2b-1a1c-71e3-9e0b-22320e71a823">
+  <value column="Name" original="Material Management">Material Management</value>
   <value column="PrintName" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-2835-72b4-9290-558d85f84bc5">
-  <value column="Name" original="AP Invoice">Factura de Proveedor</value>
+ <row trl="N" uuid="01a26d2b-1a24-7689-b74d-b284b91aed8b">
+  <value column="Name" original="AP Invoice">AP Invoice</value>
   <value column="PrintName" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-283a-7461-9938-96e95634f407">
-  <value column="Name" original="AP Payment">Pago a Proveedor</value>
+ <row trl="N" uuid="01a26d2b-1a2e-784a-aadd-49119bcfe33b">
+  <value column="Name" original="AP Payment">AP Payment</value>
   <value column="PrintName" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-2841-746c-8895-9f07e15d496c">
-  <value column="Name" original="Cash/Payments">Caja/Pagos</value>
+ <row trl="N" uuid="01a26d2b-1a37-7630-9386-d622a1fda877">
+  <value column="Name" original="Cash/Payments">Cash/Payments</value>
   <value column="PrintName" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-2846-7f61-af5d-3b383c7df7ce">
-  <value column="Name" original="Manufacturing">Manufactura</value>
+ <row trl="N" uuid="01a26d2b-1a40-7a20-b19b-a3b5a25ac50d">
+  <value column="Name" original="Manufacturing">Manufacturing</value>
   <value column="PrintName" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-284c-7a2e-8607-8a6fc8af8341">
-  <value column="Name" original="Distribution">Distribución</value>
+ <row trl="N" uuid="01a26d2b-1a48-7021-acee-8bcf581220ec">
+  <value column="Name" original="Distribution">Distribution</value>
   <value column="PrintName" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-2852-78d4-b7f6-1a2ab51900dc">
-  <value column="Name" original="Payroll">Nómina</value>
+ <row trl="N" uuid="01a26d2b-1a4f-75e8-8c0b-84dfaf45db95">
+  <value column="Name" original="Payroll">Payroll</value>
   <value column="PrintName" original=""/>
  </row>
 </idempiereTrl>

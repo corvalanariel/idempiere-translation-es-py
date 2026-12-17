@@ -25,8 +25,8 @@
   <value column="Description" original=""/>
   <value column="DocumentNote" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-3062-74d7-8eec-46a936cbb781">
-  <value column="Name" original="Immediate">Inmediato</value>
+ <row trl="N" uuid="01a26d2b-2c33-7c10-ba7c-83d2ee20b711">
+  <value column="Name" original="Immediate">Immediate</value>
   <value column="Description" original=""/>
   <value column="DocumentNote" original=""/>
  </row>

@@ -465,63 +465,53 @@
   <value column="Description" original=""/>
   <value column="FileNamePattern" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-314b-7a42-87da-da3f2f94aaa0">
+ <row trl="N" uuid="01a26d2b-2d94-7ad9-8e58-a7cede14e567">
   <value column="Name" original="Order_Header  ** 1000000 ** - Copiar registro">Order_Header  ** 1000000 ** - Copiar registro</value>
-  <value column="Description" original="Standard Order Header">Encabezado de Pedido Estándar</value>
+  <value column="Description" original="Standard Order Header">Standard Order Header</value>
   <value column="FileNamePattern" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-392c-755e-8be0-015542f1c3a2">
+ <row trl="N" uuid="01a26d2b-3ed7-7b5f-a650-2358ee4f240a">
   <value column="Name" original="Order_LineTax  ** 1000000 ** - Copiar registro">Order_LineTax  ** 1000000 ** - Copiar registro</value>
-  <value column="Description" original="Standard Order Line&amp;Tax">Líneas e Impuestos de Pedido Estándar</value>
+  <value column="Description" original="Standard Order Line&amp;Tax" xml:space="preserve"><![CDATA[Standard Order Line&Tax]]></value>
   <value column="FileNamePattern" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-3d68-72c4-b996-871c8ec6a3cf">
+ <row trl="N" uuid="01a26d2b-4791-70e5-a5ff-0372b1572be6">
   <value column="Name" original="Invoice_Header  ** 1000000 ** - Copiar registro">Invoice_Header  ** 1000000 ** - Copiar registro</value>
-  <value column="Description" original="Standard Invoice Header">Encabezado de Factura Estándar</value>
+  <value column="Description" original="Standard Invoice Header">Standard Invoice Header</value>
   <value column="FileNamePattern" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-42cb-716f-8e78-c1957085d27f">
+ <row trl="N" uuid="01a26d2b-5417-7f88-8d73-e8ec8d8dbfc9">
   <value column="Name" original="Invoice_LineTax  ** 1000000 ** - Copiar registro">Invoice_LineTax  ** 1000000 ** - Copiar registro</value>
-  <value column="Description" original="Standard Invoice Line&amp;Tax Lines">Líneas e Impuestos de Factura Estándar</value>
+  <value column="Description" original="Standard Invoice Line&amp;Tax Lines" xml:space="preserve"><![CDATA[Standard Invoice Line&Tax Lines]]></value>
   <value column="FileNamePattern" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-46e9-7ac9-8d06-e68cb6f077ae">
+ <row trl="N" uuid="01a26d2b-5df5-7d4d-8f4e-1c320f63624a">
   <value column="Name" original="InOut_Header ** 1000000 ** - Copiar registro">InOut_Header ** 1000000 ** - Copiar registro</value>
-  <value column="Description" original="Standard Shipment Header">Encabezado de Entrega Estándar</value>
+  <value column="Description" original="Standard Shipment Header">Standard Shipment Header</value>
   <value column="FileNamePattern" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-4b7b-7cb8-9ef1-1d8fd36253dc">
+ <row trl="N" uuid="01a26d2b-67f0-7568-9e9f-977916c6d4b2">
   <value column="Name" original="InOut_Line  ** 1000000 ** - Copiar registro">InOut_Line  ** 1000000 ** - Copiar registro</value>
-  <value column="Description" original="Standard Shipment Lines">Líneas de Entrega Estándar</value>
+  <value column="Description" original="Standard Shipment Lines">Standard Shipment Lines</value>
   <value column="FileNamePattern" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-4eeb-716a-a1a8-69ff5b182fbc">
+ <row trl="N" uuid="01a26d2b-6e83-72ec-8c1a-36e2b93f1659">
   <value column="Name" original="PaySelection_Check  ** 1000000 ** - Copiar registro">PaySelection_Check  ** 1000000 ** - Copiar registro</value>
-  <value column="Description" original="Standard Check with Remittance Info">Cheque Estándar con Información de Remesa</value>
+  <value column="Description" original="Standard Check with Remittance Info">Standard Check with Remittance Info</value>
   <value column="FileNamePattern" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-515c-78c3-b410-d70ddb9b7aff">
+ <row trl="N" uuid="01a26d2b-7410-716e-98b4-34be0f530bbb">
   <value column="Name" original="PaySelection_Remittance_Lines  ** 1000000 ** - Copiar regist">PaySelection_Remittance_Lines  ** 1000000 ** - Copiar regist</value>
-  <value column="Description" original="Standard Check/Remittance Lines">Líneas de Cheque/Remesa Estándar</value>
+  <value column="Description" original="Standard Check/Remittance Lines">Standard Check/Remittance Lines</value>
   <value column="FileNamePattern" original=""/>
  </row>
- <row trl="Y" uuid="01a187e1-532a-77a0-865d-f441be9a0b7f">
+ <row trl="N" uuid="01a26d2b-7803-74b8-b5ad-8e6c5e6e2416">
   <value column="Name" original="PaySelection_Remittance  ** 1000000 ** - Copiar registro">PaySelection_Remittance  ** 1000000 ** - Copiar registro</value>
-  <value column="Description" original="Standard Remittance Header">Encabezado de Remesa Estándar</value>
+  <value column="Description" original="Standard Remittance Header">Standard Remittance Header</value>
   <value column="FileNamePattern" original=""/>
  </row>
- <row trl="Y" uuid="01a1b415-97c0-7d1d-837b-3d0c23f8aa5b">
-  <value column="Name" original="Elemento del Sistema">Elemento del Sistema</value>
-  <value column="Description" original=""/>
-  <value column="FileNamePattern" original=""/>
- </row>
- <row trl="Y" uuid="01a1b453-122f-7cb6-8572-80691ce6ddb6">
-  <value column="Name" original="Configurador del Sistema.">Configurador del Sistema.</value>
-  <value column="Description" original=""/>
-  <value column="FileNamePattern" original=""/>
- </row>
- <row trl="Y" uuid="01a1c3c5-241d-7c96-a8e0-261ebbb93079">
-  <value column="Name" original="Fuente de Impresión">Fuente de Impresión</value>
+ <row trl="N" uuid="01a27296-6871-7fbd-98c2-cf8d90926e2b">
+  <value column="Name" original="AD_Element_Trl">AD_Element_Trl</value>
   <value column="Description" original=""/>
   <value column="FileNamePattern" original=""/>
  </row>

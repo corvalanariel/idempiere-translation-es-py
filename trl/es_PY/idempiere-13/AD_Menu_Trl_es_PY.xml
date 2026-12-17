@@ -304,8 +304,8 @@
   <value column="Name" original="Multi Factor Authentication">Autenticación Multifactor</value>
   <value column="Description" original=""/>
  </row>
- <row trl="Y" uuid="01a18f6c-0410-758e-948b-1dd4c1b1ac50">
-  <value column="Name" original="Costs">Centros de Costos</value>
+ <row trl="Y" uuid="01a28480-0f17-7185-b1c8-a7403636d618">
+  <value column="Name" original="Cost Center">Centro de Costo</value>
   <value column="Description" original=""/>
  </row>
 </idempiereTrl>

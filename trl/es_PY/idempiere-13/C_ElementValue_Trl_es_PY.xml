@@ -1516,299 +1516,299 @@
   <value column="Name" original="Landed Cost Clearing">Cuenta Transitoria de Costos de Importación</value>
   <value column="Description" original="Account for Landed Cost Clearing">Cuenta de Compensación de Costos de Importación</value>
  </row>
- <row trl="N" uuid="01a187e1-23dc-795d-8d00-05850b701642">
+ <row trl="N" uuid="01a26d2b-1072-7793-91df-216c0a7bda04">
   <value column="Name" original="AJUSTE DE INVENTARIO">AJUSTE DE INVENTARIO</value>
   <value column="Description" original="AJUSTE CONTABLE DEL VALOR REAL DE INVENTARIO">AJUSTE CONTABLE DEL VALOR REAL DE INVENTARIO</value>
  </row>
- <row trl="N" uuid="01a187e1-23f1-737b-bf83-644ae71b425e">
+ <row trl="N" uuid="01a26d2b-108e-79cc-a753-ae77da5b2516">
   <value column="Name" original="COMPENSACION POR VARIACION DE COSTO PROMEDIO">COMPENSACION POR VARIACION DE COSTO PROMEDIO</value>
   <value column="Description" original="COMPENSANCION POR VARIACION DE COSTO PROMEDIO">COMPENSANCION POR VARIACION DE COSTO PROMEDIO</value>
  </row>
- <row trl="N" uuid="01a187e1-23f9-758e-be2f-ac49e96e20d8">
+ <row trl="N" uuid="01a26d2b-109e-7a8f-9def-adf629bd5ed4">
   <value column="Name" original="PRODUCTOS EN PROCESO">PRODUCTOS EN PROCESO</value>
   <value column="Description" original="INVENTARIO EN PRODUCCION">INVENTARIO EN PRODUCCION</value>
  </row>
- <row trl="N" uuid="01a187e1-23fe-7867-86aa-6671940a933b">
+ <row trl="N" uuid="01a26d2b-10ac-7116-9f47-04d26116b40e">
   <value column="Name" original="COMPROMISO DE PEDIDO DE VENTA">COMPROMISO DE PEDIDO DE VENTA</value>
   <value column="Description" original="COMPROMISO DE PEDIDO DE VENTA">COMPROMISO DE PEDIDO DE VENTA</value>
  </row>
- <row trl="N" uuid="01a187e1-2403-7ee8-8027-7d3c21a92abc">
+ <row trl="N" uuid="01a26d2b-10bf-76df-9b4f-d4763d60420e">
   <value column="Name" original="VARIACION EN PRECIO DE COMPRA">VARIACION EN PRECIO DE COMPRA</value>
   <value column="Description" original="VARIACION ENTRE PRECIO DE COMPRA Y COSTO ESTANDAR (PPV)">VARIACION ENTRE PRECIO DE COMPRA Y COSTO ESTANDAR (PPV)</value>
  </row>
- <row trl="N" uuid="01a187e1-2409-74e8-9739-0b14e331386c">
+ <row trl="N" uuid="01a26d2b-10cf-712e-a5b4-196547a6db5a">
   <value column="Name" original="CAJA EN EFECTIVO">CAJA EN EFECTIVO</value>
   <value column="Description" original="ACTIVO DE LIBRO CAJA">ACTIVO DE LIBRO CAJA</value>
  </row>
- <row trl="N" uuid="01a187e1-2410-79c4-ba90-f3cd499d180f">
+ <row trl="N" uuid="01a26d2b-10de-7617-9a68-4fc43cb30868">
   <value column="Name" original="COMPROMISO DE PEDIDO DE COMPRA">COMPROMISO DE PEDIDO DE COMPRA</value>
   <value column="Description" original="COMPROMISO DE PEDIDO DE COMPRA">COMPROMISO DE PEDIDO DE COMPRA</value>
  </row>
- <row trl="N" uuid="01a187e1-2417-79b3-a6be-5c1c362b670e">
+ <row trl="N" uuid="01a26d2b-10ee-7e40-93ff-547908a93e21">
   <value column="Name" original="INTERESES GANADOS">INTERESES GANADOS</value>
   <value column="Description" original="INTERESES GANADOS">INTERESES GANADOS</value>
  </row>
- <row trl="N" uuid="01a187e1-241c-730d-8c1a-c0fe7c715195">
+ <row trl="N" uuid="01a26d2b-10fe-776f-9c8d-b2d33bba8cd7">
   <value column="Name" original="INGRESO DIFERENCIA DE CAMBIOS VALORES EN BANCO">INGRESO DIFERENCIA DE CAMBIOS VALORES EN BANCO</value>
   <value column="Description" original="DIFERENCIA DE CAMBIO POSITIVA">DIFERENCIA DE CAMBIO POSITIVA</value>
  </row>
- <row trl="N" uuid="01a187e1-2424-77d9-9557-87aaac2d54fd">
+ <row trl="N" uuid="01a26d2b-110e-7027-b7b2-a000a6e73d2f">
   <value column="Name" original="DESCUENTOS OBTENIDOS">DESCUENTOS OBTENIDOS</value>
   <value column="Description" original="DESCUENTOS COMERCIALES OBTENIDOS">DESCUENTOS COMERCIALES OBTENIDOS</value>
  </row>
- <row trl="N" uuid="01a187e1-242b-7f5e-8f9b-e175f03bef49">
+ <row trl="N" uuid="01a26d2b-111d-7a36-91d9-86ee94156fab">
   <value column="Name" original="MO1 DIFERENCIA DE CAJA GND - CUENTA TRANSITORIA">MO1 DIFERENCIA DE CAJA GND - CUENTA TRANSITORIA</value>
   <value column="Description" original="DIFERENCIAS DE CAJA">DIFERENCIAS DE CAJA</value>
  </row>
- <row trl="N" uuid="01a187e1-2436-760c-abdf-65d444b2e220">
+ <row trl="N" uuid="01a26d2b-112d-725e-b330-26ae7c281657">
   <value column="Name" original="PERDIDA POR DIFERENCIA DE CAMBIO DE VALORES EN BANCOS">PERDIDA POR DIFERENCIA DE CAMBIO DE VALORES EN BANCOS</value>
   <value column="Description" original="PERDIDA POR DIFERENCIA DE CAMBIO EN BANCOS">PERDIDA POR DIFERENCIA DE CAMBIO EN BANCOS</value>
  </row>
- <row trl="N" uuid="01a187e1-2443-789e-97de-ae4c013be25d">
+ <row trl="N" uuid="01a26d2b-113b-731d-88c7-6679fe148410">
   <value column="Name" original="GASTOS BANCARIOS">GASTOS BANCARIOS</value>
   <value column="Description" original="GASTOS DE BANCOS">GASTOS DE BANCOS</value>
  </row>
- <row trl="N" uuid="01a187e1-2450-75cf-bb3e-bc4fbcb7015e">
+ <row trl="N" uuid="01a26d2b-114b-71e5-9a74-6616f9d2065d">
   <value column="Name" original="CHEQUES RECIBIDOS NO DESTINADOS">CHEQUES RECIBIDOS NO DESTINADOS</value>
   <value column="Description" original="PAGOS NO ASIGNADOS">PAGOS NO ASIGNADOS</value>
  </row>
- <row trl="N" uuid="01a187e1-245e-76a1-ba8b-a333227e45aa">
+ <row trl="N" uuid="01a26d2b-1163-7cbe-97ed-72ec638ead63">
   <value column="Name" original="COSTO DE MERCADERIAS CUENTA TRANSITORIA">COSTO DE MERCADERIAS CUENTA TRANSITORIA</value>
   <value column="Description" original="COSTO DE MERCADERIAS VENDIDAS">COSTO DE MERCADERIAS VENDIDAS</value>
  </row>
- <row trl="N" uuid="01a187e1-246c-738c-96d6-711dbac7201a">
+ <row trl="N" uuid="01a26d2b-1184-74e3-af0e-3e6dc7fe04aa">
   <value column="Name" original="COMPENSACION POR VARIACION DE PRECIO DE COMPRA">COMPENSACION POR VARIACION DE PRECIO DE COMPRA</value>
   <value column="Description" original="CUENTA DE COMPENSACION POR VARIACION DE PRECIO DE COMPRA (PPV)">CUENTA DE COMPENSACION POR VARIACION DE PRECIO DE COMPRA (PPV)</value>
  </row>
- <row trl="N" uuid="01a187e1-247a-78fa-86ab-4f858de14734">
+ <row trl="N" uuid="01a26d2b-11a3-76c0-947f-d82e1c7cdbb6">
   <value column="Name" original="CREDITOS COMERCIALES A PAGAR NO FACTURADOS">CREDITOS COMERCIALES A PAGAR NO FACTURADOS</value>
   <value column="Description" original="PRODUCTOS RECIBIDOS SIN FACTURAS">PRODUCTOS RECIBIDOS SIN FACTURAS</value>
  </row>
- <row trl="N" uuid="01a187e1-2487-7890-8834-7f6330c15640">
+ <row trl="N" uuid="01a26d2b-11c2-7cd5-befd-9192ad4dee29">
   <value column="Name" original="DIFERENCIA DE TRANSACCION BANCARIA">DIFERENCIA DE TRANSACCION BANCARIA</value>
   <value column="Description" original="DIFERENCIA DE CAMBIO POSITIVA EN PAGOS">DIFERENCIA DE CAMBIO POSITIVA EN PAGOS</value>
  </row>
- <row trl="N" uuid="01a187e1-2497-7fb7-9e2d-e96044cdcc3d">
+ <row trl="N" uuid="01a26d2b-11df-70dd-89cc-aa0c39d183a6">
   <value column="Name" original="CARGO AL INGRESO">CARGO AL INGRESO</value>
   <value column="Description" original="CUENTA POR DEFECTO OTROS INGRESOS">CUENTA POR DEFECTO OTROS INGRESOS</value>
  </row>
- <row trl="N" uuid="01a187e1-24a3-77ad-923a-943d463d2743">
+ <row trl="N" uuid="01a26d2b-11fa-7a0a-b46f-f4cc94ec8db6">
   <value column="Name" original="AJUSTES POR COSTO DE INVENTARIO">AJUSTES POR COSTO DE INVENTARIO</value>
   <value column="Description" original="AJUSTES POR COSTO DE INVENTARIO">AJUSTES POR COSTO DE INVENTARIO</value>
  </row>
- <row trl="N" uuid="01a187e1-24b1-7414-b14e-987e91b80255">
+ <row trl="N" uuid="01a26d2b-1209-7707-9561-1469bea11017">
   <value column="Name" original="INTERESES PAGADOS">INTERESES PAGADOS</value>
   <value column="Description" original="INTERESES PAGADOS A BANCOS">INTERESES PAGADOS A BANCOS</value>
  </row>
- <row trl="N" uuid="01a187e1-24be-7a9f-9427-3ad17f1f0a24">
+ <row trl="N" uuid="01a26d2b-1217-7397-b374-05539a12aada">
   <value column="Name" original="ERROR EN SUSPENSO">ERROR EN SUSPENSO</value>
   <value column="Description" original="CUENTA DE IMPORTACIONES PENDIENTES">CUENTA DE IMPORTACIONES PENDIENTES</value>
  </row>
- <row trl="N" uuid="01a187e1-24ca-7717-8d90-7cede5eaaff8">
+ <row trl="N" uuid="01a26d2b-1225-7a88-9064-6ad22feaedbe">
   <value column="Name" original="PAGOS SELECCIONADOS DE FACTURAS">PAGOS SELECCIONADOS DE FACTURAS</value>
   <value column="Description" original="ORDENES DE PAGO SELECCIONADAS PARA PAGO">ORDENES DE PAGO SELECCIONADAS PARA PAGO</value>
  </row>
- <row trl="N" uuid="01a187e1-24d6-774d-9608-6e77cf3862cc">
+ <row trl="N" uuid="01a26d2b-1234-76c2-9f29-88713cd815fe">
   <value column="Name" original="PRESTAMOS DEL DUEÑO  SOCIOS O  ENTIDADES VINCULADAS LP">PRESTAMOS DEL DUEÑO  SOCIOS O  ENTIDADES VINCULADAS LP</value>
   <value column="Description" original="CUENTAS A PAGAR INTEREMPRESAS TRX">CUENTAS A PAGAR INTEREMPRESAS TRX</value>
  </row>
- <row trl="N" uuid="01a187e1-24e1-701d-ad46-0a1e948e5e53">
+ <row trl="N" uuid="01a26d2b-1242-72a0-80a3-27f55912ceff">
   <value column="Name" original="REDONDEO DE COBRANZA - QUITAS">REDONDEO DE COBRANZA - QUITAS</value>
   <value column="Description" original="REDONDEO DE COBRANZAS">REDONDEO DE COBRANZAS</value>
  </row>
- <row trl="N" uuid="01a187e1-24f0-706c-a5ab-d9e598e509a6">
+ <row trl="N" uuid="01a26d2b-1251-7cca-839d-f75e25b232ca">
   <value column="Name" original="REVALUO DE INVENTARIO">REVALUO DE INVENTARIO</value>
   <value column="Description" original="DIFERENCIA A MENOR COSTO O DE MERCADO">DIFERENCIA A MENOR COSTO O DE MERCADO</value>
  </row>
- <row trl="N" uuid="01a187e1-24fd-7fb2-89cf-6003d8ee597b">
+ <row trl="N" uuid="01a26d2b-1261-75b9-bb29-a05c1733d032">
   <value column="Name" original="DESCUENTOS CONCEDIDOS">DESCUENTOS CONCEDIDOS</value>
   <value column="Description" original="DESCUENTOS CONCEDIDOS">DESCUENTOS CONCEDIDOS</value>
  </row>
- <row trl="N" uuid="01a187e1-2509-723e-a40f-6c0b3ddd5c49">
+ <row trl="N" uuid="01a26d2b-1273-7689-9364-e7766f63c0ce">
   <value column="Name" original="VARIACION EN PRECIO DE FACTURA">VARIACION EN PRECIO DE FACTURA</value>
   <value column="Description" original="VARIACION ENTRE COSTO DE MERCADERIA Y PRECIO EN FACTURA">VARIACION ENTRE COSTO DE MERCADERIA Y PRECIO EN FACTURA</value>
  </row>
- <row trl="N" uuid="01a187e1-2514-7533-af60-86f4640752e6">
+ <row trl="N" uuid="01a26d2b-1283-798d-8255-3b4aee2ad50f">
   <value column="Name" original="ACTIVOS DE PROYECTO">ACTIVOS DE PROYECTO</value>
   <value column="Description" original="ACTIVOS CREADOS">ACTIVOS CREADOS</value>
  </row>
- <row trl="N" uuid="01a187e1-2521-7ea6-865b-89635553146e">
+ <row trl="N" uuid="01a26d2b-1293-7db0-bea5-7a86c32e5bbf">
   <value column="Name" original="PROYECTO - TRABAJO EN PROCESO">PROYECTO - TRABAJO EN PROCESO</value>
   <value column="Description" original="TRABAJOS EN PROCESO">TRABAJOS EN PROCESO</value>
  </row>
- <row trl="N" uuid="01a187e1-252e-7f6a-a363-6e00c031753e">
+ <row trl="N" uuid="01a26d2b-12a0-7ef4-887c-4533b8d4fc4a">
   <value column="Name" original="VENTAS DE MERCADERIAS CUENTA TRANSITORIA">VENTAS DE MERCADERIAS CUENTA TRANSITORIA</value>
   <value column="Description" original="VENTAS DE MERCADERIAS CUENTA TRANSITORIA">VENTAS DE MERCADERIAS CUENTA TRANSITORIA</value>
  </row>
- <row trl="N" uuid="01a187e1-253b-78e0-8f9e-2a735c8a3604">
+ <row trl="N" uuid="01a26d2b-12ad-7a6c-b0aa-93770c5eba23">
   <value column="Name" original="IVA A PAGAR">IVA A PAGAR</value>
   <value column="Description" original="IMPUESTO A PAGAR SEGUN DECLARACION">IMPUESTO A PAGAR SEGUN DECLARACION</value>
  </row>
- <row trl="N" uuid="01a187e1-2549-772e-aef6-19f8ebf12016">
+ <row trl="N" uuid="01a26d2b-12ba-73eb-9e3e-2e0c3ba6ce90">
   <value column="Name" original="PERDIDA POR DIFERENCIA DE CAMBIO DE PAGO">PERDIDA POR DIFERENCIA DE CAMBIO DE PAGO</value>
   <value column="Description" original="PERDIDA POR DIFERENCIA DE CAMBIO EN PAGOS">PERDIDA POR DIFERENCIA DE CAMBIO EN PAGOS</value>
  </row>
- <row trl="N" uuid="01a187e1-2555-7c52-a5ef-6a30d5d094a5">
+ <row trl="N" uuid="01a26d2b-12c7-70cf-af97-c016729f897e">
   <value column="Name" original="ANTICIPO A PROVEEDORES">ANTICIPO A PROVEEDORES</value>
   <value column="Description" original="ANTICIPO PARA GASTOS FUTUROS">ANTICIPO PARA GASTOS FUTUROS</value>
  </row>
- <row trl="N" uuid="01a187e1-2566-7888-989b-926601f9056c">
+ <row trl="N" uuid="01a26d2b-12d6-71b3-aa90-dc8a34b86047">
   <value column="Name" original="PROVEEDORES LOCALES">PROVEEDORES LOCALES</value>
   <value column="Description" original="PROVEEDORES LOCALES">PROVEEDORES LOCALES</value>
  </row>
- <row trl="N" uuid="01a187e1-2574-703a-9958-1ac5c06d29b5">
+ <row trl="N" uuid="01a26d2b-12e6-7154-b0e1-e245bda247a8">
   <value column="Name" original="DIFERENCIA DE INVENTARIO">DIFERENCIA DE INVENTARIO</value>
   <value column="Description" original="GANANCIAS Y PERDIDAS EN INVENTARIOS FISICOS">GANANCIAS Y PERDIDAS EN INVENTARIOS FISICOS</value>
  </row>
- <row trl="N" uuid="01a187e1-2580-7b62-bb5d-939a6a5e8b1d">
+ <row trl="N" uuid="01a26d2b-12f7-7084-94eb-df77d20e3835">
   <value column="Name" original="ANTICIPO A EMPLEADOS">ANTICIPO A EMPLEADOS</value>
   <value column="Description" original="PAGO ANTICIPADO DE SALARIOS">PAGO ANTICIPADO DE SALARIOS</value>
  </row>
- <row trl="N" uuid="01a187e1-258d-7339-92bb-d16b4547ea82">
+ <row trl="N" uuid="01a26d2b-1309-74c0-bfc4-7185728e903f">
   <value column="Name" original="INGRESOS NO REALIZADOS">INGRESOS NO REALIZADOS</value>
   <value column="Description" original="VENTAS FACTURADAS NO REMITIDAS">VENTAS FACTURADAS NO REMITIDAS</value>
  </row>
- <row trl="N" uuid="01a187e1-2598-7a46-baa8-4748ecb8c9be">
+ <row trl="N" uuid="01a26d2b-1319-743a-9804-686bcc56d35f">
   <value column="Name" original="DIFERENCIAS DE REDONDEO EN MONEDA EXTRANJERA">DIFERENCIAS DE REDONDEO EN MONEDA EXTRANJERA</value>
   <value column="Description" original="PERDIDA POR REDONDEO">PERDIDA POR REDONDEO</value>
  </row>
- <row trl="N" uuid="01a187e1-25a0-7933-9149-43a6142ba344">
+ <row trl="N" uuid="01a26d2b-132d-7ec2-a31b-f62bb60cdfef">
   <value column="Name" original="RESULTADO DEL EJERCICIO">RESULTADO DEL EJERCICIO</value>
   <value column="Description" original="PROCESO DE CIERRE (RESULTADOS">PROCESO DE CIERRE (RESULTADOS</value>
  </row>
- <row trl="N" uuid="01a187e1-25a8-7292-9d2e-2bc51413caca">
+ <row trl="N" uuid="01a26d2b-133e-76ec-84b1-ad2f3115de7d">
   <value column="Name" original="IMPUESTOS A REEMBOLSAR">IMPUESTOS A REEMBOLSAR</value>
   <value column="Description" original="IMPUESTOS A REEMBOLSAR ANTES DE DECLARACION">IMPUESTOS A REEMBOLSAR ANTES DE DECLARACION</value>
  </row>
- <row trl="N" uuid="01a187e1-25ae-79ea-9c0d-b5da03cbeafe">
+ <row trl="N" uuid="01a26d2b-134f-7f45-9fa7-24ca6656c7a4">
   <value column="Name" original="CREDITOS POR SERVICIOS">CREDITOS POR SERVICIOS</value>
   <value column="Description" original="VENTAS A CLIENTES POR SERVICIOS">VENTAS A CLIENTES POR SERVICIOS</value>
  </row>
- <row trl="N" uuid="01a187e1-25b4-7579-91a8-ca41ba03888b">
+ <row trl="N" uuid="01a26d2b-1360-7597-aec1-b60546405b0d">
   <value column="Name" original="CLIENTES">CLIENTES</value>
   <value column="Description" original="VENTAS A CLIENTES">VENTAS A CLIENTES</value>
  </row>
- <row trl="N" uuid="01a187e1-25bb-707b-a226-8e3f4e2b6d58">
+ <row trl="N" uuid="01a26d2b-137d-7ea1-aaba-5668adff228c">
   <value column="Name" original="RETENCIONES DE IMPUESTOS A INGRESAR">RETENCIONES DE IMPUESTOS A INGRESAR</value>
   <value column="Description" original="RETENCIONES IMPOSITIVAS A PAGAR">RETENCIONES IMPOSITIVAS A PAGAR</value>
  </row>
- <row trl="N" uuid="01a187e1-25c1-7181-92b9-d0765a1eb971">
+ <row trl="N" uuid="01a26d2b-139c-7113-bee8-bb75118ac99d">
   <value column="Name" original="COMPENSACION POR VARIACION DE METODO CONTABLE">COMPENSACION POR VARIACION DE METODO CONTABLE</value>
   <value column="Description" original="COMPENSANCION POR VARIACION DE METODO CONTABLE">COMPENSANCION POR VARIACION DE METODO CONTABLE</value>
  </row>
- <row trl="N" uuid="01a187e1-25c8-7575-ac5c-603f7bbc0607">
+ <row trl="N" uuid="01a26d2b-13b8-75f4-8fb7-cb862365813f">
   <value column="Name" original="BALANCE EN SUSPENSO">BALANCE EN SUSPENSO</value>
   <value column="Description" original="DIFERENCIA PARA BALANCEO DIARIO EN MONEDA FUENTE - PENDIENTES">DIFERENCIA PARA BALANCEO DIARIO EN MONEDA FUENTE - PENDIENTES</value>
  </row>
- <row trl="N" uuid="01a187e1-25d1-7883-ae19-14083f5f655c">
+ <row trl="N" uuid="01a26d2b-13d6-7946-a994-b95daa0c25ec">
   <value column="Name" original="GANANCIAS/PERDIDAS ACUMULADAS">GANANCIAS/PERDIDAS ACUMULADAS</value>
   <value column="Description" original="PROCESO DE  CIERRE (RESULTADOS)">PROCESO DE  CIERRE (RESULTADOS)</value>
  </row>
- <row trl="N" uuid="01a187e1-25d9-754d-a7c7-123f29db7a87">
+ <row trl="N" uuid="01a26d2b-13f3-7284-8bed-ab4f47bf5a44">
   <value column="Name" original="DESCUENTOS POR PRONTO PAGO">DESCUENTOS POR PRONTO PAGO</value>
   <value column="Description" original="DESCUENTOS CONCEDIDOS POR PRONTO PAGO">DESCUENTOS CONCEDIDOS POR PRONTO PAGO</value>
  </row>
- <row trl="N" uuid="01a187e1-25e3-79ac-ba51-9760727e45dd">
+ <row trl="N" uuid="01a26d2b-1412-7f35-8fd4-a61f93e2677d">
   <value column="Name" original="VIATICOS Y ALIMENTACION">VIATICOS Y ALIMENTACION</value>
   <value column="Description" original="GASTOS DE EMPLEADOS POR DEFECTO">GASTOS DE EMPLEADOS POR DEFECTO</value>
  </row>
- <row trl="N" uuid="01a187e1-25ec-7dbd-9b49-fa10c1394bcd">
+ <row trl="N" uuid="01a26d2b-1433-7de3-8564-71b2436cd07b">
   <value column="Name" original="MERCADERIAS CUENTA TRANSITORIA">MERCADERIAS CUENTA TRANSITORIA</value>
   <value column="Description" original="MERCADERIAS CUENTA TRANSITORIA">MERCADERIAS CUENTA TRANSITORIA</value>
  </row>
- <row trl="N" uuid="01a187e1-25f7-7622-b462-7d4ad4843baa">
+ <row trl="N" uuid="01a26d2b-1453-7344-9bbb-73c1136aa2d9">
   <value column="Name" original="ACREEDORES VARIOS">ACREEDORES VARIOS</value>
   <value column="Description" original="CUENTAS A PAGAR NO RELACIONADAS CON VENTAS">CUENTAS A PAGAR NO RELACIONADAS CON VENTAS</value>
  </row>
- <row trl="N" uuid="01a187e1-2602-75f2-bc55-55e8348115c9">
+ <row trl="N" uuid="01a26d2b-1471-7330-83f5-08e40df68187">
   <value column="Name" original="COSTO DE SERVICIOS GRAVADOS">COSTO DE SERVICIOS GRAVADOS</value>
   <value column="Description" original="COSTO DE SERVICIOS (I.E NO INVENTARIO)">COSTO DE SERVICIOS (I.E NO INVENTARIO)</value>
  </row>
- <row trl="N" uuid="01a187e1-260b-7e25-bac5-1bdaa5670f35">
+ <row trl="N" uuid="01a26d2b-148e-76b2-845b-e2a737e4cb7c">
   <value column="Name" original="GANANCIAS EFECTIVAS">GANANCIAS EFECTIVAS</value>
   <value column="Description" original="DIFERENCIA DE CAMBIO POSITIVA EN FACTURAS">DIFERENCIA DE CAMBIO POSITIVA EN FACTURAS</value>
  </row>
- <row trl="N" uuid="01a187e1-2617-77b9-b792-4f7551fbc9eb">
+ <row trl="N" uuid="01a26d2b-14b0-792a-8684-fcd43343c8c8">
   <value column="Name" original="CUENTA POR DEFECTO">CUENTA POR DEFECTO</value>
   <value column="Description" original="CUENTA POR DEFECTO (SI NO SE TIENE DEFINIDA UNA CUENTA EN PARTICULAR)">CUENTA POR DEFECTO (SI NO SE TIENE DEFINIDA UNA CUENTA EN PARTICULAR)</value>
  </row>
- <row trl="N" uuid="01a187e1-2624-7e49-8d99-5d39f033f63c">
+ <row trl="N" uuid="01a26d2b-14cf-7531-9fcf-4cdbb261260d">
   <value column="Name" original="IMPUESTO SELECTIVO AL CONSUMO">IMPUESTO SELECTIVO AL CONSUMO</value>
   <value column="Description" original="IMPUESTOS POR VENTAS PAGADOS A VENDEDORES">IMPUESTOS POR VENTAS PAGADOS A VENDEDORES</value>
  </row>
- <row trl="N" uuid="01a187e1-2632-7581-9415-1d5f351ca18f">
+ <row trl="N" uuid="01a26d2b-14f1-72cc-9d70-ccc0d2101169">
   <value column="Name" original="GANANCIAS NO EFECTIVAS">GANANCIAS NO EFECTIVAS</value>
   <value column="Description" original="DIFERENCIA DE CAMBIO POSITIVA EN COBRANZAS">DIFERENCIA DE CAMBIO POSITIVA EN COBRANZAS</value>
  </row>
- <row trl="N" uuid="01a187e1-263d-7b9a-8af6-1dde2e3a8a84">
+ <row trl="N" uuid="01a26d2b-1510-716a-b0fb-dab0f032a016">
   <value column="Name" original="IMPUESTOS REEMBOLSABLES LIQUIDADOS">IMPUESTOS REEMBOLSABLES LIQUIDADOS</value>
   <value column="Description" original="IMPUESTOS A RECIBIR SEGUN DECLARACION">IMPUESTOS A RECIBIR SEGUN DECLARACION</value>
  </row>
- <row trl="N" uuid="01a187e1-2647-74ea-b22a-f1dbaf43615d">
+ <row trl="N" uuid="01a26d2b-1530-78d9-8292-87e331dcc043">
   <value column="Name" original="CHEQUES RECIBIDOS NO IDENTIFICADOS">CHEQUES RECIBIDOS NO IDENTIFICADOS</value>
   <value column="Description" original="INGRESOS DE CLIENTES NO IDENTIFICADOS">INGRESOS DE CLIENTES NO IDENTIFICADOS</value>
  </row>
- <row trl="N" uuid="01a187e1-2655-77ea-b985-1b2deb31240b">
+ <row trl="N" uuid="01a26d2b-154f-7763-b13d-f18f7cdcb2cc">
   <value column="Name" original="PERDIDA DE DIFERENCIA DE CAMBIOS EFECTIVA">PERDIDA DE DIFERENCIA DE CAMBIOS EFECTIVA</value>
   <value column="Description" original="PERDIDA POR DIFERENCIA DE CAMBIO EN FACTURAS">PERDIDA POR DIFERENCIA DE CAMBIO EN FACTURAS</value>
  </row>
- <row trl="N" uuid="01a187e1-2662-73e5-9fea-b63d805199e9">
+ <row trl="N" uuid="01a26d2b-156e-7ac8-b241-05ad66610836">
   <value column="Name" original="AJUSTES POR COSTO ARRIBO DE INVENTARIO">AJUSTES POR COSTO ARRIBO DE INVENTARIO</value>
   <value column="Description" original="AJUSTES POR COSTO ARRIBO DE INVENTARIO">AJUSTES POR COSTO ARRIBO DE INVENTARIO</value>
  </row>
- <row trl="N" uuid="01a187e1-2671-7ec5-ab70-8daa42e3c9a1">
+ <row trl="N" uuid="01a26d2b-158c-75b8-9ff0-08f59dc5b7e9">
   <value column="Name" original="GASTO EN LIBRO CAJA">GASTO EN LIBRO CAJA</value>
   <value column="Description" original="CUENTA POR DEFECTO DE OTROS GASTOS EN CAJA CHICA">CUENTA POR DEFECTO DE OTROS GASTOS EN CAJA CHICA</value>
  </row>
- <row trl="N" uuid="01a187e1-267a-7374-a096-155b10a3fdd8">
+ <row trl="N" uuid="01a26d2b-15ad-7059-8ee5-cd1fbe584c35">
   <value column="Name" original="ANTICIPOS DE CLIENTES - CUENTA TRANSITORIA">ANTICIPOS DE CLIENTES - CUENTA TRANSITORIA</value>
   <value column="Description" original="ANTICIPO SOBRE FUTURAS VENTAS">ANTICIPO SOBRE FUTURAS VENTAS</value>
  </row>
- <row trl="N" uuid="01a187e1-2684-79a6-9541-e620fc084891">
+ <row trl="N" uuid="01a26d2b-15cc-7d94-a0c1-0608c980e154">
   <value column="Name" original="CAJA EN EFECTIVO EN TRANSFERENCIA">CAJA EN EFECTIVO EN TRANSFERENCIA</value>
   <value column="Description" original="ACTIVO LIBRO CAJA EN TRANSFERENCIA">ACTIVO LIBRO CAJA EN TRANSFERENCIA</value>
  </row>
- <row trl="N" uuid="01a187e1-2690-77b2-97c9-09be886ed4fe">
+ <row trl="N" uuid="01a26d2b-15ea-792d-83f5-90c831ead4d0">
   <value column="Name" original="RECIBOS EN LIBRO CAJA">RECIBOS EN LIBRO CAJA</value>
   <value column="Description" original="CUENTA POR DEFECTO DE OTROS INGRESOS POR CAJA CHICA">CUENTA POR DEFECTO DE OTROS INGRESOS POR CAJA CHICA</value>
  </row>
- <row trl="N" uuid="01a187e1-269c-7924-bdad-f726ad61c04e">
+ <row trl="N" uuid="01a26d2b-1608-7d35-8026-25f5e39177d0">
   <value column="Name" original="CHEQUES EN TRANSITO">CHEQUES EN TRANSITO</value>
   <value column="Description" original="TRANSACCIONES BANCARIAS EN TRANSITO">TRANSACCIONES BANCARIAS EN TRANSITO</value>
  </row>
- <row trl="N" uuid="01a187e1-26aa-79ea-ae72-09fb8e67697e">
+ <row trl="N" uuid="01a26d2b-1627-7419-9608-5829db7b3e04">
   <value column="Name" original="DESCUENTOS OBTENIDOS POR PRONTO PAGO">DESCUENTOS OBTENIDOS POR PRONTO PAGO</value>
   <value column="Description" original="DESCUENTOS OBTENIDOS EN PAGOS DE LOS PROVEEDORES">DESCUENTOS OBTENIDOS EN PAGOS DE LOS PROVEEDORES</value>
  </row>
- <row trl="N" uuid="01a187e1-26b4-7910-b3c5-9f46a3d01c3f">
+ <row trl="N" uuid="01a26d2b-1647-79d5-93f9-58e43a7d21c9">
   <value column="Name" original="INGRESOS NO FACTURADOS">INGRESOS NO FACTURADOS</value>
   <value column="Description" original="VENTAS REMITIDAS NO FACTURADAS">VENTAS REMITIDAS NO FACTURADAS</value>
  </row>
- <row trl="N" uuid="01a187e1-26bf-73e9-be71-dd5c5e065da6">
+ <row trl="N" uuid="01a26d2b-1665-795d-a158-1aa8ba1c6723">
   <value column="Name" original="AJUSTE DE COSTO DE PRODUCTOS">AJUSTE DE COSTO DE PRODUCTOS</value>
   <value column="Description" original="AJUSTE DE COSTO DE PRODUCTOS">AJUSTE DE COSTO DE PRODUCTOS</value>
  </row>
- <row trl="N" uuid="01a187e1-26ca-72d1-9341-e9e8f30aa4d8">
+ <row trl="N" uuid="01a26d2b-1683-7e49-aaf9-d3c345b24e52">
   <value column="Name" original="CREDITOS COMERCIALES NO FACTURADOS">CREDITOS COMERCIALES NO FACTURADOS</value>
   <value column="Description" original="VENTAS NO FACTURADAS">VENTAS NO FACTURADAS</value>
  </row>
- <row trl="N" uuid="01a187e1-26d5-7225-ae0e-0bd73c002377">
+ <row trl="N" uuid="01a26d2b-16a1-77da-bf96-b1c48d3f1fc5">
   <value column="Name" original="OPERACIONES INTEREMPRESA A COBRAR">OPERACIONES INTEREMPRESA A COBRAR</value>
   <value column="Description" original="CUENTAS REEMBOLSABLES DE INTERCOMPANY">CUENTAS REEMBOLSABLES DE INTERCOMPANY</value>
  </row>
- <row trl="N" uuid="01a187e1-26dc-77bf-a0d5-780aaf9f3288">
+ <row trl="N" uuid="01a26d2b-16be-7706-bb58-a17e91f928f3">
   <value column="Name" original="PERDIDAS DE DIFERENCIA DE CAMBIOS NO EFECTIVAS">PERDIDAS DE DIFERENCIA DE CAMBIOS NO EFECTIVAS</value>
   <value column="Description" original="PERDIDA POR DIFERENCIA DE CAMBIO EN COBROS">PERDIDA POR DIFERENCIA DE CAMBIO EN COBROS</value>
  </row>
- <row trl="N" uuid="01a187e1-26e3-7698-aaf9-a26f556c224d">
+ <row trl="N" uuid="01a26d2b-16dc-7218-ac7b-dde67f6b78ba">
   <value column="Name" original="CARGO AL GASTO">CARGO AL GASTO</value>
   <value column="Description" original="CUENTA POR DEFECTO OTROS GASTOS">CUENTA POR DEFECTO OTROS GASTOS</value>
  </row>
- <row trl="N" uuid="01a187e1-26ea-788f-991d-621e383654e6">
+ <row trl="N" uuid="01a26d2b-16f9-70e6-99bf-e8a5b282c397">
   <value column="Name" original="IVA DEBITO FISCAL CUENTA TRANSITORIA">IVA DEBITO FISCAL CUENTA TRANSITORIA</value>
   <value column="Description" original="IVA CUENTA TRANSITORIA">IVA CUENTA TRANSITORIA</value>
  </row>
- <row trl="N" uuid="01a187e1-26f3-7370-8262-998f410d02ac">
+ <row trl="N" uuid="01a26d2b-1715-7a98-a0c0-74290d34eeba">
   <value column="Name" original="CUENTAS DE CHEQUES">CUENTAS DE CHEQUES</value>
   <value column="Description" original="ACTIVO EN BANCO">ACTIVO EN BANCO</value>
  </row>
