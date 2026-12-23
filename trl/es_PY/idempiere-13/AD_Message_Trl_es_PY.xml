@@ -8462,6 +8462,10 @@ Confirme escribiendo: <b>{1}<b/>]]></value>
   <value column="MsgText" original="PostgreSQL casts removed, review: {0}">Se eliminaron las conversiones de tipo de PostgreSQL. Revise el contenido: {0}.</value>
   <value column="MsgTip" original=""/>
  </row>
+ <row id="201080" trl="Y">
+  <value column="MsgText" original="The end product on the production line has problems.">El producto terminado de la línea de producción presenta problemas.</value>
+  <value column="MsgTip" original="Please check that it is a BOM, it has been verified, it has a Master and Current Active BOM, and the BOM has components.">Verifique que sea una LDM y que esté verificada; que cuente con una LDM maestra vigente y activa, y que esta tenga componentes.</value>
+ </row>
  <row id="520010" trl="Y">
   <value column="MsgText" original="1 Rupee">1 Rupia</value>
   <value column="MsgTip" original=""/>
