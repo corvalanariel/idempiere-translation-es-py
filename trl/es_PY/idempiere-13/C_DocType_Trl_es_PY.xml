@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!--iDempiere(r) Release 13_2026-03-09 -Smart Suite ERP, CRM and SCM- (c) 1999-2026 iDempiere(r); Implementation: iDempiere - by nube ERP--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="es_PY" table="C_DocType">
+<!--iDempiere(r) Release 13_2026-03-09 -Smart Suite ERP, CRM and SCM- (c) 1999-2026 iDempiere(r); Implementation: iDempiere - nube ERP (tm)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="es_PY" table="C_DocType">
  <row id="0" trl="Y">
   <value column="Name" original="** New **">** Nuevo **</value>
   <value column="PrintName" original="** New **">** Nuevo **</value>
@@ -42,7 +42,7 @@
  </row>
  <row id="122" trl="Y">
   <value column="Name" original="MM Receipt">Recepción de Productos</value>
-  <value column="PrintName" original="Vendor Delivery">Envío Proveedor</value>
+  <value column="PrintName" original="Vendor Delivery">entrega Proveedor</value>
   <value column="DocumentNote" original=""/>
  </row>
  <row id="123" trl="Y">
@@ -61,8 +61,8 @@
   <value column="DocumentNote" original=""/>
  </row>
  <row id="126" trl="Y">
-  <value column="Name" original="Purchase Order">Pedido de Compra</value>
-  <value column="PrintName" original="Purchase Order">Pedido de Compra</value>
+  <value column="Name" original="Purchase Order">Pedido de Compras</value>
+  <value column="PrintName" original="Purchase Order">Pedido de Compras</value>
   <value column="DocumentNote" original=""/>
  </row>
  <row id="127" trl="Y">
@@ -141,8 +141,8 @@
   <value column="DocumentNote" original=""/>
  </row>
  <row id="142" trl="Y">
-  <value column="Name" original="Match PO">Asignación de Pedido de Compra</value>
-  <value column="PrintName" original="Match PO">Asignación de Pedido de Compra</value>
+  <value column="Name" original="Match PO">Asignación de Pedido de Compras</value>
+  <value column="PrintName" original="Match PO">Asignación de Pedido de Compras</value>
   <value column="DocumentNote" original=""/>
  </row>
  <row id="143" trl="Y">
@@ -167,7 +167,7 @@
  </row>
  <row id="147" trl="Y">
   <value column="Name" original="MM Receipt with Confirmation">Recibo de Productos con Confirmación</value>
-  <value column="PrintName" original="Vendor Delivery">Envío Proveedor</value>
+  <value column="PrintName" original="Vendor Delivery">entrega Proveedor</value>
   <value column="DocumentNote" original=""/>
  </row>
  <row id="148" trl="Y">
@@ -251,8 +251,8 @@
   <value column="DocumentNote" original=""/>
  </row>
  <row id="200026" trl="Y">
-  <value column="Name" original="Warehouse Purchase Order">Pedido de Compra de Almacén</value>
-  <value column="PrintName" original="Warehouse Purchase Order">Pedido de Compra de Depósito</value>
+  <value column="Name" original="Warehouse Purchase Order">Pedido de Compras de Depósito</value>
+  <value column="PrintName" original="Warehouse Purchase Order">Pedido de Compras de Depósito</value>
   <value column="DocumentNote" original=""/>
  </row>
  <row id="200027" trl="Y">
@@ -342,12 +342,12 @@
  </row>
  <row trl="N" uuid="01a26d2b-1b4f-7995-8072-4173ef829875">
   <value column="Name" original="Purchase Order">Purchase Order</value>
-  <value column="PrintName" original="Pedido de Compra">Pedido de Compra</value>
+  <value column="PrintName" original="Pedido de Compra">Pedido de Compras</value>
   <value column="DocumentNote" original=""/>
  </row>
  <row trl="N" uuid="01a26d2b-1b60-77a8-af8c-4caa481f263e">
   <value column="Name" original="Match PO">Match PO</value>
-  <value column="PrintName" original="Correspondencia del Pedido de Compra">Correspondencia del Pedido de Compra</value>
+  <value column="PrintName" original="Correspondencia del Pedido de Compra">Correspondencia del Pedido de Compras</value>
   <value column="DocumentNote" original=""/>
  </row>
  <row trl="N" uuid="01a26d2b-1b71-752d-9056-420b73097437">
@@ -466,7 +466,7 @@
   <value column="DocumentNote" original=""/>
  </row>
  <row trl="N" uuid="01a26d2b-1d43-7b38-96f8-59eb4f48a395">
-  <value column="Name" original="POS Order">POS Order</value>
+  <value column="Name" original="POS Order">PDV</value>
   <value column="PrintName" original="Order Confirmation">Order Confirmation</value>
   <value column="DocumentNote" original=""/>
  </row>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!--iDempiere(r) Release 13_2026-03-09 -Smart Suite ERP, CRM and SCM- (c) 1999-2026 iDempiere(r); Implementation: iDempiere - by nube ERP--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="es_PY" table="C_ElementValue">
+<!--iDempiere(r) Release 13_2026-03-09 -Smart Suite ERP, CRM and SCM- (c) 1999-2026 iDempiere(r); Implementation: iDempiere - nube ERP (tm)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="es_PY" table="C_ElementValue">
  <row id="419" trl="Y">
   <value column="Name" original="Tree Farm Payable">Cuenta por Pagar a Tree Farm</value>
   <value column="Description" original="Tree Farm Payable">2110-1-</value>
@@ -993,7 +993,7 @@
   <value column="Description" original="">7210-0-</value>
  </row>
  <row id="668" trl="Y">
-  <value column="Name" original="Posting &amp; Shipping">Correo y Envíos</value>
+  <value column="Name" original="Posting &amp; Shipping">Correo y entregas</value>
   <value column="Description" original="">73--</value>
  </row>
  <row id="669" trl="Y">
@@ -1005,7 +1005,7 @@
   <value column="Description" original="">7329-0-</value>
  </row>
  <row id="671" trl="Y">
-  <value column="Name" original="Shipping Expenses">Gastos de Envío</value>
+  <value column="Name" original="Shipping Expenses">Gastos de entrega</value>
   <value column="Description" original="">7330-0-</value>
  </row>
  <row id="672" trl="Y">
@@ -1261,15 +1261,15 @@
   <value column="Description" original="">95--</value>
  </row>
  <row id="735" trl="Y">
-  <value column="Name" original="PO Encumbrance">Reserva Presupuestaria de Pedidos de Compra</value>
+  <value column="Name" original="PO Encumbrance">Reserva Presupuestaria de Pedidos de Compras</value>
   <value column="Description" original="">951--</value>
  </row>
  <row id="736" trl="Y">
-  <value column="Name" original="PO Commitment">Compromiso de Pedido de Compra</value>
+  <value column="Name" original="PO Commitment">Compromiso de Pedido de Compras</value>
   <value column="Description" original="">952--</value>
  </row>
  <row id="737" trl="Y">
-  <value column="Name" original="SO Future Revenue">Ingresos Futuros de Pedidos de Venta</value>
+  <value column="Name" original="SO Future Revenue">Ingresos Futuros de Pedidos de Ventas</value>
   <value column="Description" original="">955--</value>
  </row>
  <row id="738" trl="Y">
@@ -1453,7 +1453,7 @@
   <value column="Description" original="7-Expenses">7-Gastos</value>
  </row>
  <row id="50000" trl="Y">
-  <value column="Name" original="SO Commitment">Compromiso de Pedido de Venta</value>
+  <value column="Name" original="SO Commitment">Compromiso de Pedido de Ventas</value>
   <value column="Description" original=""/>
  </row>
  <row id="50001" trl="Y">
@@ -1529,8 +1529,8 @@
   <value column="Description" original="INVENTARIO EN PRODUCCION">INVENTARIO EN PRODUCCION</value>
  </row>
  <row trl="N" uuid="01a26d2b-10ac-7116-9f47-04d26116b40e">
-  <value column="Name" original="COMPROMISO DE PEDIDO DE VENTA">COMPROMISO DE PEDIDO DE VENTA</value>
-  <value column="Description" original="COMPROMISO DE PEDIDO DE VENTA">COMPROMISO DE PEDIDO DE VENTA</value>
+  <value column="Name" original="COMPROMISO DE PEDIDO DE VENTA">COMPROMISO DE Pedido de Ventas</value>
+  <value column="Description" original="COMPROMISO DE PEDIDO DE VENTA">COMPROMISO DE Pedido de Ventas</value>
  </row>
  <row trl="N" uuid="01a26d2b-10bf-76df-9b4f-d4763d60420e">
   <value column="Name" original="VARIACION EN PRECIO DE COMPRA">VARIACION EN PRECIO DE COMPRA</value>
@@ -1541,8 +1541,8 @@
   <value column="Description" original="ACTIVO DE LIBRO CAJA">ACTIVO DE LIBRO CAJA</value>
  </row>
  <row trl="N" uuid="01a26d2b-10de-7617-9a68-4fc43cb30868">
-  <value column="Name" original="COMPROMISO DE PEDIDO DE COMPRA">COMPROMISO DE PEDIDO DE COMPRA</value>
-  <value column="Description" original="COMPROMISO DE PEDIDO DE COMPRA">COMPROMISO DE PEDIDO DE COMPRA</value>
+  <value column="Name" original="COMPROMISO DE PEDIDO DE COMPRA">COMPROMISO DE Pedido de Compras</value>
+  <value column="Description" original="COMPROMISO DE PEDIDO DE COMPRA">COMPROMISO DE Pedido de Compras</value>
  </row>
  <row trl="N" uuid="01a26d2b-10ee-7e40-93ff-547908a93e21">
   <value column="Name" original="INTERESES GANADOS">INTERESES GANADOS</value>

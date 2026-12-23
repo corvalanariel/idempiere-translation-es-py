@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!--iDempiere(r) Release 13_2026-03-09 -Smart Suite ERP, CRM and SCM- (c) 1999-2026 iDempiere(r); Implementation: iDempiere - by nube ERP--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="es_PY" table="AD_Field">
+<!--iDempiere(r) Release 13_2026-03-09 -Smart Suite ERP, CRM and SCM- (c) 1999-2026 iDempiere(r); Implementation: iDempiere - nube ERP (tm)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="es_PY" table="AD_Field">
  <row id="1546" trl="Y">
   <value column="Name" original="Link Column">Columna Enlace</value>
   <value column="Description" original="Link Column for Multi-Parent tables">Columna Enlace para tables con múltiples padres</value>
@@ -8,8 +8,8 @@
  </row>
  <row id="2124" trl="Y">
   <value column="Name" original="Language">Idioma</value>
-  <value column="Description" original="Language for this Business Partner if Multi-Language enabled">Idioma para este socio comercial</value>
-  <value column="Help" original="The Language identifies the language to use for display and formatting documents. It requires, that on Tenant level, Multi-Lingual documents are selected and that you have created/loaded the language.">El idioma identifica el idioma a usar para el despliegue y formato de documentos. Esto requiere que a nivel de grupo empresarial se seleccione documentos multi-idioma, y que se haya creado/cargado el idioma</value>
+  <value column="Description" original="Language for this Business Partner if Multi-Language enabled">Idioma para esta entidad.</value>
+  <value column="Help" original="The Language identifies the language to use for display and formatting documents. It requires, that on Tenant level, Multi-Lingual documents are selected and that you have created/loaded the language.">Indica el idioma que se utilizará para mostrar la interfaz.</value>
   <value column="Placeholder" original=""/>
  </row>
  <row id="2575" trl="Y">
@@ -110,9 +110,9 @@ Los pagos insuficientes (positivos) son pagos parciales de la factura. El import
   <value column="Placeholder" original=""/>
  </row>
  <row id="10886" trl="Y">
-  <value column="Name" original="Overwrite Project">Sobreescribe Proyecto</value>
-  <value column="Description" original="Overwrite the account segment Project with the value specified">Sobreescribe la porción de proyecto en la cuenta con el valor especificado</value>
-  <value column="Help" original="If not overwritten, the value of the original account combination is used. If selected, but not specified, the segment is set to null.">Si no se sobreescribe, el valor de la combinación original es utilizado. Si se selecciona pero no se especifica, el segmento será cambiado a valor nulo.</value>
+  <value column="Name" original="Overwrite Project">Sobrescribe Proyecto</value>
+  <value column="Description" original="Overwrite the account segment Project with the value specified">Sobrescribe el segmento de proyecto de la cuenta con el valor especificado.</value>
+  <value column="Help" original="If not overwritten, the value of the original account combination is used. If selected, but not specified, the segment is set to null.">Si no se sobrescribe, se utiliza el valor original de la combinación de cuenta. Si se selecciona esta opción, pero no se especifica un valor, el segmento se establece en Sin Valor.</value>
   <value column="Placeholder" original=""/>
  </row>
  <row id="11264" trl="Y">
@@ -153,9 +153,9 @@ Correo electrónico de la persona responsable del sistema registrada en la tiend
   <value column="Placeholder" original=""/>
  </row>
  <row id="13425" trl="Y">
-  <value column="Name" original="Reference Overwrite">Referencia (Sobreescribe)</value>
-  <value column="Description" original="System Reference - optional Overwrite">Referencia del sistema - sobreescribe la definida en la columna</value>
-  <value column="Help" original="You can overwrite the Display Type, but only use this if you aware of the consequences.">Usted puede sobreescribir el tipo de presentación, utilícelo solo si está consciente de las consecuencias.</value>
+  <value column="Name" original="Reference Overwrite">Referencia (Sobrescritura)</value>
+  <value column="Description" original="System Reference - optional Overwrite">Referencia del sistema; sobrescribe la definida en la columna.</value>
+  <value column="Help" original="You can overwrite the Display Type, but only use this if you aware of the consequences.">Puede sobrescribir el tipo de presentación. Utilice esta opción solo si conoce sus consecuencias.</value>
   <value column="Placeholder" original=""/>
  </row>
  <row id="13755" trl="Y">
@@ -358,14 +358,14 @@ Correo electrónico de la persona responsable del sistema registrada en la tiend
  </row>
  <row id="53375" trl="Y">
   <value column="Name" original="Resource">Recurso</value>
-  <value column="Description" original="Resource">Recurso</value>
-  <value column="Help" original="Select the manufacturing resource (previously defined) where you want to execute the operation. For the product costing, the Resource rate is taken from the cost element introduced in the window Product Costing.">Seleccione el recurso de manufactura (definido previamente) donde quiera ejecutar la operación. Para el costo de producto, la tasa recurso es tomada desde el elemento de costo introducido en la ventana Costeo Producto.</value>
+  <value column="Description" original="Resource">Recurso.</value>
+  <value column="Help" original="Select the manufacturing resource (previously defined) where you want to execute the operation. For the product costing, the Resource rate is taken from the cost element introduced in the window Product Costing.">Seleccione el recurso de fabricación definido previamente donde se ejecutará la operación. Para calcular el costo del producto, la tarifa del recurso se obtiene del elemento de costo ingresado en la ventana Costeo de Producto.</value>
   <value column="Placeholder" original=""/>
  </row>
  <row id="53378" trl="Y">
   <value column="Name" original="Business Partner ">Socio Comercial</value>
-  <value column="Description" original="Identifies a Business Partner to Subcontrating">Identifica un Socio Comercial para Subcontratar</value>
-  <value column="Help" original="A Business Partner is anyone with whom you transact.  This can include Vendor, Customer, Employee or Salesperson">Un Socio Comercial es alguien con el que hace transacciones. Esto puede incluir proveedores, clientes, empleados o vendedores</value>
+  <value column="Description" original="Identifies a Business Partner to Subcontrating">Identifica a un Socio Comercial para subcontratar.</value>
+  <value column="Help" original="A Business Partner is anyone with whom you transact.  This can include Vendor, Customer, Employee or Salesperson">Un Socio Comercial es una persona o entidad con la que se realizan transacciones. Puede incluir proveedores, clientes, empleados o vendedores.</value>
   <value column="Placeholder" original=""/>
  </row>
  <row id="53380" trl="Y">
@@ -406,8 +406,8 @@ Correo electrónico de la persona responsable del sistema registrada en la tiend
  </row>
  <row id="53513" trl="Y">
   <value column="Name" original="Resource">Recurso</value>
-  <value column="Description" original="Resource">Recurso</value>
-  <value column="Help" original="A manufacturing resource is a place where a product will be made.">Un recurso de manufactura es un lugar donde un producto se fabrica.</value>
+  <value column="Description" original="Resource">Recurso.</value>
+  <value column="Help" original="A manufacturing resource is a place where a product will be made.">Un recurso de fabricación es el lugar donde se fabrica un producto.</value>
   <value column="Placeholder" original=""/>
  </row>
  <row id="53517" trl="Y">
@@ -482,7 +482,7 @@ Este campo muestra la suma de los montos del producto que ha tenido movimientos.
  </row>
  <row id="54133" trl="Y">
   <value column="Name" original="Resource/Plant">Recurso/Planta</value>
-  <value column="Description" original="Resource/Plant">Recurso/Planta</value>
+  <value column="Description" original="Resource/Plant">Recurso/Planta.</value>
   <value column="Help" original=""/>
   <value column="Placeholder" original=""/>
  </row>
@@ -519,13 +519,13 @@ Para un Pedido de Manufactura es la fecha cuand el último movimiento de pedido 
   <value column="Placeholder" original=""/>
  </row>
  <row id="54205" trl="Y">
-  <value column="Name" original="Transit Warehouse">Almacén Tránsito</value>
+  <value column="Name" original="Transit Warehouse">Depósito Tránsito</value>
   <value column="Description" original="Storage Warehouse and Service Point">Depósito y Punto de Servicio</value>
   <value column="Help" original="The Warehouse identifies a unique Warehouse where products are stored or Services are provided.">El Depósito identifica un punto único donde los productos son almacenados o los servicios se proveen.</value>
   <value column="Placeholder" original=""/>
  </row>
  <row id="54381" trl="Y">
-  <value column="Name" original="Target Warehouse">Almacén Destino</value>
+  <value column="Name" original="Target Warehouse">Depósito Destino</value>
   <value column="Description" original="Target Warehouse and Service Point">Depósito Destino y Punto de Servicio</value>
   <value column="Help" original="The Warehouse identifies a unique Warehouse where products are stored or Services are provided.">El Depósito identifica un punto único donde los productos son almacenados o los servicios se proveen.</value>
   <value column="Placeholder" original=""/>
@@ -761,9 +761,9 @@ Las fechas Válido desde y Válido hasta indican el período de tiempo a utiliza
   <value column="Placeholder" original=""/>
  </row>
  <row id="200585" trl="Y">
-  <value column="Name" original="Only Currency">Sólo Moneda</value>
-  <value column="Description" original="Restrict accepting only this currency">Restringe para aceptar sólo la moneda actual</value>
-  <value column="Help" original="The Only Currency field indicates that this bank account accepts only the currency identified here.">El campo Sólo Moneda indica que esta cuenta sólo acepta la moneda identificada aquí.</value>
+  <value column="Name" original="Only Currency">Solo Moneda</value>
+  <value column="Description" original="Restrict accepting only this currency">Restringe la aceptación a la moneda actual.</value>
+  <value column="Help" original="The Only Currency field indicates that this bank account accepts only the currency identified here.">El campo Solo Moneda indica que esta cuenta acepta únicamente la moneda indicada aquí.</value>
   <value column="Placeholder" original=""/>
  </row>
  <row id="200723" trl="Y">
@@ -779,13 +779,13 @@ Las fechas Válido desde y Válido hasta indican el período de tiempo a utiliza
   <value column="Placeholder" original=""/>
  </row>
  <row id="200858" trl="Y">
-  <value column="Name" original="Reference Overwrite">Sobreescribe Referencia</value>
-  <value column="Description" original="System Reference - optional Overwrite">Referencia del Sistema - opcional Sobreescribe</value>
-  <value column="Help" original="You can overwrite the Display Type, but only use this if you aware of the consequences.">Puede sobreescribir el tipo de despliegue, pero solo use esto si es consciente de las consecuencias</value>
+  <value column="Name" original="Reference Overwrite">Sobrescribe Referencia</value>
+  <value column="Description" original="System Reference - optional Overwrite">Referencia del sistema; sobrescritura opcional.</value>
+  <value column="Help" original="You can overwrite the Display Type, but only use this if you aware of the consequences.">Puede sobrescribir el tipo de visualización. Hágalo solo si conoce las consecuencias.</value>
   <value column="Placeholder" original=""/>
  </row>
  <row id="200948" trl="Y">
-  <value column="Name" original="Attachment Store">Almacén Anexos</value>
+  <value column="Name" original="Attachment Store">Depósito Anexos</value>
   <value column="Description" original=""/>
   <value column="Help" original=""/>
   <value column="Placeholder" original=""/>
@@ -863,19 +863,19 @@ Las fechas Válido desde y Válido hasta indican el período de tiempo a utiliza
   <value column="Placeholder" original=""/>
  </row>
  <row id="201272" trl="Y">
-  <value column="Name" original="Dry Ice Weight (For FedEx only)">Peso Hielo Seco (solo para Fedex)</value>
+  <value column="Name" original="Dry Ice Weight (For FedEx only)">Peso de Hielo Seco (solo para FedEx)</value>
   <value column="Description" original=""/>
   <value column="Help" original=""/>
   <value column="Placeholder" original=""/>
  </row>
  <row id="201273" trl="Y">
-  <value column="Name" original="Hold At Location (For FedEx only)">Mantener en la Dirección (solo para Fedex)</value>
+  <value column="Name" original="Hold At Location (For FedEx only)">Mantener en la Dirección (solo para FedEx)</value>
   <value column="Description" original=""/>
   <value column="Help" original=""/>
   <value column="Placeholder" original=""/>
  </row>
  <row id="201274" trl="Y">
-  <value column="Name" original="Hold Address (For FedEx only)">Dirección Mantener (solo para Fedex)</value>
+  <value column="Name" original="Hold Address (For FedEx only)">Dirección a Mantener (solo para FedEx)</value>
   <value column="Description" original=""/>
   <value column="Help" original=""/>
   <value column="Placeholder" original=""/>
@@ -905,15 +905,15 @@ Las fechas Válido desde y Válido hasta indican el período de tiempo a utiliza
   <value column="Placeholder" original=""/>
  </row>
  <row id="202234" trl="Y">
-  <value column="Name" original="Sql WHERE">Sql WHERE</value>
-  <value column="Description" original="Fully qualified SQL WHERE clause">Cláusula Sql WHERE completamente calificada</value>
-  <value column="Help" original="The Where Clause indicates the SQL WHERE clause to use for record selection. It must include the WHERE itself. Fully qualified means &quot;tablename.columnname&quot;.">La cláusula Where indica la cláusula SQL WHERE a usar para seleccionar los registros.  No incluya la palabra WHERE.  Completamente calidifcado significa que las columnas se deben mencionar como "tablename.columnname".</value>
+  <value column="Name" original="Sql WHERE">SQL WHERE</value>
+  <value column="Description" original="Fully qualified SQL WHERE clause">Cláusula SQL WHERE completamente calificada.</value>
+  <value column="Help" original="The Where Clause indicates the SQL WHERE clause to use for record selection. It must include the WHERE itself. Fully qualified means &quot;tablename.columnname&quot;.">La cláusula SQL WHERE define el criterio para seleccionar registros. No incluya la palabra WHERE. «Completamente calificada» significa que las columnas deben indicarse como "tablename.columnname".</value>
   <value column="Placeholder" original=""/>
  </row>
  <row id="202235" trl="Y">
-  <value column="Name" original="Sql FROM">Sql FROM</value>
-  <value column="Description" original="SQL FROM clause">Cláusula Sql FROM</value>
-  <value column="Help" original="The Select Clause indicates the SQL FROM clause to use for selecting the record for a measure calculation. It can have JOIN clauses. It must include the FROM itself.">La cláusula FROM indica la cláusula a utilizar para seleccionar los registros.  Puede tener cláusulas JOIN.  No incluya la palabra FROM.</value>
+  <value column="Name" original="Sql FROM">SQL FROM</value>
+  <value column="Description" original="SQL FROM clause">Cláusula SQL FROM.</value>
+  <value column="Help" original="The Select Clause indicates the SQL FROM clause to use for selecting the record for a measure calculation. It can have JOIN clauses. It must include the FROM itself.">La cláusula FROM indica las tablas de las que se seleccionarán los registros. Puede incluir cláusulas JOIN. No incluya la palabra FROM.</value>
   <value column="Placeholder" original=""/>
  </row>
  <row id="202252" trl="Y">
@@ -929,9 +929,9 @@ Las fechas Válido desde y Válido hasta indican el período de tiempo a utiliza
   <value column="Placeholder" original=""/>
  </row>
  <row id="202443" trl="Y">
-  <value column="Name" original="Purchase Order Line">Línea del Pedido de Compra</value>
-  <value column="Description" original="Purchase Order Line">Línea del Pedido de Compra</value>
-  <value column="Help" original="The Purchase Order Line is a unique identifier for a line in an order.">La línea de pedido de compra es un identificador único para una línea en un pedido</value>
+  <value column="Name" original="Purchase Order Line">Línea del Pedido de Compras</value>
+  <value column="Description" original="Purchase Order Line">Línea del Pedido de Compras</value>
+  <value column="Help" original="The Purchase Order Line is a unique identifier for a line in an order.">La línea de Pedido de Compras es un identificador único para una línea en un pedido</value>
   <value column="Placeholder" original=""/>
  </row>
  <row id="203108" trl="Y">
@@ -965,9 +965,9 @@ Las fechas Válido desde y Válido hasta indican el período de tiempo a utiliza
   <value column="Placeholder" original=""/>
  </row>
  <row id="205705" trl="Y">
-  <value column="Name" original="To Business Partner ">Socio Comercial de Destino</value>
-  <value column="Description" original="Identifies a Business Partner">Identifica un Socio Comercial</value>
-  <value column="Help" original="A Business Partner is anyone with whom you transact.  This can include Vendor, Customer, Employee or Salesperson">Un Socio Comercial es cualquier persona o entidad con la que se realizan transacciones. Puede ser un Proveedor, Cliente, Empleado o Vendedor</value>
+  <value column="Name" original="To Business Partner ">Socio Comercial de Origen</value>
+  <value column="Description" original="Identifies a Business Partner">Identifica a un Socio Comercial.</value>
+  <value column="Help" original="A Business Partner is anyone with whom you transact.  This can include Vendor, Customer, Employee or Salesperson">Un Socio Comercial es cualquier persona o entidad con la que se realizan transacciones. Puede ser proveedor, cliente, empleado o vendedor.</value>
   <value column="Placeholder" original=""/>
  </row>
  <row id="205831" trl="Y">

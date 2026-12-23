@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!--iDempiere(r) Release 13_2026-03-09 -Smart Suite ERP, CRM and SCM- (c) 1999-2026 iDempiere(r); Implementation: iDempiere - by nube ERP--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="es_PY" table="AD_Ref_List">
+<!--iDempiere(r) Release 13_2026-03-09 -Smart Suite ERP, CRM and SCM- (c) 1999-2026 iDempiere(r); Implementation: iDempiere - nube ERP (tm)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="es_PY" table="AD_Ref_List">
  <row id="51" trl="Y">
   <value column="Name" original="Organization">Organización</value>
   <value column="Description" original=""/>
@@ -18,27 +18,27 @@
  </row>
  <row id="91" trl="Y">
   <value column="Name" original="List Validation">Lista de Validación</value>
-  <value column="Description" original="List Validation">Lista de Validación</value>
+  <value column="Description" original="List Validation">Lista de validación.</value>
  </row>
  <row id="92" trl="Y">
   <value column="Name" original="DataType">Tipo de Dato</value>
-  <value column="Description" original="DataType">Tipo de Dato</value>
+  <value column="Description" original="DataType">Tipo de dato.</value>
  </row>
  <row id="93" trl="Y">
   <value column="Name" original="Table Validation">Validación de Tabla</value>
-  <value column="Description" original="Table Validation">Validación de Tabla</value>
+  <value column="Description" original="Table Validation">Validación de tabla.</value>
  </row>
  <row id="100" trl="Y">
   <value column="Name" original="SQL">SQL</value>
-  <value column="Description" original="SQL">SQL</value>
+  <value column="Description" original="SQL">SQL.</value>
  </row>
  <row id="101" trl="Y">
   <value column="Name" original="Java Language">Idioma Java</value>
-  <value column="Description" original="Java Language">Idioma Java</value>
+  <value column="Description" original="Java Language">Idioma Java.</value>
  </row>
  <row id="102" trl="Y">
-  <value column="Name" original="Java Script">Java Script</value>
-  <value column="Description" original="ECMA Script">ECMA Script</value>
+  <value column="Name" original="Java Script">JavaScript</value>
+  <value column="Description" original="ECMA Script">ECMAScript.</value>
  </row>
  <row id="103" trl="Y">
   <value column="Name" original="Window">Ventana</value>
@@ -57,7 +57,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="107" trl="Y">
-  <value column="Name" original="Error">ID de Error</value>
+  <value column="Name" original="Error">Error</value>
   <value column="Description" original=""/>
  </row>
  <row id="108" trl="Y">
@@ -69,7 +69,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="110" trl="Y">
-  <value column="Name" original="Single Record">Mostrar solo un Registro</value>
+  <value column="Name" original="Single Record">Mostrar Solo un Registro</value>
   <value column="Description" original=""/>
  </row>
  <row id="111" trl="Y">
@@ -81,32 +81,32 @@
   <value column="Description" original=""/>
  </row>
  <row id="113" trl="Y">
-  <value column="Name" original="Query Only">Sólo Consulta</value>
+  <value column="Name" original="Query Only">Solo Consulta</value>
   <value column="Description" original=""/>
  </row>
  <row id="114" trl="Y">
   <value column="Name" original="Spot">TRM</value>
-  <value column="Description" original="Spot Conversation Rate Type">Tipo de Tasa de Conversión TRM</value>
+  <value column="Description" original="Spot Conversation Rate Type">Tipo de tasa de conversión TRM.</value>
  </row>
  <row id="115" trl="Y">
   <value column="Name" original="Period End">Fin de Período</value>
-  <value column="Description" original="Period Conversion Type">Tipo de Conversión del Período</value>
+  <value column="Description" original="Period Conversion Type">Tipo de conversión del período.</value>
  </row>
  <row id="116" trl="Y">
   <value column="Name" original="Standard Calendar Period">Período de Calendario Estándar</value>
-  <value column="Description" original="Periods with non overlapping calendar days">Períodos de calendario sin días de traslape</value>
+  <value column="Description" original="Periods with non overlapping calendar days">Períodos de calendario sin solapamiento.</value>
  </row>
  <row id="117" trl="Y">
   <value column="Name" original="Adjustment Period">Período de Ajuste</value>
-  <value column="Description" original="Period without calendar days">Período sin días calendario</value>
+  <value column="Description" original="Period without calendar days">Período sin días calendario.</value>
  </row>
  <row id="118" trl="Y">
   <value column="Name" original="Account">Cuenta</value>
-  <value column="Description" original="Account Element">Elemento de la Cuenta</value>
+  <value column="Description" original="Account Element">Elemento de la cuenta.</value>
  </row>
  <row id="119" trl="Y">
   <value column="Name" original="User defined">Definido por el Usuario</value>
-  <value column="Description" original="User defined element">Elemento definido por el usuario</value>
+  <value column="Description" original="User defined element">Elemento definido por el usuario.</value>
  </row>
  <row id="120" trl="Y">
   <value column="Name" original="Asset">Activo</value>
@@ -134,15 +134,15 @@
  </row>
  <row id="126" trl="Y">
   <value column="Name" original="Natural">Natural</value>
-  <value column="Description" original="Natural sign of the Account Type">Signo natural del tipo de cuenta</value>
+  <value column="Description" original="Natural sign of the Account Type">Signo natural del tipo de cuenta.</value>
  </row>
  <row id="127" trl="Y">
   <value column="Name" original="Debit">Debe</value>
-  <value column="Description" original="Debit Balance Account">Cuenta de Saldo Deudor</value>
+  <value column="Description" original="Debit Balance Account">Cuenta de Saldo Deudor.</value>
  </row>
  <row id="128" trl="Y">
   <value column="Name" original="Credit">Haber</value>
-  <value column="Description" original="Credit Balance Account">Cuenta de Saldo Acreedor</value>
+  <value column="Description" original="Credit Balance Account">Cuenta de Saldo Acreedor.</value>
  </row>
  <row id="129" trl="Y">
   <value column="Name" original="Menu">Menú</value>
@@ -158,7 +158,7 @@
  </row>
  <row id="132" trl="Y">
   <value column="Name" original="BPartner">Socio Comercial</value>
-  <value column="Description" original="Business Partner">Socio Comercial</value>
+  <value column="Description" original="Business Partner">Socio Comercial.</value>
  </row>
  <row id="133" trl="Y">
   <value column="Name" original="Regional Office">Oficina Regional</value>
@@ -209,24 +209,24 @@
   <value column="Description" original=""/>
  </row>
  <row id="145" trl="Y">
-  <value column="Name" original="Drop-off Location">Localización Entrega Directa</value>
+  <value column="Name" original="Drop-off Location">Dirección de entrega Directa</value>
   <value column="Description" original=""/>
  </row>
  <row id="146" trl="Y">
   <value column="Name" original="Standard Costing">Costo Estándar</value>
-  <value column="Description" original="Standard Purchase Order Price Costing">Costo Estándar del pedido de compra</value>
+  <value column="Description" original="Standard Purchase Order Price Costing">Costo estándar del Pedido de Compras.</value>
  </row>
  <row id="147" trl="Y">
-  <value column="Name" original="Average PO">Promedio del Pedido de Compra</value>
-  <value column="Description" original="Weighted Average Purchase Order Price Costing">Costo Promedio Ponderado del pedido de compra</value>
+  <value column="Name" original="Average PO">Promedio del Pedido de Compras</value>
+  <value column="Description" original="Weighted Average Purchase Order Price Costing">Costo promedio ponderado del Pedido de Compras.</value>
  </row>
  <row id="148" trl="Y">
-  <value column="Name" original="Lifo">Ueps (Lifo)</value>
-  <value column="Description" original="Last In First Out Costing">Costeo Ultimo en entrar Primero en salir</value>
+  <value column="Name" original="Lifo">UEPS (LIFO)</value>
+  <value column="Description" original="Last In First Out Costing">Costeo: último en entrar, primero en salir.</value>
  </row>
  <row id="149" trl="Y">
-  <value column="Name" original="Fifo">Peps (Fifo)</value>
-  <value column="Description" original="First In First Out Costing">Costeo Primero en entrar Primero en Salir</value>
+  <value column="Name" original="Fifo">PEPS (FIFO)</value>
+  <value column="Description" original="First In First Out Costing">Costeo: primero en entrar, primero en salir.</value>
  </row>
  <row id="150" trl="Y">
   <value column="Name" original="International GAAP">GAAP Internacional</value>
@@ -238,27 +238,27 @@
  </row>
  <row id="152" trl="Y">
   <value column="Name" original="German HGB">HGB Alemania</value>
-  <value column="Description" original="German HGB">HGB Alemania</value>
+  <value column="Description" original="German HGB">HGB de Alemania.</value>
  </row>
  <row id="153" trl="Y">
   <value column="Name" original="Actual">Real</value>
-  <value column="Description" original="Actual Postings">Aplicación Actual</value>
+  <value column="Description" original="Actual Postings">Aplicación real.</value>
  </row>
  <row id="154" trl="Y">
   <value column="Name" original="Budget">Presupuesto</value>
-  <value column="Description" original="Budget Postings">Aplicación de Presupuesto</value>
+  <value column="Description" original="Budget Postings">Aplicación de presupuesto.</value>
  </row>
  <row id="155" trl="Y">
   <value column="Name" original="Commitment">Compromisos</value>
-  <value column="Description" original="External Encumbrance or Commitment Postings">Aplicación de compromisos</value>
+  <value column="Description" original="External Encumbrance or Commitment Postings">Aplicación de compromisos.</value>
  </row>
  <row id="156" trl="Y">
   <value column="Name" original="Statistical">Estadística</value>
-  <value column="Description" original="Statistical Postings">Aplicación Estadística</value>
+  <value column="Description" original="Statistical Postings">Aplicación estadística.</value>
  </row>
  <row id="157" trl="Y">
   <value column="Name" original="Local">Local</value>
-  <value column="Description" original="Local &lt;-">Sólo publicación-sin réplica- los suscriptores solamente pueden leer</value>
+  <value column="Description" original="Local &lt;-">Solo publicación, sin réplica; los suscriptores solo pueden leer.</value>
  </row>
  <row id="159" trl="Y">
   <value column="Name" original="Merge">Mezclar</value>
@@ -302,27 +302,27 @@
  </row>
  <row id="178" trl="Y">
   <value column="Name" original="Complete">Completar</value>
-  <value column="Description" original="Generate documents and complete transaction">Genera los documentos y completa la transacción</value>
+  <value column="Description" original="Generate documents and complete transaction">Genera los documentos y completa la transacción.</value>
  </row>
  <row id="179" trl="Y">
   <value column="Name" original="Approve">Aprobar</value>
-  <value column="Description" original="Approve this transaction">Aprueba esta transacción</value>
+  <value column="Description" original="Approve this transaction">Aprueba esta transacción.</value>
  </row>
  <row id="180" trl="Y">
   <value column="Name" original="Reject">Rechazar</value>
-  <value column="Description" original="Reject the approval of the document. ">Rechaza la aprobación del documento</value>
+  <value column="Description" original="Reject the approval of the document. ">Rechaza la aprobación del documento.</value>
  </row>
  <row id="181" trl="Y">
   <value column="Name" original="Post">Aplicar</value>
-  <value column="Description" original="Post transaction">Aplica la transacción</value>
+  <value column="Description" original="Post transaction">Aplica la transacción.</value>
  </row>
  <row id="182" trl="Y">
   <value column="Name" original="Void">Anular</value>
-  <value column="Description" original="Set all quantities to zero and complete transaction">Pone a cero las cantidades y completa la transacción</value>
+  <value column="Description" original="Set all quantities to zero and complete transaction">Pone a cero las cantidades y completa la transacción.</value>
  </row>
  <row id="183" trl="Y">
   <value column="Name" original="Close">Cerrar</value>
-  <value column="Description" original="Finally close this transaction. It cannot be re-activated.">Cierre final de esta transacción. No podrá ser reactivada</value>
+  <value column="Description" original="Finally close this transaction. It cannot be re-activated.">Cierre final de esta transacción. No podrá ser reactivada.</value>
  </row>
  <row id="184" trl="Y">
   <value column="Name" original="Reverse - Correct">Revertir - Corregir</value>
@@ -334,7 +334,7 @@
  </row>
  <row id="187" trl="Y">
   <value column="Name" original="Invalidate">Invalidar</value>
-  <value column="Description" original="Invalidate Document">Invalidar Documento</value>
+  <value column="Description" original="Invalidate Document">Invalida el documento.</value>
  </row>
  <row id="188" trl="Y">
   <value column="Name" original="Re-activate">Reactivar</value>
@@ -342,7 +342,7 @@
  </row>
  <row id="189" trl="Y">
   <value column="Name" original="&lt;None&gt;" xml:space="preserve"><![CDATA[<Ninguno>]]></value>
-  <value column="Description" original="No action">Sin acción</value>
+  <value column="Description" original="No action">Sin acción.</value>
  </row>
  <row id="190" trl="Y">
   <value column="Name" original="Unknown">Desconocido</value>
@@ -354,27 +354,27 @@
  </row>
  <row id="198" trl="Y">
   <value column="Name" original="None">Ninguno</value>
-  <value column="Description" original="No Conversion Rate">No existe la tasa de conversión</value>
+  <value column="Description" original="No Conversion Rate">No existe la tasa de conversión.</value>
  </row>
  <row id="199" trl="Y">
   <value column="Name" original="Fixed">Fijo</value>
-  <value column="Description" original="Euro Fixed Currency">Moneda Euro Fija</value>
+  <value column="Description" original="Euro Fixed Currency">Moneda fija en euros.</value>
  </row>
  <row id="200" trl="Y">
   <value column="Name" original="Average">Promedio</value>
-  <value column="Description" original="Average Rates">Tasas Promedio</value>
+  <value column="Description" original="Average Rates">Tasas promedio.</value>
  </row>
  <row id="201" trl="Y">
   <value column="Name" original="Company">Compañía</value>
-  <value column="Description" original="Company Rate">Tasa del Grupo Empresarial</value>
+  <value column="Description" original="Company Rate">Tasa del Grupo Empresarial.</value>
  </row>
  <row id="202" trl="Y">
   <value column="Name" original="User Type">Tipo de Usuario</value>
-  <value column="Description" original="User Rate Type">Tipo de Tasa del Usuario</value>
+  <value column="Description" original="User Rate Type">Tipo de cambio del usuario.</value>
  </row>
  <row id="203" trl="Y">
   <value column="Name" original="Manual Rate">Tasa Manual</value>
-  <value column="Description" original="Manual Rate">Tasa Manual</value>
+  <value column="Description" original="Manual Rate">Tasa manual.</value>
  </row>
  <row id="204" trl="Y">
   <value column="Name" original="On Credit Order">Pedido a Crédito</value>
@@ -417,24 +417,24 @@
   <value column="Description" original=""/>
  </row>
  <row id="214" trl="Y">
-  <value column="Name" original="After Order delivered">Después de Entregado el Pedido</value>
-  <value column="Description" original="Invoice for every order">Factura para cada pedido</value>
+  <value column="Name" original="After Order delivered">Después de la entrega del Pedido</value>
+  <value column="Description" original="Invoice for every order">Factura para cada pedido.</value>
  </row>
  <row id="215" trl="Y">
-  <value column="Name" original="After Delivery">Después de Entrega</value>
-  <value column="Description" original="Invoice per Delivery">Factura por entrega</value>
+  <value column="Name" original="After Delivery">Después de la entrega</value>
+  <value column="Description" original="Invoice per Delivery">Factura por entrega.</value>
  </row>
  <row id="216" trl="Y">
-  <value column="Name" original="Customer Schedule after Delivery">Programa del Cliente Después de Entrega</value>
-  <value column="Description" original="Invoice per Customer Invoice Schedule">Factura según el programa de Facturación del Cliente</value>
+  <value column="Name" original="Customer Schedule after Delivery">Programa del Cliente Después de la entrega</value>
+  <value column="Description" original="Invoice per Customer Invoice Schedule">Factura según el programa de facturación del cliente.</value>
  </row>
  <row id="217" trl="Y">
   <value column="Name" original="After Payment">Después del Cobro</value>
-  <value column="Description" original="After full payment has been received for the order">Después del cobro</value>
+  <value column="Description" original="After full payment has been received for the order">Después del cobro.</value>
  </row>
  <row id="218" trl="Y">
   <value column="Name" original="Availability">Disponibilidad</value>
-  <value column="Description" original="As soon as an item becomes available">Tan pronto como el artículo esté disponible</value>
+  <value column="Description" original="As soon as an item becomes available">Tan pronto como el artículo esté disponible.</value>
  </row>
  <row id="219" trl="Y">
   <value column="Name" original="Complete Line">Línea Completa</value>
@@ -446,7 +446,7 @@
  </row>
  <row id="221" trl="Y">
   <value column="Name" original="Immediate">Inmediato</value>
-  <value column="Description" original="Immediate Invoice">Facturación Inmediata</value>
+  <value column="Description" original="Immediate Invoice">Facturación inmediata.</value>
  </row>
  <row id="222" trl="Y">
   <value column="Name" original="Pickup">Recolección</value>
@@ -462,35 +462,35 @@
  </row>
  <row id="225" trl="Y">
   <value column="Name" original="Freight included">Flete Incluido</value>
-  <value column="Description" original="Freight cost included">Costo de flete incluido</value>
+  <value column="Description" original="Freight cost included">Costo de entrega incluido.</value>
  </row>
  <row id="226" trl="Y">
   <value column="Name" original="Fix price">Precio Fijo</value>
-  <value column="Description" original="Fixed freight price">Precio fijo de flete</value>
+  <value column="Description" original="Fixed freight price">Precio fijo de entrega.</value>
  </row>
  <row id="227" trl="Y">
   <value column="Name" original="Calculated">Calculado</value>
-  <value column="Description" original="Calculated based on Product Freight Rule">Cálculo basado en la regla de flete del producto</value>
+  <value column="Description" original="Calculated based on Product Freight Rule">Cálculo basado en la regla de entrega del producto.</value>
  </row>
  <row id="228" trl="Y">
   <value column="Name" original="Line">Línea</value>
-  <value column="Description" original="Entered at Line level">Introducido al nivel de línea</value>
+  <value column="Description" original="Entered at Line level">Introducido en el nivel de línea.</value>
  </row>
  <row id="229" trl="Y">
   <value column="Name" original="High">Alta</value>
-  <value column="Description" original="High priority">Prioridad Alta</value>
+  <value column="Description" original="High priority">Prioridad Alta.</value>
  </row>
  <row id="230" trl="Y">
   <value column="Name" original="Medium">Media</value>
-  <value column="Description" original="Medium Priority">Prioridad Media</value>
+  <value column="Description" original="Medium Priority">Prioridad media.</value>
  </row>
  <row id="231" trl="Y">
   <value column="Name" original="Low">Baja</value>
-  <value column="Description" original="Low priority">Prioridad Baja</value>
+  <value column="Description" original="Low priority">Prioridad Baja.</value>
  </row>
  <row id="232" trl="Y">
-  <value column="Name" original="Whole Number .00">Número Entero .00</value>
-  <value column="Description" original="Number w/o decimals">Número sin decimales</value>
+  <value column="Name" original="Whole Number .00">Nº Entero .00</value>
+  <value column="Description" original="Number w/o decimals">Nº sin decimales.</value>
  </row>
  <row id="233" trl="Y">
   <value column="Name" original="No Rounding">No Redondear</value>
@@ -513,7 +513,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="239" trl="Y">
-  <value column="Name" original="Last PO Price">Último Precio del Pedido de Compra</value>
+  <value column="Name" original="Last PO Price">Último Precio del Pedido de Compras</value>
   <value column="Description" original=""/>
  </row>
  <row id="240" trl="Y">
@@ -578,7 +578,7 @@
  </row>
  <row id="259" trl="Y">
   <value column="Name" original="Close Period">Cerrar Período</value>
-  <value column="Description" original="Soft close - can be re-opened">Cierre suave - puede ser reabierto</value>
+  <value column="Description" original="Soft close - can be re-opened">Cierre temporal; se puede volver a abrir.</value>
  </row>
  <row id="260" trl="Y">
   <value column="Name" original="Permanently Close Period">Cerrar Período Permanentemente</value>
@@ -609,7 +609,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="268" trl="Y">
-  <value column="Name" original="Error">ID de Error</value>
+  <value column="Name" original="Error">Error</value>
   <value column="Description" original=""/>
  </row>
  <row id="269" trl="Y">
@@ -626,51 +626,51 @@
  </row>
  <row id="272" trl="Y">
   <value column="Name" original="Organization">Organización</value>
-  <value column="Description" original="Owning Organization">Organización Poseedora</value>
+  <value column="Description" original="Owning Organization">Organización propietaria.</value>
  </row>
  <row id="273" trl="Y">
   <value column="Name" original="Account">Cuenta</value>
-  <value column="Description" original="Natural Account">Cuenta Natural</value>
+  <value column="Description" original="Natural Account">Cuenta natural.</value>
  </row>
  <row id="274" trl="Y">
   <value column="Name" original="Product">Producto</value>
-  <value column="Description" original="Product">Producto</value>
+  <value column="Description" original="Product">Producto.</value>
  </row>
  <row id="275" trl="Y">
   <value column="Name" original="BPartner">Socio Comercial</value>
-  <value column="Description" original="Business Partner">Socio Comercial</value>
+  <value column="Description" original="Business Partner">Socio Comercial.</value>
  </row>
  <row id="276" trl="Y">
   <value column="Name" original="Org Trx">Org. Transacción</value>
-  <value column="Description" original="Transaction Organization">Transacción de la Organización</value>
+  <value column="Description" original="Transaction Organization">Transacción de la organización.</value>
  </row>
  <row id="277" trl="Y">
-  <value column="Name" original="Location From">Dirección desde</value>
-  <value column="Description" original="Location From">Localización Desde</value>
+  <value column="Name" original="Location From">Dirección de Origen</value>
+  <value column="Description" original="Location From">Dirección de origen.</value>
  </row>
  <row id="278" trl="Y">
-  <value column="Name" original="Location To">Dirección a</value>
-  <value column="Description" original="Location To">Localización A</value>
+  <value column="Name" original="Location To">Dirección de Destino</value>
+  <value column="Description" original="Location To">Dirección de destino.</value>
  </row>
  <row id="279" trl="Y">
   <value column="Name" original="Sales Region">Región de Ventas</value>
-  <value column="Description" original="Sales Region">Región de Ventas</value>
+  <value column="Description" original="Sales Region">Región de Ventas.</value>
  </row>
  <row id="280" trl="Y">
   <value column="Name" original="Project">Proyecto</value>
-  <value column="Description" original="Project">Proyecto</value>
+  <value column="Description" original="Project">Proyecto.</value>
  </row>
  <row id="281" trl="Y">
   <value column="Name" original="Campaign">Campaña</value>
-  <value column="Description" original="Marketing Campaign">Campaña de Mercadotecnia</value>
+  <value column="Description" original="Marketing Campaign">Campaña de Marketing.</value>
  </row>
  <row id="282" trl="Y">
   <value column="Name" original="User Element List 1">Lista Elemento 1</value>
-  <value column="Description" original="User Element List 1">Lista Elemento 1</value>
+  <value column="Description" original="User Element List 1">Lista de elemento 1.</value>
  </row>
  <row id="283" trl="Y">
   <value column="Name" original="User Element List 2">Lista Elemento 2</value>
-  <value column="Description" original="User Element List 2">Lista Elemento 2</value>
+  <value column="Description" original="User Element List 2">Lista Elemento 2.</value>
  </row>
  <row id="284" trl="Y">
   <value column="Name" original="Organization">Organización</value>
@@ -678,7 +678,7 @@
  </row>
  <row id="285" trl="Y">
   <value column="Name" original="BoM">LDM</value>
-  <value column="Description" original="Bill of Materials">Lista de Materiales</value>
+  <value column="Description" original="Bill of Materials">Lista de materiales.</value>
  </row>
  <row id="286" trl="Y">
   <value column="Name" original="Project">Proyecto</value>
@@ -721,7 +721,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="308" trl="Y">
-  <value column="Name" original="Sales Order">Pedido de Venta</value>
+  <value column="Name" original="Sales Order">Pedido de Ventas</value>
   <value column="Description" original=""/>
  </row>
  <row id="312" trl="Y">
@@ -750,7 +750,7 @@
  </row>
  <row id="318" trl="Y">
   <value column="Name" original="Activity">Actividad</value>
-  <value column="Description" original="Business Activity">Actividad Comercial</value>
+  <value column="Description" original="Business Activity">Actividad Comercial.</value>
  </row>
  <row id="319" trl="Y">
   <value column="Name" original="Activity">Actividad</value>
@@ -781,7 +781,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="327" trl="Y">
-  <value column="Name" original="Limit (PO) Price">Precio Límite (Pedido de Compra)</value>
+  <value column="Name" original="Limit (PO) Price">Precio Límite (Pedido de Compras)</value>
   <value column="Description" original=""/>
  </row>
  <row id="328" trl="Y">
@@ -789,7 +789,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="329" trl="Y">
-  <value column="Name" original="Purchase Order">Pedido de Compra</value>
+  <value column="Name" original="Purchase Order">Pedido de Compras</value>
   <value column="Description" original=""/>
  </row>
  <row id="330" trl="Y">
@@ -850,7 +850,7 @@
  </row>
  <row id="345" trl="Y">
   <value column="Name" original="Prepare">Preparar</value>
-  <value column="Description" original="Check Document consistency and check Inventory">Chequear consistencia del documento y chequear inventarios</value>
+  <value column="Description" original="Check Document consistency and check Inventory">Verificar la coherencia del documento y el inventario.</value>
  </row>
  <row id="346" trl="Y">
   <value column="Name" original="Waiting Payment">Esperando Pago</value>
@@ -909,7 +909,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="360" trl="Y">
-  <value column="Name" original="Purchase Order">Pedido de Compra</value>
+  <value column="Name" original="Purchase Order">Pedido de Compras</value>
   <value column="Description" original=""/>
  </row>
  <row id="361" trl="Y">
@@ -922,7 +922,7 @@
  </row>
  <row id="363" trl="Y">
   <value column="Name" original="Form">Formulario</value>
-  <value column="Description" original="Special Forms">Formularios Especiales</value>
+  <value column="Description" original="Special Forms">Formularios Especiales.</value>
  </row>
  <row id="364" trl="Y">
   <value column="Name" original="And">Y</value>
@@ -1021,7 +1021,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="388" trl="Y">
-  <value column="Name" original="Number">Número</value>
+  <value column="Name" original="Number">Nº</value>
   <value column="Description" original=""/>
  </row>
  <row id="389" trl="Y">
@@ -1146,7 +1146,7 @@
  </row>
  <row id="419" trl="Y">
   <value column="Name" original="Purchase Card">Tarjeta de Compras</value>
-  <value column="Description" original="Corporate Purchase Card">Tarjeta de Compras Corporativa</value>
+  <value column="Description" original="Corporate Purchase Card">Tarjeta corporativa de compras.</value>
  </row>
  <row id="420" trl="Y">
   <value column="Name" original="None">Ninguno</value>
@@ -1254,7 +1254,7 @@
  </row>
  <row id="455" trl="Y">
   <value column="Name" original="Manual">Manual</value>
-  <value column="Description" original="Manual Entry">Entrada Manual</value>
+  <value column="Description" original="Manual Entry">Entrada manual.</value>
  </row>
  <row id="456" trl="Y">
   <value column="Name" original="Calculated">Calculado</value>
@@ -1305,11 +1305,11 @@
   <value column="Description" original=""/>
  </row>
  <row id="468" trl="Y">
-  <value column="Name" original="Total Debit Only">Sólo Total de Débitos</value>
+  <value column="Name" original="Total Debit Only">Solo Total de Débitos</value>
   <value column="Description" original=""/>
  </row>
  <row id="469" trl="Y">
-  <value column="Name" original="Total Credit Only">Sólo Total de Créditos</value>
+  <value column="Name" original="Total Credit Only">Solo Total de Créditos</value>
   <value column="Description" original=""/>
  </row>
  <row id="470" trl="Y">
@@ -1405,7 +1405,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="493" trl="Y">
-  <value column="Name" original="Match PO">Correspondencia del Pedido de Compra</value>
+  <value column="Name" original="Match PO">Correspondencia del Pedido de Compras</value>
   <value column="Description" original=""/>
  </row>
  <row id="496" trl="Y">
@@ -1465,11 +1465,11 @@
   <value column="Description" original=""/>
  </row>
  <row id="510" trl="Y">
-  <value column="Name" original="Average PO">Promedio (Pedido de Compra)</value>
+  <value column="Name" original="Average PO">Promedio (Pedido de Compras)</value>
   <value column="Description" original=""/>
  </row>
  <row id="511" trl="Y">
-  <value column="Name" original="Last PO Price">Último Precio del Pedido de Compra</value>
+  <value column="Name" original="Last PO Price">Último Precio del Pedido de Compras</value>
   <value column="Description" original=""/>
  </row>
  <row id="512" trl="Y">
@@ -1481,7 +1481,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="514" trl="Y">
-  <value column="Name" original="Average PO History">Promedio Histórico del Pedido de Compra</value>
+  <value column="Name" original="Average PO History">Promedio Histórico del Pedido de Compras</value>
   <value column="Description" original=""/>
  </row>
  <row id="515" trl="Y">
@@ -1573,11 +1573,11 @@
   <value column="Description" original=""/>
  </row>
  <row id="537" trl="Y">
-  <value column="Name" original="Period Credit Only">Sólo Créditos del Período</value>
+  <value column="Name" original="Period Credit Only">Solo Créditos del Período</value>
   <value column="Description" original=""/>
  </row>
  <row id="538" trl="Y">
-  <value column="Name" original="Period Debit Only">Sólo Débitos del Período</value>
+  <value column="Name" original="Period Debit Only">Solo Débitos del Período</value>
   <value column="Description" original=""/>
  </row>
  <row id="539" trl="Y">
@@ -1617,11 +1617,11 @@
   <value column="Description" original=""/>
  </row>
  <row id="548" trl="Y">
-  <value column="Name" original="Year Credit Only">Sólo Créditos en el Año</value>
+  <value column="Name" original="Year Credit Only">Solo Créditos en el Año</value>
   <value column="Description" original=""/>
  </row>
  <row id="549" trl="Y">
-  <value column="Name" original="Year Debit Only">Sólo Débitos en el Año</value>
+  <value column="Name" original="Year Debit Only">Solo Débitos en el Año</value>
   <value column="Description" original=""/>
  </row>
  <row id="550" trl="Y">
@@ -1785,8 +1785,8 @@
   <value column="Description" original=""/>
  </row>
  <row id="591" trl="Y">
-  <value column="Name" original="Accessing">Accesando</value>
-  <value column="Description" original="General Access">Acceso General</value>
+  <value column="Name" original="Accessing">Accediendo</value>
+  <value column="Description" original="General Access">Acceso general.</value>
  </row>
  <row id="592" trl="Y">
   <value column="Name" original="Reporting">Reportando</value>
@@ -1797,16 +1797,16 @@
   <value column="Description" original=""/>
  </row>
  <row id="594" trl="Y">
-  <value column="Name" original="Client only">Sólo Grupo Empresarial</value>
+  <value column="Name" original="Client only">Solo Grupo Empresarial</value>
   <value column="Description" original=""/>
  </row>
  <row id="595" trl="Y">
-  <value column="Name" original="LiFo">UePs (LiFo)</value>
-  <value column="Description" original="Last In First Out">Ultimo en entrar Primero en salir</value>
+  <value column="Name" original="LiFo">UEPS (LIFO)</value>
+  <value column="Description" original="Last In First Out">Último en entrar, primero en salir.</value>
  </row>
  <row id="596" trl="Y">
-  <value column="Name" original="FiFo">PePs (FiFo)</value>
-  <value column="Description" original="First In First Out">Primero en entrar Primero en salir</value>
+  <value column="Name" original="FiFo">PEPS (FIFO)</value>
+  <value column="Description" original="First In First Out">Primero en entrar, primero en salir.</value>
  </row>
  <row id="597" trl="Y">
   <value column="Name" original="Yearly">Anualmente</value>
@@ -1854,7 +1854,7 @@
  </row>
  <row id="608" trl="Y">
   <value column="Name" original="XOR">XOR</value>
-  <value column="Description" original="">XOR</value>
+  <value column="Description" original="">XOR.</value>
  </row>
  <row id="609" trl="Y">
   <value column="Name" original="Wait (Sleep)">Espera (Durmiendo)</value>
@@ -1934,11 +1934,11 @@
  </row>
  <row id="628" trl="Y">
   <value column="Name" original="Asynchronously">Asincrónicamente</value>
-  <value column="Description" original="Fork">Bifurcación</value>
+  <value column="Description" original="Fork">Bifurcación.</value>
  </row>
  <row id="629" trl="Y">
   <value column="Name" original="Synchronously">Sincrónicamente</value>
-  <value column="Description" original="Serial">Serial</value>
+  <value column="Description" original="Serial">En serie.</value>
  </row>
  <row id="630" trl="Y">
   <value column="Name" original="While Loop">Lazo Mientras</value>
@@ -2041,7 +2041,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="658" trl="Y">
-  <value column="Name" original="Quote Total only">Cotiza Sólo el Total</value>
+  <value column="Name" original="Quote Total only">Cotiza Solo el Total</value>
   <value column="Description" original=""/>
  </row>
  <row id="659" trl="Y">
@@ -2074,10 +2074,10 @@
  </row>
  <row id="666" trl="Y">
   <value column="Name" original="Customization">Personalización</value>
-  <value column="Description" original="Distributed Extensions should have 4 characters">Las extensiones distribuidas deben tener 4 caracteres</value>
+  <value column="Description" original="Distributed Extensions should have 4 characters">Las extensiones distribuidas deben tener 4 caracteres.</value>
  </row>
  <row id="667" trl="Y">
-  <value column="Name" original="Yes">Si</value>
+  <value column="Name" original="Yes">Sí</value>
   <value column="Description" original=""/>
  </row>
  <row id="668" trl="Y">
@@ -2109,11 +2109,11 @@
   <value column="Description" original=""/>
  </row>
  <row id="675" trl="Y">
-  <value column="Name" original="Drop Ship Confirm">Confirmación de Entrega Directa</value>
+  <value column="Name" original="Drop Ship Confirm">Confirmación de entrega Directa</value>
   <value column="Description" original=""/>
  </row>
  <row id="676" trl="Y">
-  <value column="Name" original="Ship/Receipt Confirm">Confirmación Entrega/Recibo</value>
+  <value column="Name" original="Ship/Receipt Confirm">Confirmación de Entrega/Recepción</value>
   <value column="Description" original=""/>
  </row>
  <row id="677" trl="Y">
@@ -2153,7 +2153,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="686" trl="Y">
-  <value column="Name" original="Number">Número</value>
+  <value column="Name" original="Number">Nº</value>
   <value column="Description" original=""/>
  </row>
  <row id="687" trl="Y">
@@ -2162,7 +2162,7 @@
  </row>
  <row id="688" trl="Y">
   <value column="Name" original="General">General</value>
-  <value column="Description" original="General Workflow">Flujo de Trabajo General</value>
+  <value column="Description" original="General Workflow">Flujo de Trabajo General.</value>
  </row>
  <row id="689" trl="Y">
   <value column="Name" original="Document Process">Procesador de Documentos</value>
@@ -2174,10 +2174,10 @@
  </row>
  <row id="691" trl="Y">
   <value column="Name" original="Wait Complete">Espera Condición de Completar</value>
-  <value column="Description" original="Wait Condition ok Complete Document">Condición de espera ok Completa Documento</value>
+  <value column="Description" original="Wait Condition ok Complete Document">Condición de espera: el documento está completo.</value>
  </row>
  <row id="692" trl="Y">
-  <value column="Name" original="Purchase Order">Pedido de Compra</value>
+  <value column="Name" original="Purchase Order">Pedido de Compras</value>
   <value column="Description" original=""/>
  </row>
  <row id="693" trl="Y">
@@ -2205,11 +2205,11 @@
   <value column="Description" original=""/>
  </row>
  <row id="700" trl="Y">
-  <value column="Name" original="Receivables only">Sólo CxC</value>
+  <value column="Name" original="Receivables only">Solo CxC</value>
   <value column="Description" original=""/>
  </row>
  <row id="701" trl="Y">
-  <value column="Name" original="Payables only">Sólo CxP</value>
+  <value column="Name" original="Payables only">Solo CxP</value>
   <value column="Description" original=""/>
  </row>
  <row id="702" trl="Y">
@@ -2257,8 +2257,8 @@
   <value column="Description" original="">UePs (LiFo)</value>
  </row>
  <row id="713" trl="Y">
-  <value column="Name" original="FiFo">PePs (FiFo)</value>
-  <value column="Description" original="">PePs (FiFo)</value>
+  <value column="Name" original="FiFo">PEPS (FIFO)</value>
+  <value column="Description" original="">Primero en entrar, primero en salir.</value>
  </row>
  <row id="714" trl="Y">
   <value column="Name" original="Material">Material</value>
@@ -2270,7 +2270,7 @@
  </row>
  <row id="716" trl="Y">
   <value column="Name" original="Burden (M.Overhead)">Indirecto Variable (M.Overhead)</value>
-  <value column="Description" original="Material Overhead">Indirecto del Material</value>
+  <value column="Description" original="Material Overhead">Indirecto del material.</value>
  </row>
  <row id="717" trl="Y">
   <value column="Name" original="Outside Processing">Proceso Externo</value>
@@ -2278,7 +2278,7 @@
  </row>
  <row id="718" trl="Y">
   <value column="Name" original="Resource">Recurso</value>
-  <value column="Description" original="Labor">Mano de Obra</value>
+  <value column="Description" original="Labor">Mano de obra.</value>
  </row>
  <row id="719" trl="Y">
   <value column="Name" original="Quantity">Cantidad</value>
@@ -2314,7 +2314,7 @@
  </row>
  <row id="728" trl="Y">
   <value column="Name" original="Payment Acknowledgement">Aviso de Pago</value>
-  <value column="Description" original="">Confirmación de Pago</value>
+  <value column="Description" original="">Confirmación de Pago.</value>
  </row>
  <row id="729" trl="Y">
   <value column="Name" original="Payment Error">Error en el Pago</value>
@@ -2329,7 +2329,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="732" trl="Y">
-  <value column="Name" original="EMail">Correo Electrónico</value>
+  <value column="Name" original="EMail">EMail</value>
   <value column="Description" original=""/>
  </row>
  <row id="733" trl="Y">
@@ -2341,7 +2341,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="735" trl="Y">
-  <value column="Name" original="EMail+Notice">EMail+Aviso</value>
+  <value column="Name" original="EMail+Notice">EMail + Aviso</value>
   <value column="Description" original=""/>
  </row>
  <row id="736" trl="Y">
@@ -2409,8 +2409,8 @@
   <value column="Description" original=""/>
  </row>
  <row id="752" trl="Y">
-  <value column="Name" original="Planning">Planeación</value>
-  <value column="Description" original="">Planeación</value>
+  <value column="Name" original="Planning">Planificación</value>
+  <value column="Description" original="">Planificación.</value>
  </row>
  <row id="753" trl="Y">
   <value column="Name" original="Standard Product">Producto Estándar</value>
@@ -2442,7 +2442,7 @@
  </row>
  <row id="760" trl="Y">
   <value column="Name" original="Minor">Menor</value>
-  <value column="Description" original="">Minor</value>
+  <value column="Description" original="">Menor.</value>
  </row>
  <row id="761" trl="Y">
   <value column="Name" original="Same">Mismo</value>
@@ -2530,7 +2530,7 @@
  </row>
  <row id="783" trl="Y">
   <value column="Name" original="Reservation">Reserva</value>
-  <value column="Description" original="Internal Commitment">Compromiso Interno</value>
+  <value column="Description" original="Internal Commitment">Compromiso interno.</value>
  </row>
  <row id="784" trl="Y">
   <value column="Name" original="PO Commitment only">Solamente Compromiso Compras</value>
@@ -2553,11 +2553,11 @@
   <value column="Description" original=""/>
  </row>
  <row id="789" trl="Y">
-  <value column="Name" original="Purchase Order">Pedido de Compra</value>
+  <value column="Name" original="Purchase Order">Pedido de Compras</value>
   <value column="Description" original=""/>
  </row>
  <row id="790" trl="Y">
-  <value column="Name" original="Purchase Order and Receipt">Pedido de Compra y Recibo</value>
+  <value column="Name" original="Purchase Order and Receipt">Pedido de Compras y Recibo</value>
   <value column="Description" original=""/>
  </row>
  <row id="791" trl="Y">
@@ -2577,19 +2577,19 @@
   <value column="Description" original=""/>
  </row>
  <row id="795" trl="Y">
-  <value column="Name" original="Sub Account">Sub Cuenta</value>
-  <value column="Description" original="Sub Account for Element Value">Sub Cuenta para Valor del Elemento</value>
+  <value column="Name" original="Sub Account">Subcuenta</value>
+  <value column="Description" original="Sub Account for Element Value">Subcuenta para el valor del elemento.</value>
  </row>
  <row id="796" trl="Y">
   <value column="Name" original="User Column 1">Columna 1</value>
-  <value column="Description" original="User Column 1">Columna 1</value>
+  <value column="Description" original="User Column 1">Columna 1.</value>
  </row>
  <row id="797" trl="Y">
   <value column="Name" original="User Column 2">Columna 2</value>
-  <value column="Description" original="User Column 2">Columna 2</value>
+  <value column="Description" original="User Column 2">Columna 2.</value>
  </row>
  <row id="798" trl="Y">
-  <value column="Name" original="EMail">Correo Electrónico</value>
+  <value column="Name" original="EMail">EMail</value>
   <value column="Description" original=""/>
  </row>
  <row id="799" trl="Y">
@@ -2633,8 +2633,8 @@
   <value column="Description" original=""/>
  </row>
  <row id="809" trl="Y">
-  <value column="Name" original="FiFo">PePs (FiFo)</value>
-  <value column="Description" original="">PePs (FiFo)</value>
+  <value column="Name" original="FiFo">PEPS (FIFO)</value>
+  <value column="Description" original="">Primero en entrar, primero en salir.</value>
  </row>
  <row id="810" trl="Y">
   <value column="Name" original="LiFo">UePs (LiFo)</value>
@@ -2829,23 +2829,23 @@
   <value column="Description" original=""/>
  </row>
  <row id="859" trl="Y">
-  <value column="Name" original="Codabar 2 of 7 linear">Codabar (Codigo de Barras) de 2 a 7 Linear</value>
+  <value column="Name" original="Codabar 2 of 7 linear">Codabar (Código de barras) lineal de 2 a 7</value>
   <value column="Description" original=""/>
  </row>
  <row id="860" trl="Y">
-  <value column="Name" original="Code 39  3 of 9 linear w/o Checksum">Code 39 - 3 de 9 Linear sin Checksum</value>
+  <value column="Name" original="Code 39  3 of 9 linear w/o Checksum">Code 39 - 3 de 9 Lineal sin Suma de Comprobación</value>
   <value column="Description" original=""/>
  </row>
  <row id="861" trl="Y">
-  <value column="Name" original="Codeabar linear">Codeabar Lineal</value>
+  <value column="Name" original="Codeabar linear">Codabar Lineal</value>
   <value column="Description" original=""/>
  </row>
  <row id="862" trl="Y">
-  <value column="Name" original="Code 128 dynamically switching">Code 128 Cambiar Dinamicamente</value>
-  <value column="Description" original="Barcode that dynamically switches between character sets to give the smallest possible encoding">Codigo de barras que dinamicamente cambia entre conjunto de caracteres para dar codificación más pequeña posible</value>
+  <value column="Name" original="Code 128 dynamically switching">Code 128 con cambio dinámico</value>
+  <value column="Description" original="Barcode that dynamically switches between character sets to give the smallest possible encoding">Código de barras que cambia dinámicamente entre conjuntos de caracteres para obtener la codificación más compacta posible.</value>
  </row>
  <row id="863" trl="Y">
-  <value column="Name" original="Code 128 A character set">Code 128 a, Conjunto de Caracteres</value>
+  <value column="Name" original="Code 128 A character set">Code 128 A, Conjunto de Caracteres</value>
   <value column="Description" original=""/>
  </row>
  <row id="864" trl="Y">
@@ -2853,11 +2853,11 @@
   <value column="Description" original=""/>
  </row>
  <row id="865" trl="Y">
-  <value column="Name" original="Code 128 C character set">Code 128 C,Conjunto de Caracteres</value>
+  <value column="Name" original="Code 128 C character set">Code 128 C, Conjunto de Caracteres</value>
   <value column="Description" original=""/>
  </row>
  <row id="866" trl="Y">
-  <value column="Name" original="Code 39 linear with Checksum">Code 39 Linear con Suma de Chequeo (Checksum)</value>
+  <value column="Name" original="Code 39 linear with Checksum">Code 39 Lineal con Suma de Comprobación</value>
   <value column="Description" original=""/>
  </row>
  <row id="867" trl="Y">
@@ -2866,10 +2866,10 @@
  </row>
  <row id="868" trl="Y">
   <value column="Name" original="Global Trade Item No GTIN UCC/EAN 128">Comercio Global de Artículo no GTIN UCC/EAN 128</value>
-  <value column="Description" original="Global Trade Name">Nombre de comercio global</value>
+  <value column="Description" original="Global Trade Name">Nombre de comercio global.</value>
  </row>
  <row id="869" trl="Y">
-  <value column="Name" original="Codabar Monarch linear">Codigo de Barra Monarca Linear</value>
+  <value column="Name" original="Codabar Monarch linear">Código de Barras Monarch Lineal</value>
   <value column="Description" original=""/>
  </row>
  <row id="870" trl="Y">
@@ -2881,11 +2881,11 @@
   <value column="Description" original=""/>
  </row>
  <row id="872" trl="Y">
-  <value column="Name" original="SCC-14 shipping code UCC/EAN 128">SCC-14 Codigo de Envio UCC/EAN 128</value>
+  <value column="Name" original="SCC-14 shipping code UCC/EAN 128">SCC-14 Código de entrega UCC/EAN 128</value>
   <value column="Description" original=""/>
  </row>
  <row id="873" trl="Y">
-  <value column="Name" original="Shipment ID number UCC/EAN 128">ID de Envio UCC/EAN 128</value>
+  <value column="Name" original="Shipment ID number UCC/EAN 128">ID de entrega UCC/EAN 128</value>
   <value column="Description" original=""/>
  </row>
  <row id="874" trl="Y">
@@ -2893,7 +2893,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="875" trl="Y">
-  <value column="Name" original="Code 39 USD3 with Checksum">Codigo 39 USD3 con Suma de Chequeo</value>
+  <value column="Name" original="Code 39 USD3 with Checksum">Code 39 USD-3 con Suma de Comprobación</value>
   <value column="Description" original=""/>
  </row>
  <row id="876" trl="Y">
@@ -2905,19 +2905,19 @@
   <value column="Description" original=""/>
  </row>
  <row id="878" trl="Y">
-  <value column="Name" original="SSCC-18 number UCC/EAN 128">SSCC-18 Número UCC/EAN 128</value>
+  <value column="Name" original="SSCC-18 number UCC/EAN 128">SSCC-18 Nº UCC/EAN 128</value>
   <value column="Description" original=""/>
  </row>
  <row id="879" trl="Y">
-  <value column="Name" original="Code 39 USD3 w/o Checksum">Codigo 39 USD3 sin Checksum</value>
+  <value column="Name" original="Code 39 USD3 w/o Checksum">Code 39 USD-3 sin Suma de Comprobación</value>
   <value column="Description" original=""/>
  </row>
  <row id="880" trl="Y">
-  <value column="Name" original="Code 39  3 of 9 linear with Checksum">Codigo 39 3 de 9 Linear con Checksum</value>
+  <value column="Name" original="Code 39  3 of 9 linear with Checksum">Code 39 - 3 de 9 Lineal con Suma de Comprobación</value>
   <value column="Description" original=""/>
  </row>
  <row id="882" trl="Y">
-  <value column="Name" original="Code 39 linear w/o Checksum">Codigo 39 Linear o con Suma de Chequeo (Checksum)</value>
+  <value column="Name" original="Code 39 linear w/o Checksum">Code 39 Lineal o con Suma de Comprobación</value>
   <value column="Description" original=""/>
  </row>
  <row id="883" trl="Y">
@@ -2965,7 +2965,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="894" trl="Y">
-  <value column="Name" original="Time&amp;Material max Committed">Tiempo Maximo de Material y Tiempo Comprometido</value>
+  <value column="Name" original="Time&amp;Material max Committed">Tiempo Máximo de Material y Tiempo Comprometido</value>
   <value column="Description" original=""/>
  </row>
  <row id="895" trl="Y">
@@ -3053,7 +3053,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="916" trl="Y">
-  <value column="Name" original="Write-off only">Sólo Ajuste</value>
+  <value column="Name" original="Write-off only">Solo Ajuste</value>
   <value column="Description" original=""/>
  </row>
  <row id="917" trl="Y">
@@ -3109,7 +3109,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="930" trl="Y">
-  <value column="Name" original="After Publishing">Despues de Publicar</value>
+  <value column="Name" original="After Publishing">Después de Publicar</value>
   <value column="Description" original=""/>
  </row>
  <row id="931" trl="Y">
@@ -3166,39 +3166,39 @@
  </row>
  <row id="50003" trl="Y">
   <value column="Name" original="XML File">Archivo XML</value>
-  <value column="Description" original="This type of transfer will create a XML file ">Este tipo de transferencia creara un archivo XML</value>
+  <value column="Description" original="This type of transfer will create a XML file ">Este tipo de transferencia creara un archivo XML.</value>
  </row>
  <row id="50004" trl="Y">
   <value column="Name" original="Release 2.5.2a">Versión 2.5.2a</value>
-  <value column="Description" original="Release 2.5.2a">Versión 2.5.2a</value>
+  <value column="Description" original="Release 2.5.2a">Versión 2.5.2a.</value>
  </row>
  <row id="50005" trl="Y">
   <value column="Name" original="Release 2.5.2b">Versión 2.5.2b</value>
-  <value column="Description" original="Release 2.5.2b">Versión 2.5.2b</value>
+  <value column="Description" original="Release 2.5.2b">Versión 2.5.2b.</value>
  </row>
  <row id="50006" trl="Y">
   <value column="Name" original="Release 2.5.2c">Versión 2.5.2c</value>
-  <value column="Description" original="Release 2.5.2c">Versión 2.5.2c</value>
+  <value column="Description" original="Release 2.5.2c">Versión 2.5.2c.</value>
  </row>
  <row id="50007" trl="Y">
   <value column="Name" original="Release 2.5.2d">Versión 2.5.2d</value>
-  <value column="Description" original="Release 2.5.2d">Versión 2.5.2d</value>
+  <value column="Description" original="Release 2.5.2d">Versión 2.5.2d.</value>
  </row>
  <row id="50008" trl="Y">
   <value column="Name" original="Release 2.5.2e">Versión 2.5.2e</value>
-  <value column="Description" original="Release 2.5.2e">Versión 2.5.2e</value>
+  <value column="Description" original="Release 2.5.2e">Versión 2.5.2e.</value>
  </row>
  <row id="50009" trl="Y">
   <value column="Name" original="Release 2.5.3a">Versión 2.5.3a</value>
-  <value column="Description" original="Release 2.5.3a">Versión 2.5.3a</value>
+  <value column="Description" original="Release 2.5.3a">Versión 2.5.3a.</value>
  </row>
  <row id="50010" trl="Y">
   <value column="Name" original="Release 2.5.3b">Versión 2.5.3b</value>
-  <value column="Description" original="Release 2.5.3b">Versión 2.5.3b</value>
+  <value column="Description" original="Release 2.5.3b">Versión 2.5.3b.</value>
  </row>
  <row id="50011" trl="Y">
   <value column="Name" original="No specific release">Cualquier Versión</value>
-  <value column="Description" original="No specific release">Cualquier versión</value>
+  <value column="Description" original="No specific release">Cualquier versión.</value>
  </row>
  <row id="50012" trl="Y">
   <value column="Name" original="All Database Types">Todos los Tipos de Base de Datos</value>
@@ -3206,38 +3206,38 @@
  </row>
  <row id="50013" trl="Y">
   <value column="Name" original="DB2">DB2</value>
-  <value column="Description" original="DB2 Database">Base de datos DB2</value>
+  <value column="Description" original="DB2 Database">Base de datos DB2.</value>
  </row>
  <row id="50014" trl="Y">
   <value column="Name" original="Firebird">Firebird</value>
-  <value column="Description" original="Firebird Database">Base de datos Firebird</value>
+  <value column="Description" original="Firebird Database">Base de datos Firebird.</value>
  </row>
  <row id="50015" trl="Y">
   <value column="Name" original="MySQL">MySQL</value>
-  <value column="Description" original="MySQL Database">Base de datos MySQL</value>
+  <value column="Description" original="MySQL Database">Base de datos MySQL.</value>
  </row>
  <row id="50016" trl="Y">
   <value column="Name" original="Oracle">Oracle</value>
-  <value column="Description" original="Oracle Database">Base de datos Oracle</value>
+  <value column="Description" original="Oracle Database">Base de datos Oracle.</value>
  </row>
  <row id="50017" trl="Y">
-  <value column="Name" original="Postgres">Postgres</value>
-  <value column="Description" original="Postgres Database">Base de datos Postgres</value>
+  <value column="Name" original="Postgres">PostgreSQL</value>
+  <value column="Description" original="Postgres Database">Base de datos PostgreSQL.</value>
  </row>
  <row id="50018" trl="Y">
   <value column="Name" original="SQL Server">SQL Server</value>
-  <value column="Description" original="SQL Server Database">Base de datos SQL Server</value>
+  <value column="Description" original="SQL Server Database">Base de datos SQL Server.</value>
  </row>
  <row id="50019" trl="Y">
   <value column="Name" original="Sybase">Sybase</value>
-  <value column="Description" original="Sybase Database">Base de datos Sybase</value>
+  <value column="Description" original="Sybase Database">Base de datos Sybase.</value>
  </row>
  <row id="50020" trl="Y">
   <value column="Name" original="Workbench">Conjunto de Trabajos</value>
   <value column="Description" original=""/>
  </row>
  <row id="50021" trl="Y">
-  <value column="Name" original="File - Code or other">Archivo - Codigo u Otro</value>
+  <value column="Name" original="File - Code or other">Archivo - Código u Otro</value>
   <value column="Description" original=""/>
  </row>
  <row id="50022" trl="Y">
@@ -3250,7 +3250,7 @@
  </row>
  <row id="50024" trl="Y">
   <value column="Name" original="Import Format">Formato de Importación</value>
-  <value column="Description" original="Exports Import Format">Exportar formato de importación</value>
+  <value column="Description" original="Exports Import Format">Exportar formato de importación.</value>
  </row>
  <row id="50025" trl="Y">
   <value column="Name" original="Application or Module">Aplicación o Módulo</value>
@@ -3270,7 +3270,7 @@
  </row>
  <row id="50029" trl="Y">
   <value column="Name" original="Code Snippet">Recorte de Código</value>
-  <value column="Description" original="Replace a code snippet with in a file">Reemplazar un fragmento de código dentro de un archivo</value>
+  <value column="Description" original="Replace a code snippet with in a file">Reemplazar un fragmento de código dentro de un archivo.</value>
  </row>
  <row id="50030" trl="Y">
   <value column="Name" original="SQL Statement">Comando SQL</value>
@@ -3290,11 +3290,11 @@
  </row>
  <row id="50034" trl="Y">
   <value column="Name" original="File">Archivo</value>
-  <value column="Description" original="Package is file based">El paquete es basado en un archivo</value>
+  <value column="Description" original="Package is file based">El paquete es basado en un archivo.</value>
  </row>
  <row id="50035" trl="Y">
   <value column="Name" original="WebService">Servicio Web</value>
-  <value column="Description" original="Package is available via WebService">El paquete es disponible via Servicio Web</value>
+  <value column="Description" original="Package is available via WebService">El paquete está disponible mediante un servicio web.</value>
  </row>
  <row id="50037" trl="Y">
   <value column="Name" original="Ask user (for future use)">Preguntar a Usuario (para Uso Futuro)</value>
@@ -3318,7 +3318,7 @@
  </row>
  <row id="50042" trl="Y">
   <value column="Name" original="Ending in 9/5">Terminar en 9/5</value>
-  <value column="Description" original="The price ends in either a 5 or 9 whole unit">El precio finaliza en 5 o 9 unidades totales</value>
+  <value column="Description" original="The price ends in either a 5 or 9 whole unit">El precio finaliza en 5 o 9 unidades totales.</value>
  </row>
  <row id="50043" trl="Y">
   <value column="Name" original="Message">Mensaje</value>
@@ -3370,11 +3370,11 @@
  </row>
  <row id="53228" trl="Y">
   <value column="Name" original="System">Sistema</value>
-  <value column="Description" original="Just allowed system configuration">Sólo permite configuración del sistema</value>
+  <value column="Description" original="Just allowed system configuration">Solo permite la configuración del sistema.</value>
  </row>
  <row id="53229" trl="Y">
   <value column="Name" original="Client">Grupo Empresarial</value>
-  <value column="Description" original="Allowed system and tenant configuration">Permite configuración del sistema y grupo empresarial</value>
+  <value column="Description" original="Allowed system and tenant configuration">Permite configurar el sistema y el grupo empresarial.</value>
  </row>
  <row id="53230" trl="Y">
   <value column="Name" original="Organization">Organización</value>
@@ -3410,7 +3410,7 @@
  </row>
  <row id="53244" trl="Y">
   <value column="Name" original="Production Line">Línea Producción</value>
-  <value column="Description" original="Production Line">Línea Producción</value>
+  <value column="Description" original="Production Line">Línea de producción.</value>
  </row>
  <row id="53245" trl="Y">
   <value column="Name" original="Plant">Planta</value>
@@ -3458,7 +3458,7 @@
  </row>
  <row id="53256" trl="Y">
   <value column="Name" original="Plant">Planta</value>
-  <value column="Description" original="Plant">Planta</value>
+  <value column="Description" original="Plant">Planta.</value>
  </row>
  <row id="53257" trl="Y">
   <value column="Name" original="By-Product">Por Producto</value>
@@ -3477,7 +3477,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="53261" trl="Y">
-  <value column="Name" original="Planning">Planeación</value>
+  <value column="Name" original="Planning">Planificación</value>
   <value column="Description" original=""/>
  </row>
  <row id="53262" trl="Y">
@@ -3494,11 +3494,11 @@
  </row>
  <row id="53265" trl="Y">
   <value column="Name" original="Issue">Emisión</value>
-  <value column="Description" original="Components issue manuality">Componentes que se emiten en forma manual</value>
+  <value column="Description" original="Components issue manuality">Componentes que se emiten en forma manual.</value>
  </row>
  <row id="53266" trl="Y">
   <value column="Name" original="Backflush">Autolimpieza</value>
-  <value column="Description" original="Components issue in Backflush">Componentes que se emiten en autolimpieza</value>
+  <value column="Description" original="Components issue in Backflush">Componentes que se emiten en autolimpieza.</value>
  </row>
  <row id="53267" trl="Y">
   <value column="Name" original="Add">Añadir</value>
@@ -3541,7 +3541,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="53277" trl="Y">
-  <value column="Name" original="Purchase Order">Pedido de Compra</value>
+  <value column="Name" original="Purchase Order">Pedido de Compras</value>
   <value column="Description" original=""/>
  </row>
  <row id="53278" trl="Y">
@@ -3549,7 +3549,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="53279" trl="Y">
-  <value column="Name" original="Sales Order">Pedido de Venta</value>
+  <value column="Name" original="Sales Order">Pedido de Ventas</value>
   <value column="Description" original=""/>
  </row>
  <row id="53280" trl="Y">
@@ -3562,11 +3562,11 @@
  </row>
  <row id="53282" trl="Y">
   <value column="Name" original="Backward ">Hacia Atrás</value>
-  <value column="Description" original="Backward  Schedule ">Agenda Hacia Atrás</value>
+  <value column="Description" original="Backward  Schedule ">Agenda hacia atrás.</value>
  </row>
  <row id="53283" trl="Y">
   <value column="Name" original="Forward">Hacia Adelante</value>
-  <value column="Description" original="Scheduke Forward">Agenda Hacia Adelante</value>
+  <value column="Description" original="Scheduke Forward">Agenda hacia adelante.</value>
  </row>
  <row id="53284" trl="Y">
   <value column="Name" original="Hide">Ocultar</value>
@@ -3637,15 +3637,15 @@
   <value column="Description" original=""/>
  </row>
  <row id="53302" trl="Y">
-  <value column="Name" original="Table After New">Tabla - Despues de Insertar</value>
+  <value column="Name" original="Table After New">Tabla - Después de Insertar</value>
   <value column="Description" original=""/>
  </row>
  <row id="53303" trl="Y">
-  <value column="Name" original="Table After Change">Tabla - Despues de Cambiar</value>
+  <value column="Name" original="Table After Change">Tabla - Después de Cambiar</value>
   <value column="Description" original=""/>
  </row>
  <row id="53304" trl="Y">
-  <value column="Name" original="Table After Delete">Tabla - Despues de Borrar</value>
+  <value column="Name" original="Table After Delete">Tabla - Después de Borrar</value>
   <value column="Description" original=""/>
  </row>
  <row id="53305" trl="Y">
@@ -3681,35 +3681,35 @@
   <value column="Description" original=""/>
  </row>
  <row id="53313" trl="Y">
-  <value column="Name" original="Document After Prepare">Documento - Despues de Preparar</value>
+  <value column="Name" original="Document After Prepare">Documento - Después de Preparar</value>
   <value column="Description" original=""/>
  </row>
  <row id="53314" trl="Y">
-  <value column="Name" original="Document After Void">Documento - Despues de Anular</value>
+  <value column="Name" original="Document After Void">Documento - Después de Anular</value>
   <value column="Description" original=""/>
  </row>
  <row id="53315" trl="Y">
-  <value column="Name" original="Document After Close">Documento - Despues de Cerrar</value>
+  <value column="Name" original="Document After Close">Documento - Después de Cerrar</value>
   <value column="Description" original=""/>
  </row>
  <row id="53316" trl="Y">
-  <value column="Name" original="Document After Reactivate">Documento - Despues de Reactivar</value>
+  <value column="Name" original="Document After Reactivate">Documento - Después de Reactivar</value>
   <value column="Description" original=""/>
  </row>
  <row id="53317" trl="Y">
-  <value column="Name" original="Document After Reverse Correct">Documento - Despues de Reversar para Corregir</value>
+  <value column="Name" original="Document After Reverse Correct">Documento - Después de Reversar para Corregir</value>
   <value column="Description" original=""/>
  </row>
  <row id="53318" trl="Y">
-  <value column="Name" original="Document After Reverse Accrual">Documento - Despues de Reversar Causación</value>
+  <value column="Name" original="Document After Reverse Accrual">Documento - Después de Reversar Causación</value>
   <value column="Description" original=""/>
  </row>
  <row id="53319" trl="Y">
-  <value column="Name" original="Document After Complete">Documento - Despues de Completar</value>
+  <value column="Name" original="Document After Complete">Documento - Después de Completar</value>
   <value column="Description" original=""/>
  </row>
  <row id="53320" trl="Y">
-  <value column="Name" original="Document After Post">Documento - Despues de Contabilizar</value>
+  <value column="Name" original="Document After Post">Documento - Después de Contabilizar</value>
   <value column="Description" original=""/>
  </row>
  <row id="53321" trl="Y">
@@ -3726,27 +3726,27 @@
  </row>
  <row id="53324" trl="Y">
   <value column="Name" original="Release 3.1.0">Versión 3.1.0</value>
-  <value column="Description" original="Release 3.1.0">Versión 3.1.0</value>
+  <value column="Description" original="Release 3.1.0">Versión 3.1.0.</value>
  </row>
  <row id="53325" trl="Y">
   <value column="Name" original="Release 3.2.0">Versión 3.2.0</value>
-  <value column="Description" original="Release 3.2.0">Versión 3.2.0</value>
+  <value column="Description" original="Release 3.2.0">Versión 3.2.0.</value>
  </row>
  <row id="53326" trl="Y">
   <value column="Name" original="Release 3.3.0">Versión 3.3.0</value>
-  <value column="Description" original="Release 3.3.0">Versión 3.3.0</value>
+  <value column="Description" original="Release 3.3.0">Versión 3.3.0.</value>
  </row>
  <row id="53327" trl="Y">
   <value column="Name" original="In Progress">En Progreso</value>
-  <value column="Description" original="In Progress">En progreso</value>
+  <value column="Description" original="In Progress">En progreso.</value>
  </row>
  <row id="53328" trl="Y">
   <value column="Name" original="Completed">Completado</value>
-  <value column="Description" original="Completed">Completado</value>
+  <value column="Description" original="Completed">Completado.</value>
  </row>
  <row id="53329" trl="Y">
-  <value column="Name" original="Error">ID de Error</value>
-  <value column="Description" original="Error">Error</value>
+  <value column="Name" original="Error">Error</value>
+  <value column="Description" original="Error">Error.</value>
  </row>
  <row id="53330" trl="Y">
   <value column="Name" original="Cost">Costo</value>
@@ -3777,11 +3777,11 @@
   <value column="Description" original=""/>
  </row>
  <row id="53337" trl="Y">
-  <value column="Name" original="Table After New Replication">Tabla - Despues de Replicación Nuevo</value>
+  <value column="Name" original="Table After New Replication">Tabla - Después de Replicación Nuevo</value>
   <value column="Description" original=""/>
  </row>
  <row id="53338" trl="Y">
-  <value column="Name" original="Table After Change Replication">Tabla - Despues de Replicación Cambio</value>
+  <value column="Name" original="Table After Change Replication">Tabla - Después de Replicación Cambio</value>
   <value column="Description" original=""/>
  </row>
  <row id="53339" trl="Y">
@@ -3826,11 +3826,11 @@
  </row>
  <row id="53356" trl="Y">
   <value column="Name" original="Amount">Monto</value>
-  <value column="Description" original="Depreciation entered in field is an amount">Depreciación ingresada en el campo es un monto</value>
+  <value column="Description" original="Depreciation entered in field is an amount">La depreciación ingresada en el campo es un monto.</value>
  </row>
  <row id="53357" trl="Y">
   <value column="Name" original="Rate">Tasa</value>
-  <value column="Description" original="Depreciation entered in field is a rate">Depreciación ingresada en el campo es una tasa</value>
+  <value column="Description" original="Depreciation entered in field is a rate">La depreciación ingresada en el campo es una tasa.</value>
  </row>
  <row id="53358" trl="Y">
   <value column="Name" original="Period">Período</value>
@@ -3842,35 +3842,35 @@
  </row>
  <row id="53360" trl="Y">
   <value column="Name" original="Depreciation">Depreciación</value>
-  <value column="Description" original="Depreciation Entries">Entradas Depreciación</value>
+  <value column="Description" original="Depreciation Entries">Entradas de depreciación.</value>
  </row>
  <row id="53361" trl="Y">
-  <value column="Name" original="Disposals">Desechos</value>
-  <value column="Description" original="Disposal Entries for Fixed Asset">Entradas Desecho para Activos Fijos</value>
+  <value column="Name" original="Disposals">Bajas de Activos Fijos</value>
+  <value column="Description" original="Disposal Entries for Fixed Asset">Entradas de baja para activos fijos.</value>
  </row>
  <row id="53362" trl="Y">
   <value column="Name" original="Forecasts">Pronósticos</value>
-  <value column="Description" original="Forecasts">Pronósticos</value>
+  <value column="Description" original="Forecasts">Pronósticos.</value>
  </row>
  <row id="53363" trl="Y">
   <value column="Name" original="New">Nuevo</value>
-  <value column="Description" original="New Assets">Nuevos Activos</value>
+  <value column="Description" original="New Assets">Activos nuevos.</value>
  </row>
  <row id="53364" trl="Y">
   <value column="Name" original="Splits">Divisiones</value>
-  <value column="Description" original="Split Entries for Fixed Assets">Entradas de División para Activos Fijos</value>
+  <value column="Description" original="Split Entries for Fixed Assets">Entradas de división para activos fijos.</value>
  </row>
  <row id="53365" trl="Y">
   <value column="Name" original="Transfers">Transferencias</value>
-  <value column="Description" original="Transfer Entries for Fixed Assets">Entradas de transferencia para activos fijos</value>
+  <value column="Description" original="Transfer Entries for Fixed Assets">Entradas de transferencia para activos fijos.</value>
  </row>
  <row id="53366" trl="Y">
   <value column="Name" original="Default">Por Defecto</value>
-  <value column="Description" original="Default">Por Defecto</value>
+  <value column="Description" original="Default">Por defecto.</value>
  </row>
  <row id="53367" trl="Y">
-  <value column="Name" original="Inception to date">Incepción a la Fecha</value>
-  <value column="Description" original="Revaluate each year separately">Revaluar cada año separadamente</value>
+  <value column="Name" original="Inception to date">Acumulado desde el inicio</value>
+  <value column="Description" original="Revaluate each year separately">Revaluar cada año por separado.</value>
  </row>
  <row id="53368" trl="Y">
   <value column="Name" original="Year Balances">Saldos Anuales</value>
@@ -3878,11 +3878,11 @@
  </row>
  <row id="53369" trl="Y">
   <value column="Name" original="Factor">Factor</value>
-  <value column="Description" original="Revaluation Code Type is a Factor ">Tipo Código Revaluación es un Factor</value>
+  <value column="Description" original="Revaluation Code Type is a Factor ">El tipo de código de revaluación es un factor.</value>
  </row>
  <row id="53370" trl="Y">
-  <value column="Name" original="Index">Indice</value>
-  <value column="Description" original="Revaluation Code Type is an Index ">Tipo Código Revaluación es un Indice</value>
+  <value column="Name" original="Index">Índice</value>
+  <value column="Description" original="Revaluation Code Type is an Index ">El tipo de código de revaluación es un índice.</value>
  </row>
  <row id="53371" trl="Y">
   <value column="Name" original="Date Acquired">Fecha Adquisición</value>
@@ -3910,71 +3910,71 @@
  </row>
  <row id="53377" trl="Y">
   <value column="Name" original="Amount">Monto</value>
-  <value column="Description" original="Split Asset by Currency Amount">División Activo por Monto Moneda</value>
+  <value column="Description" original="Split Asset by Currency Amount">División de activo por monto en moneda.</value>
  </row>
  <row id="53378" trl="Y">
   <value column="Name" original="Percentage">Porcentaje</value>
-  <value column="Description" original="Split Asset by Percentage">División Activo por Porcentaje</value>
+  <value column="Description" original="Split Asset by Percentage">División de activo por porcentaje.</value>
  </row>
  <row id="53379" trl="Y">
   <value column="Name" original="Quantity">Cantidad</value>
-  <value column="Description" original="Split Percentage by Quantity">División Activo por Cantidad</value>
+  <value column="Description" original="Split Percentage by Quantity">División de activo por cantidad.</value>
  </row>
  <row id="53380" trl="Y">
   <value column="Name" original="Charity">Caridad</value>
-  <value column="Description" original="Donated to Charity">Dado por Caridad</value>
+  <value column="Description" original="Donated to Charity">Donado por caridad.</value>
  </row>
  <row id="53381" trl="Y">
   <value column="Name" original="Destroyed">Destruido</value>
-  <value column="Description" original="Asset Destroyed">Activo Destruido</value>
+  <value column="Description" original="Asset Destroyed">Activo destruido.</value>
  </row>
  <row id="53382" trl="Y">
   <value column="Name" original="Scraped">Descartado</value>
-  <value column="Description" original="Scraped">Descartado</value>
+  <value column="Description" original="Scraped">Descartado.</value>
  </row>
  <row id="53383" trl="Y">
   <value column="Name" original="Sold">Vendido</value>
-  <value column="Description" original="Asset Sold">Activo Vendido</value>
+  <value column="Description" original="Asset Sold">Activo vendido.</value>
  </row>
  <row id="53384" trl="Y">
   <value column="Name" original="Sold w/Trade">Vendido sin Negocio</value>
-  <value column="Description" original="Asset Sold with trade">Activo Vendido sin Negocio</value>
+  <value column="Description" original="Asset Sold with trade">Activo vendido sin negocio.</value>
  </row>
  <row id="53385" trl="Y">
   <value column="Name" original="Theft">Robado</value>
-  <value column="Description" original="Asset Stolen">Activo Robado</value>
+  <value column="Description" original="Asset Stolen">Activo robado.</value>
  </row>
  <row id="53386" trl="Y">
   <value column="Name" original="Cash">Efectivo</value>
-  <value column="Description" original="Sold for cash">Vendido en Efectivo</value>
+  <value column="Description" original="Sold for cash">Vendido en efectivo.</value>
  </row>
  <row id="53387" trl="Y">
   <value column="Name" original="Simple">Simple</value>
-  <value column="Description" original="No cash or trade">No efectivo o negocio</value>
+  <value column="Description" original="No cash or trade">No efectivo o negocio.</value>
  </row>
  <row id="53388" trl="Y">
   <value column="Name" original="Trade">Negociado</value>
-  <value column="Description" original="Traded in">Negociado</value>
+  <value column="Description" original="Traded in">Negociado.</value>
  </row>
  <row id="53389" trl="Y">
   <value column="Name" original="Trade w/cash">Negociado con Efectivo</value>
-  <value column="Description" original="Traded In with cash">Negociado con efectivo</value>
+  <value column="Description" original="Traded In with cash">Negociado con efectivo.</value>
  </row>
  <row id="53390" trl="Y">
   <value column="Name" original="Capitalized Lease">Arrendamiento Capitalizado</value>
-  <value column="Description" original="Asset is on a capitalized lease">Activo está en un arrendamiento capitalizado</value>
+  <value column="Description" original="Asset is on a capitalized lease">Activo está en un arrendamiento capitalizado.</value>
  </row>
  <row id="53391" trl="Y">
   <value column="Name" original="Non-Capitalized Lease">Arrendamiento no Capitalizado</value>
-  <value column="Description" original="Asset is on a non-capitalized lease">Activo está en un Arrendamiento No Capitalizado</value>
+  <value column="Description" original="Asset is on a non-capitalized lease">Activo está en un Arrendamiento No Capitalizado.</value>
  </row>
  <row id="53392" trl="Y">
   <value column="Name" original="Owned">Poseído</value>
-  <value column="Description" original="Asset owned outright">Activo es poseído</value>
+  <value column="Description" original="Asset owned outright">Activo en propiedad.</value>
  </row>
  <row id="53393" trl="Y">
   <value column="Name" original="Rented">Alquilado</value>
-  <value column="Description" original="Asset is rented">Activo es Alquilado</value>
+  <value column="Description" original="Asset is rented">Activo es Alquilado.</value>
  </row>
  <row id="53394" trl="Y">
   <value column="Name" original="15th of every month">El 15 de cada Mes</value>
@@ -3994,7 +3994,7 @@
  </row>
  <row id="53398" trl="Y">
   <value column="Name" original="Addition">Adición</value>
-  <value column="Description" original="Cost/quantity addition to asset">Adición costo/cantidad al activo</value>
+  <value column="Description" original="Cost/quantity addition to asset">Adición costo/cantidad al activo.</value>
  </row>
  <row id="53399" trl="Y">
   <value column="Name" original="Balance">Saldo</value>
@@ -4002,143 +4002,143 @@
  </row>
  <row id="53400" trl="Y">
   <value column="Name" original="Create">Creado</value>
-  <value column="Description" original="Asset Master Record Created">Registro Maestro Activo Creado</value>
+  <value column="Description" original="Asset Master Record Created">Registro maestro del activo creado.</value>
  </row>
  <row id="53401" trl="Y">
   <value column="Name" original="Depreciation">Depreciación</value>
-  <value column="Description" original="Depreciation Expense Recorded">Gasto Depreciación Registrado</value>
+  <value column="Description" original="Depreciation Expense Recorded">Gasto de depreciación registrado.</value>
  </row>
  <row id="53402" trl="Y">
-  <value column="Name" original="Disposal">Desecho</value>
-  <value column="Description" original="Disposal of Asset">Desecho de Activo</value>
+  <value column="Name" original="Disposal">Baja de Activo</value>
+  <value column="Description" original="Disposal of Asset">Baja de activo.</value>
  </row>
  <row id="53403" trl="Y">
   <value column="Name" original="Expense">Gasto</value>
-  <value column="Description" original="Expense invoice was recorded against this asset">Factura gastos fue registrada contra este activo</value>
+  <value column="Description" original="Expense invoice was recorded against this asset">La factura de gastos se registró contra este activo.</value>
  </row>
  <row id="53404" trl="Y">
   <value column="Name" original="Forecast">Pronóstico</value>
-  <value column="Description" original="Forecast Type">Tipo Pronóstico</value>
+  <value column="Description" original="Forecast Type">Tipo de pronóstico.</value>
  </row>
  <row id="53405" trl="Y">
   <value column="Name" original="Import">Importado</value>
-  <value column="Description" original="Asset created by import">Activo creado por importación</value>
+  <value column="Description" original="Asset created by import">Activo creado por importación.</value>
  </row>
  <row id="53406" trl="Y">
   <value column="Name" original="Revaluation">Revaluación</value>
-  <value column="Description" original="Revaluation of Asset">Revaluación de Activo</value>
+  <value column="Description" original="Revaluation of Asset">Revaluación del activo.</value>
  </row>
  <row id="53407" trl="Y">
   <value column="Name" original="Setup">Configuración</value>
-  <value column="Description" original="Asset Accounting Setup Modified">Configuración de Contabilidad de activo modificada</value>
+  <value column="Description" original="Asset Accounting Setup Modified">Configuración de contabilidad de activos modificada.</value>
  </row>
  <row id="53408" trl="Y">
   <value column="Name" original="Split">División</value>
-  <value column="Description" original="Asset Split">División Activo</value>
+  <value column="Description" original="Asset Split">División de activo.</value>
  </row>
  <row id="53409" trl="Y">
   <value column="Name" original="Transfer">Transferencia</value>
-  <value column="Description" original="Asset Transferred">Transferencia Activo</value>
+  <value column="Description" original="Asset Transferred">Transferencia de activo.</value>
  </row>
  <row id="53410" trl="Y">
   <value column="Name" original="Update">Actualizado</value>
-  <value column="Description" original="Asset Master Record Updated">Registro Maestro Activo Actualizado</value>
+  <value column="Description" original="Asset Master Record Updated">Registro Maestro Activo Actualizado.</value>
  </row>
  <row id="53411" trl="Y">
   <value column="Name" original="Usage">Uso</value>
-  <value column="Description" original="Record asset usage">Uso registro activo</value>
+  <value column="Description" original="Record asset usage">Uso del registro activo.</value>
  </row>
  <row id="53412" trl="Y">
   <value column="Name" original="Imported">Importado</value>
-  <value column="Description" original="This entry was created from an imported document">Esta entrada fue creada desde un documento importado</value>
+  <value column="Description" original="This entry was created from an imported document">Esta entrada fue creada desde un documento importado.</value>
  </row>
  <row id="53413" trl="Y">
   <value column="Name" original="Invoice">Factura</value>
-  <value column="Description" original="This entry is related to an invoice">Esta entrada está relacionada con una factura</value>
+  <value column="Description" original="This entry is related to an invoice">Esta entrada está relacionada con una factura.</value>
  </row>
  <row id="53414" trl="Y">
   <value column="Name" original="Journal Entry">Entrada Nota Contable</value>
-  <value column="Description" original="The entry was created from a journal entry">La entrada fue creada desde una nota contable</value>
+  <value column="Description" original="The entry was created from a journal entry">La entrada fue creada desde una nota contable.</value>
  </row>
  <row id="53415" trl="Y">
   <value column="Name" original="Manual">Manual</value>
-  <value column="Description" original="This entry was manually created">Esta entrada fue creada en forma manual</value>
+  <value column="Description" original="This entry was manually created">Esta entrada fue creada de forma manual.</value>
  </row>
  <row id="53416" trl="Y">
   <value column="Name" original="Capital">Capital</value>
-  <value column="Description" original="Indicates cost associated with this entry is capital">Indica que el costo asociado con esta entrada es capital</value>
+  <value column="Description" original="Indicates cost associated with this entry is capital">Indica que el costo asociado con esta entrada es capital.</value>
  </row>
  <row id="53417" trl="Y">
   <value column="Name" original="Expense">Gasto</value>
-  <value column="Description" original="Indicates this charge is an expense">Indica que este concepto es un gasto</value>
+  <value column="Description" original="Indicates this charge is an expense">Indica que este concepto es un gasto.</value>
  </row>
  <row id="53418" trl="Y">
   <value column="Name" original="Account">Cuenta</value>
-  <value column="Description" original="Natural Account">Cuenta Natural</value>
+  <value column="Description" original="Natural Account">Cuenta natural.</value>
  </row>
  <row id="53419" trl="Y">
   <value column="Name" original="Activity">Actividad</value>
-  <value column="Description" original="Business Activity">Actividad Comercial</value>
+  <value column="Description" original="Business Activity">Actividad Comercial.</value>
  </row>
  <row id="53420" trl="Y">
   <value column="Name" original="BPartner">Socio Comercial</value>
-  <value column="Description" original="Business Partner">Socio Comercial</value>
+  <value column="Description" original="Business Partner">Socio Comercial.</value>
  </row>
  <row id="53421" trl="Y">
   <value column="Name" original="Location From">Localización desde</value>
-  <value column="Description" original="Location From">Localización Desde</value>
+  <value column="Description" original="Location From">Localización desde.</value>
  </row>
  <row id="53422" trl="Y">
   <value column="Name" original="Location To">Localización a</value>
-  <value column="Description" original="Location To">Localización A</value>
+  <value column="Description" original="Location To">Localización A.</value>
  </row>
  <row id="53423" trl="Y">
   <value column="Name" original="Campaign">Campaña</value>
-  <value column="Description" original="Marketing Campaign">Campaña de Mercadeo</value>
+  <value column="Description" original="Marketing Campaign">Campaña de Marketing.</value>
  </row>
  <row id="53424" trl="Y">
   <value column="Name" original="Organization">Organización</value>
-  <value column="Description" original="Owning Organization">Organización Poseedora</value>
+  <value column="Description" original="Owning Organization">Organización propietaria.</value>
  </row>
  <row id="53425" trl="Y">
   <value column="Name" original="Org Trx">Trans Org</value>
-  <value column="Description" original="Transaction Organization">Transacción de la Organización</value>
+  <value column="Description" original="Transaction Organization">Transacción de la organización.</value>
  </row>
  <row id="53426" trl="Y">
   <value column="Name" original="Project">Proyecto</value>
-  <value column="Description" original="Project">Proyecto</value>
+  <value column="Description" original="Project">Proyecto.</value>
  </row>
  <row id="53427" trl="Y">
   <value column="Name" original="Product">Producto</value>
-  <value column="Description" original="Product">Producto</value>
+  <value column="Description" original="Product">Producto.</value>
  </row>
  <row id="53428" trl="Y">
-  <value column="Name" original="Sub Account">Sub Cuenta</value>
-  <value column="Description" original="Sub Account for Element Value">Sub Cuenta para Valor del Elemento</value>
+  <value column="Name" original="Sub Account">Subcuenta</value>
+  <value column="Description" original="Sub Account for Element Value">Subcuenta para el valor del elemento.</value>
  </row>
  <row id="53429" trl="Y">
   <value column="Name" original="Sales Region">Región de Ventas</value>
-  <value column="Description" original="Sales Region">Región de Ventas</value>
+  <value column="Description" original="Sales Region">Región de Ventas.</value>
  </row>
  <row id="53430" trl="Y">
   <value column="Name" original="User Element List 1">Lista Elemento 1</value>
-  <value column="Description" original="User Element List 1">Lista Elemento 1</value>
+  <value column="Description" original="User Element List 1">Lista de elemento 1.</value>
  </row>
  <row id="53431" trl="Y">
   <value column="Name" original="User Element List 2">Lista Elemento 2</value>
-  <value column="Description" original="User 2">Lista Elemento 2</value>
+  <value column="Description" original="User 2">Lista Elemento 2.</value>
  </row>
  <row id="53432" trl="Y">
   <value column="Name" original="User Column 1">Columna 1</value>
-  <value column="Description" original="User Column 1">Columna 1</value>
+  <value column="Description" original="User Column 1">Columna 1.</value>
  </row>
  <row id="53433" trl="Y">
   <value column="Name" original="User Column 2">Columna 2</value>
-  <value column="Description" original="User Column 2">Columna 2</value>
+  <value column="Description" original="User Column 2">Columna 2.</value>
  </row>
  <row id="53434" trl="Y">
   <value column="Name" original="Combination">Combinación</value>
-  <value column="Description" original="Combination of accounting dimensions">Combinacion de dimensiones contables</value>
+  <value column="Description" original="Combination of accounting dimensions">Combinación de dimensiones contables.</value>
  </row>
  <row id="53435" trl="Y">
   <value column="Name" original="Distribution Order">Pedido de Distribución</value>
@@ -4146,11 +4146,11 @@
  </row>
  <row id="53436" trl="Y">
   <value column="Name" original="Thousand">Mil</value>
-  <value column="Description" original="Thousand">Mil</value>
+  <value column="Description" original="Thousand">Mil.</value>
  </row>
  <row id="53437" trl="Y">
   <value column="Name" original="Million">Millón</value>
-  <value column="Description" original="Million">Millón</value>
+  <value column="Description" original="Million">Millón.</value>
  </row>
  <row id="53438" trl="Y">
   <value column="Name" original="Cash">Efectivo</value>
@@ -4158,7 +4158,7 @@
  </row>
  <row id="53441" trl="Y">
   <value column="Name" original="Natural Balance">Balance Natural</value>
-  <value column="Description" original="BY for P &amp; L account, BT for Balance Sheet account">BY para cuentas de Resultados; BT para cuentas de Balance</value>
+  <value column="Description" original="BY for P &amp; L account, BT for Balance Sheet account">BY para cuentas de resultados; BT para cuentas de balance.</value>
  </row>
  <row id="53442" trl="Y">
   <value column="Name" original="Material Receipt">Recepción de Productos</value>
@@ -4190,7 +4190,7 @@
  </row>
  <row id="53449" trl="Y">
   <value column="Name" original="Floor Stock">Existencia Piso</value>
-  <value column="Description" original="Components issue in Floor Stock">Componentes se emiten en control de piso</value>
+  <value column="Description" original="Components issue in Floor Stock">Los componentes se emiten mediante control de planta.</value>
  </row>
  <row id="53450" trl="Y">
   <value column="Name" original="Make-To-Kit">Hacer-un-Kit</value>
@@ -4285,7 +4285,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="53499" trl="Y">
-  <value column="Name" original="Area Chart">Gráfico de Area</value>
+  <value column="Name" original="Area Chart">Gráfico de Área</value>
   <value column="Description" original=""/>
  </row>
  <row id="53500" trl="Y">
@@ -4321,7 +4321,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="53516" trl="Y">
-  <value column="Name" original="Data Storage">Almacenamiento Datos</value>
+  <value column="Name" original="Data Storage">Almacenamiento de Datos</value>
   <value column="Description" original=""/>
  </row>
  <row id="53517" trl="Y">
@@ -4410,18 +4410,18 @@
  </row>
  <row id="53540" trl="Y">
   <value column="Name" original="Natural">Natural</value>
-  <value column="Description" original="Year for P &amp; L account, Total for Balance Sheet account" xml:space="preserve"><![CDATA[Año para cuentas de P&G, Total para cuentas de balance]]></value>
+  <value column="Description" original="Year for P &amp; L account, Total for Balance Sheet account" xml:space="preserve"><![CDATA[Año para cuentas de P&G; total para cuentas de balance.]]></value>
  </row>
  <row id="53541" trl="Y">
   <value column="Name" original="Balance (expected sign)">Balance (Signo Esperado)</value>
   <value column="Description" original=""/>
  </row>
  <row id="53542" trl="Y">
-  <value column="Name" original="Credit Only">Sólo Créditos</value>
+  <value column="Name" original="Credit Only">Solo Créditos</value>
   <value column="Description" original=""/>
  </row>
  <row id="53543" trl="Y">
-  <value column="Name" original="Debit Only">Sólo Débitos</value>
+  <value column="Name" original="Debit Only">Solo Débitos</value>
   <value column="Description" original=""/>
  </row>
  <row id="53544" trl="Y">
@@ -4430,14 +4430,14 @@
  </row>
  <row id="53545" trl="Y">
   <value column="Name" original="Balance (accounted sign)">Balance (Signo Contabilizado)</value>
-  <value column="Description" original="DR - CR">DB - CR</value>
+  <value column="Description" original="DR - CR">DB - CR.</value>
  </row>
  <row id="53546" trl="Y">
   <value column="Name" original="Quantity (accounted sign)">Cantidad (Signo Contabilizado)</value>
   <value column="Description" original=""/>
  </row>
  <row id="53551" trl="Y">
-  <value column="Name" original="Human Resource &amp; Payroll">Recursos Humanos y Nómina</value>
+  <value column="Name" original="Human Resource &amp; Payroll">Recursos Humanos y Planilla de Salarios</value>
   <value column="Description" original=""/>
  </row>
  <row id="53552" trl="Y">
@@ -4469,8 +4469,8 @@
   <value column="Description" original=""/>
  </row>
  <row id="53574" trl="Y">
-  <value column="Name" original="Cron Scheduling Pattern">Patrón Agendamiento Crontab</value>
-  <value column="Description" original="Use cron style scheduling pattern">Utilice patrón de agendamiento estilo crontab</value>
+  <value column="Name" original="Cron Scheduling Pattern">Patrón de Programación Crontab</value>
+  <value column="Description" original="Use cron style scheduling pattern">Utilice un patrón de programación estilo crontab.</value>
  </row>
  <row id="53578" trl="Y">
   <value column="Name" original="Keyboard">Teclado Alfanúmerico</value>
@@ -4562,7 +4562,7 @@
  </row>
  <row id="53605" trl="Y">
   <value column="Name" original="Cash_">Caja_</value>
-  <value column="Description" original="Sold for cash">Vendido por caja</value>
+  <value column="Description" original="Sold for cash">Vendido por caja.</value>
  </row>
  <row id="53606" trl="Y">
   <value column="Name" original="Partial Retirement">Retiro Parcial</value>
@@ -4574,7 +4574,7 @@
  </row>
  <row id="53608" trl="Y">
   <value column="Name" original="Simple_">Simple_</value>
-  <value column="Description" original="No cash or trade">No caja</value>
+  <value column="Description" original="No cash or trade">Sin caja.</value>
  </row>
  <row id="53609" trl="Y">
   <value column="Name" original="Activation">Activación</value>
@@ -4590,14 +4590,14 @@
  </row>
  <row id="53612" trl="Y">
   <value column="Name" original="-">-</value>
-  <value column="Description" original="Don't know / Doesn't matter">No sabe / No importa</value>
+  <value column="Description" original="Don't know / Doesn't matter">No sabe / No importa.</value>
  </row>
  <row id="53613" trl="Y">
-  <value column="Name" original="- / Default Yes">- / Si por Defecto</value>
+  <value column="Name" original="- / Default Yes">- / Sí por Defecto</value>
   <value column="Description" original=""/>
  </row>
  <row id="53614" trl="Y">
-  <value column="Name" original="Yes">Si</value>
+  <value column="Name" original="Yes">Sí</value>
   <value column="Description" original=""/>
  </row>
  <row id="53624" trl="Y">
@@ -4785,7 +4785,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="53710" trl="Y">
-  <value column="Name" original="Purchase Order">Pedido de Compra</value>
+  <value column="Name" original="Purchase Order">Pedido de Compras</value>
   <value column="Description" original=""/>
  </row>
  <row id="53711" trl="Y">
@@ -4829,7 +4829,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="53725" trl="Y">
-  <value column="Name" original="Email">Correo Electrónico</value>
+  <value column="Name" original="Email">EMail</value>
   <value column="Description" original=""/>
  </row>
  <row id="53726" trl="Y">
@@ -4849,7 +4849,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="53744" trl="Y">
-  <value column="Name" original="Email">Correo Electrónico</value>
+  <value column="Name" original="Email">EMail</value>
   <value column="Description" original=""/>
  </row>
  <row id="53745" trl="Y">
@@ -4950,39 +4950,39 @@
  </row>
  <row id="200045" trl="Y">
   <value column="Name" original="Just Once">Solo una Vez</value>
-  <value column="Description" original="Message will be broadcasted one time">El mensaje se difundirá solo una vez</value>
+  <value column="Description" original="Message will be broadcasted one time">El mensaje se difundirá solo una vez.</value>
  </row>
  <row id="200046" trl="Y">
   <value column="Name" original="Until Expiration">Hasta Expirar</value>
-  <value column="Description" original="Repeat it until message expiration value">Repetir el mensaje hasta que expire</value>
+  <value column="Description" original="Repeat it until message expiration value">Repetir el mensaje hasta que expire.</value>
  </row>
  <row id="200047" trl="Y">
   <value column="Name" original="Immediate">Inmediato</value>
-  <value column="Description" original="show a modal popup dialog to all users connected">Mostrar una ventana a todos los usuarios conectados</value>
+  <value column="Description" original="show a modal popup dialog to all users connected">Mostrar una ventana a todos los usuarios conectados.</value>
  </row>
  <row id="200048" trl="Y">
   <value column="Name" original="Immediate + Login">Inmediato + Ingreso</value>
-  <value column="Description" original="Immediate + Login">Inmediato + Ingreso</value>
+  <value column="Description" original="Immediate + Login">Inmediato + ingreso.</value>
  </row>
  <row id="200049" trl="Y">
   <value column="Name" original="Login">Iniciar Sesión</value>
-  <value column="Description" original="Shows a modal popup dialog at login time">Mostrar una ventana a los usuarios cuando ingresen</value>
+  <value column="Description" original="Shows a modal popup dialog at login time">Mostrar una ventana a los usuarios al iniciar sesión.</value>
  </row>
  <row id="200050" trl="Y">
   <value column="Name" original="Client">Grupo Empresarial</value>
-  <value column="Description" original="Tenant">Grupo Empresarial</value>
+  <value column="Description" original="Tenant">Grupo Empresarial.</value>
  </row>
  <row id="200051" trl="Y">
   <value column="Name" original="Everybody">Todos</value>
-  <value column="Description" original="Everybody will receive message">Todos recibirán este mensaje</value>
+  <value column="Description" original="Everybody will receive message">Todos recibirán este mensaje.</value>
  </row>
  <row id="200052" trl="Y">
   <value column="Name" original="Role">Rol</value>
-  <value column="Description" original="Message will reach out to all users with this role">El mensaje se mostrará a los usuarios de este rol</value>
+  <value column="Description" original="Message will reach out to all users with this role">El mensaje se mostrará a los usuarios de este rol.</value>
  </row>
  <row id="200053" trl="Y">
   <value column="Name" original="User">Usuario</value>
-  <value column="Description" original="User will receive message">El mensaje se mostrará solo a un usuario configurado</value>
+  <value column="Description" original="User will receive message">El mensaje se mostrará solo a un usuario configurado.</value>
  </row>
  <row id="200054" trl="Y">
   <value column="Name" original="Class 1 - Explosives">Clase 1 - Explosivos</value>
@@ -5082,15 +5082,15 @@
  </row>
  <row id="200079" trl="Y">
   <value column="Name" original="Eltron">Eltron</value>
-  <value column="Description" original="Print using eltron label printer language">Imprimir usando lenguaje de impresora de rótulos eltron</value>
+  <value column="Description" original="Print using eltron label printer language">Imprimir con el lenguaje de impresora de etiquetas Eltron.</value>
  </row>
  <row id="200080" trl="Y">
   <value column="Name" original="Image">Imagen</value>
-  <value column="Description" original="Print as Image">Imprimir como Imagen</value>
+  <value column="Description" original="Print as Image">Imprimir como imagen.</value>
  </row>
  <row id="200081" trl="Y">
   <value column="Name" original="Zebra">Zebra</value>
-  <value column="Description" original="Print using zebra label printer language">Imprimir usando lenguaje de impresora de rótulos zebra</value>
+  <value column="Description" original="Print using zebra label printer language">Imprimir con el lenguaje de impresora de etiquetas Zebra.</value>
  </row>
  <row id="200082" trl="Y">
   <value column="Name" original="Collect">Recolectar</value>
@@ -5129,8 +5129,8 @@
   <value column="Description" original="Ex Works - default for international shipping">EXW - Ex Works - valor por defecto para despachos internacionales</value>
  </row>
  <row id="200091" trl="Y">
-  <value column="Name" original="CFR - Cost and Freight">CFR - Costo y Fletos</value>
-  <value column="Description" original="CFR - Cost and Freight (sea shipments only)">CFR - Costo y Fletes (solo para despachos marítimos)</value>
+  <value column="Name" original="CFR - Cost and Freight">CFR - Costo y Fletes</value>
+  <value column="Description" original="CFR - Cost and Freight (sea shipments only)">CFR - Costo y Fletes (solo para despachos marítimos).</value>
  </row>
  <row id="200092" trl="Y">
   <value column="Name" original="CIF - Cost, Insurance, and Freight (FedEx)">CIF - Costo, Seguro y Fletes</value>
@@ -5138,23 +5138,23 @@
  </row>
  <row id="200093" trl="Y">
   <value column="Name" original="CIP - Carriage and Insurance Paid To (FedEx)">CIP - Transporte y Seguro Pagado</value>
-  <value column="Description" original="CIP - Carriage and Insurance Paid To">CIP - Transporte y Seguro Pagado</value>
+  <value column="Description" original="CIP - Carriage and Insurance Paid To">CIP - Transporte y Seguro Pagado.</value>
  </row>
  <row id="200094" trl="Y">
   <value column="Name" original="CPT - Carriage Paid To">CPT - Transporte Pagado</value>
-  <value column="Description" original="CPT - Carriage Paid To">CPT - Transporte Pagado</value>
+  <value column="Description" original="CPT - Carriage Paid To">CPT - Transporte Pagado.</value>
  </row>
  <row id="200095" trl="Y">
-  <value column="Name" original="DAF - Delivered at Frontier">DAF - Despachado a Frontera</value>
-  <value column="Description" original="DAF - Delivered at Frontier">DAF - Despachado a Frontera</value>
+  <value column="Name" original="DAF - Delivered at Frontier">DAF - Entregado en Frontera</value>
+  <value column="Description" original="DAF - Delivered at Frontier">DAF - Entregado en frontera.</value>
  </row>
  <row id="200096" trl="Y">
   <value column="Name" original="DDP - Delivered Duty Paid (FedEx)">DDP - Impuesto Despacho Pagado</value>
-  <value column="Description" original="DDP - Delivered Duty Paid">DDP - Impuesto Despacho Pagado</value>
+  <value column="Description" original="DDP - Delivered Duty Paid">DDP - Impuesto de despacho pagado.</value>
  </row>
  <row id="200097" trl="Y">
   <value column="Name" original="DDU - Delivered Duty Unpaid (FedEx)">DDU - Impuesto Despacho no Pagado</value>
-  <value column="Description" original="DDU - Delivered Duty Unpaid">DDU - Impuesto Despacho No Pagado</value>
+  <value column="Description" original="DDU - Delivered Duty Unpaid">DDU - Impuesto de despacho no pagado.</value>
  </row>
  <row id="200098" trl="Y">
   <value column="Name" original="DEQ - Delivered Ex Quay">DEQ - Despachado en Muelle</value>
@@ -5166,23 +5166,23 @@
  </row>
  <row id="200100" trl="Y">
   <value column="Name" original="Domestic FOB Destination">FOB Nacional en Destino</value>
-  <value column="Description" original="Domestic FOB Destination">Destino Doméstico FOB</value>
+  <value column="Description" original="Domestic FOB Destination">FOB en destino nacional.</value>
  </row>
  <row id="200101" trl="Y">
-  <value column="Name" original="EXW - Ex Works (FedEx)">EXW - en Fábrica (FedEx)</value>
-  <value column="Description" original="EXW-Ex Works">EXW-En Fábrica</value>
+  <value column="Name" original="EXW - Ex Works (FedEx)">EXW - En Fábrica (FedEx)</value>
+  <value column="Description" original="EXW-Ex Works">EXW - En fábrica.</value>
  </row>
  <row id="200102" trl="Y">
   <value column="Name" original="FAS - Free Alongside Ship">FAS - Libre al Costado del Buque</value>
-  <value column="Description" original="FAS - Free Alongside Ship (sea shipments only)">FAS - Libre al Costado del Buque (solo para despachos marítimos)</value>
+  <value column="Description" original="FAS - Free Alongside Ship (sea shipments only)">FAS - Libre al costado del buque (solo para despachos marítimos).</value>
  </row>
  <row id="200103" trl="Y">
-  <value column="Name" original="FCA - Free Carrier (FedEx)">FCA - Free Carrier</value>
-  <value column="Description" original="FCA - Free Carrier">FCA - Franco Transportista</value>
+  <value column="Name" original="FCA - Free Carrier (FedEx)">FCA - Franco Transportista</value>
+  <value column="Description" original="FCA - Free Carrier">FCA - Franco transportista.</value>
  </row>
  <row id="200104" trl="Y">
-  <value column="Name" original="FOB - Free on Board (FedEx)">FOB - Free on Board</value>
-  <value column="Description" original="FOB - Free on Board (sea shipments only)">FOB - Free on Board (solo para despachos marítimos)</value>
+  <value column="Name" original="FOB - Free on Board (FedEx)">FOB - Franco a Bordo</value>
+  <value column="Description" original="FOB - Free on Board (sea shipments only)">FOB - Franco a bordo (solo para despachos marítimos).</value>
  </row>
  <row id="200105" trl="Y">
   <value column="Name" original="Adult">Adulto</value>
@@ -5242,7 +5242,7 @@
  </row>
  <row id="200119" trl="Y">
   <value column="Name" original="Info">Información</value>
-  <value column="Description" original="Info Window">Ventana Info</value>
+  <value column="Description" original="Info Window">Ventana de información.</value>
  </row>
  <row id="200126" trl="Y">
   <value column="Name" original="Tab">Pestaña</value>
@@ -5297,7 +5297,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="200140" trl="Y">
-  <value column="Name" original="Fixed Assets Disposal">Desechar Activos Fijos</value>
+  <value column="Name" original="Fixed Assets Disposal">Dar de Baja Activos Fijos</value>
   <value column="Description" original=""/>
  </row>
  <row id="200141" trl="Y">
@@ -5325,7 +5325,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="200147" trl="Y">
-  <value column="Name" original="Number">Número</value>
+  <value column="Name" original="Number">Nº</value>
   <value column="Description" original=""/>
  </row>
  <row id="200148" trl="Y">
@@ -5338,11 +5338,11 @@
  </row>
  <row id="200155" trl="Y">
   <value column="Name" original="Cost Adjustment">Ajuste Costo</value>
-  <value column="Description" original="Inventory Cost Adjustment">Ajuste Costo Inventario</value>
+  <value column="Description" original="Inventory Cost Adjustment">Ajuste Costo Inventario.</value>
  </row>
  <row id="200156" trl="Y">
   <value column="Name" original="Until Acknowledge">Hasta Acuse Recibo</value>
-  <value column="Description" original="Repeat it until the message has been acknowledged">Repetir el mensaje hasta que se acuse recibo</value>
+  <value column="Description" original="Repeat it until the message has been acknowledged">Repetir el mensaje hasta que se acuse recibo.</value>
  </row>
  <row id="200157" trl="Y">
   <value column="Name" original="Until Expiration or Acknowledge">Hasta Expiración o Acuse Recibo</value>
@@ -5398,15 +5398,15 @@
  </row>
  <row id="200185" trl="Y">
   <value column="Name" original="Button">Botón</value>
-  <value column="Description" original="Display as button">Desplegar como botón</value>
+  <value column="Description" original="Display as button">Desplegar como botón.</value>
  </row>
  <row id="200186" trl="Y">
   <value column="Name" original="Menu">Menú</value>
-  <value column="Description" original="Display as menu on a gear button">Desplegar como un menú en un botón de proceso</value>
+  <value column="Description" original="Display as menu on a gear button">Desplegar como menú en un botón de proceso.</value>
  </row>
  <row id="200187" trl="Y">
   <value column="Name" original="List">Lista</value>
-  <value column="Description" original="Display as list">Desplegar como lista</value>
+  <value column="Description" original="Display as list">Desplegar como lista.</value>
  </row>
  <row id="200188" trl="Y">
   <value column="Name" original="Window">Ventana</value>
@@ -5426,7 +5426,7 @@
  </row>
  <row id="200261" trl="Y">
   <value column="Name" original="User Info">Información del Usuario</value>
-  <value column="Description" original="Show a info window">Mostrar una ventana de información</value>
+  <value column="Description" original="Show a info window">Mostrar una ventana de información.</value>
  </row>
  <row id="200278" trl="Y">
   <value column="Name" original="Model Cascade">Cascada en el Modelo</value>
@@ -5462,7 +5462,7 @@
  </row>
  <row id="200310" trl="Y">
   <value column="Name" original="Custom Table">Tabla Personalizada</value>
-  <value column="Description" original="Custom Table">Tabla Personalizada</value>
+  <value column="Description" original="Custom Table">Tabla Personalizada.</value>
  </row>
  <row id="200318" trl="Y">
   <value column="Name" original="Detail">Detalle</value>
@@ -5486,7 +5486,7 @@
  </row>
  <row id="200352" trl="Y">
   <value column="Name" original="Reference">Referencia</value>
-  <value column="Description" original="Reference">Referencia</value>
+  <value column="Description" original="Reference">Referencia.</value>
  </row>
  <row id="200356" trl="Y">
   <value column="Name" original="SQL Mandatory">SQL Obligatorio</value>
@@ -5510,7 +5510,7 @@
  </row>
  <row id="200376" trl="Y">
   <value column="Name" original="Manual">Manual</value>
-  <value column="Description" original="Manual List">Lista Manual</value>
+  <value column="Description" original="Manual List">Lista manual.</value>
  </row>
  <row id="200396" trl="Y">
   <value column="Name" original="QR Code">Código QR</value>
@@ -5548,7 +5548,7 @@
   <value column="Name" original="Deferred">Diferido</value>
   <value column="Description" original=""/>
  </row>
- <row id="200457" trl="N">
+ <row id="200457" trl="Y">
   <value column="Name" original="WebUI">WebUI</value>
   <value column="Description" original=""/>
  </row>
@@ -5564,7 +5564,7 @@
   <value column="Name" original="Mobile">Móvil</value>
   <value column="Description" original=""/>
  </row>
- <row id="200461" trl="N">
+ <row id="200461" trl="Y">
   <value column="Name" original="Swing">Swing</value>
   <value column="Description" original=""/>
  </row>
@@ -5600,25 +5600,25 @@
   <value column="Name" original="Activate">Activar</value>
   <value column="Description" original=""/>
  </row>
- <row id="200470" trl="N">
+ <row id="200470" trl="Y">
   <value column="Name" original="PDF">PDF</value>
   <value column="Description" original=""/>
  </row>
- <row id="200471" trl="N">
+ <row id="200471" trl="Y">
   <value column="Name" original="HTML">HTML</value>
   <value column="Description" original=""/>
  </row>
- <row id="200472" trl="N">
+ <row id="200472" trl="Y">
   <value column="Name" original="XLS">Excel</value>
   <value column="Description" original=""/>
  </row>
- <row id="200473" trl="N">
+ <row id="200473" trl="Y">
   <value column="Name" original="CSV">CSV</value>
   <value column="Description" original=""/>
  </row>
  <row id="200474" trl="Y">
   <value column="Name" original="Default">Predeterminado</value>
-  <value column="Description" original="Use what is defined on the Sysconfig key">Utilizar lo definido en la clave de SysConfig</value>
+  <value column="Description" original="Use what is defined on the Sysconfig key">Utilizar lo definido en la clave de SysConfig.</value>
  </row>
  <row id="200475" trl="Y">
   <value column="Name" original="Always in Grid View">Siempre en Vista de Tabla</value>
@@ -5656,7 +5656,7 @@
   <value column="Name" original="Blank line">Línea en Blanco</value>
   <value column="Description" original=""/>
  </row>
- <row id="200491" trl="N">
+ <row id="200491" trl="Y">
   <value column="Name" original="XLSX">XLSX</value>
   <value column="Description" original=""/>
  </row>
@@ -5680,7 +5680,7 @@
   <value column="Name" original="Export">Exportar</value>
   <value column="Description" original=""/>
  </row>
- <row id="200497" trl="N">
+ <row id="200497" trl="Y">
   <value column="Name" original="OAuth2">OAuth2</value>
   <value column="Description" original=""/>
  </row>
@@ -5693,7 +5693,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="200500" trl="Y">
-  <value column="Name" original="EMail">Correo Electrónico</value>
+  <value column="Name" original="EMail">EMail</value>
   <value column="Description" original=""/>
  </row>
  <row id="200501" trl="Y">
@@ -5708,7 +5708,7 @@
   <value column="Name" original="Storage">Almacenamiento</value>
   <value column="Description" original=""/>
  </row>
- <row id="200504" trl="N">
+ <row id="200504" trl="Y">
   <value column="Name" original="Script">Script</value>
   <value column="Description" original=""/>
  </row>
@@ -5721,11 +5721,11 @@
   <value column="Description" original=""/>
  </row>
  <row id="200507" trl="Y">
-  <value column="Name" original="Time-Based One-Time Password">Contraseña de un solo Uso Basada en Tiempo</value>
+  <value column="Name" original="Time-Based One-Time Password">Contraseña de un Solo Uso Basada en Tiempo</value>
   <value column="Description" original=""/>
  </row>
  <row id="200508" trl="Y">
-  <value column="Name" original="EMail">Correo Electrónico</value>
+  <value column="Name" original="EMail">EMail</value>
   <value column="Description" original=""/>
  </row>
  <row id="200510" trl="Y">
@@ -5748,11 +5748,11 @@
   <value column="Name" original="System">Sistema</value>
   <value column="Description" original=""/>
  </row>
- <row id="200515" trl="N">
-  <value column="Name" original="Ntp">Ntp</value>
+ <row id="200515" trl="Y">
+  <value column="Name" original="Ntp">NTP</value>
   <value column="Description" original=""/>
  </row>
- <row id="200516" trl="N">
+ <row id="200516" trl="Y">
   <value column="Name" original="No">No</value>
   <value column="Description" original=""/>
  </row>
@@ -5764,12 +5764,12 @@
   <value column="Name" original="All Adjustment Periods">Todos los Períodos de Ajuste</value>
   <value column="Description" original=""/>
  </row>
- <row id="200519" trl="N">
+ <row id="200519" trl="Y">
   <value column="Name" original="Script JSR223">Script JSR223</value>
   <value column="Description" original=""/>
  </row>
- <row id="200521" trl="N">
-  <value column="Name" original="Shell Script">Shell Script</value>
+ <row id="200521" trl="Y">
+  <value column="Name" original="Shell Script">Script de Shell</value>
   <value column="Description" original=""/>
  </row>
  <row id="200528" trl="Y">
@@ -5797,7 +5797,7 @@
   <value column="Description" original=""/>
  </row>
  <row id="200565" trl="Y">
-  <value column="Name" original="After">Después</value>
+  <value column="Name" original="After">Bajas de Activos Fijos</value>
   <value column="Description" original=""/>
  </row>
  <row id="200566" trl="Y">
@@ -5894,7 +5894,7 @@
  </row>
  <row id="200626" trl="Y">
   <value column="Name" original="No">No</value>
-  <value column="Description" original="No Inactive Records">Sin Registros Inactivos</value>
+  <value column="Description" original="No Inactive Records">Sin registros inactivos.</value>
  </row>
  <row id="200627" trl="Y">
   <value column="Name" original="Yes">Sí</value>
@@ -5966,9 +5966,9 @@
  </row>
  <row id="200648" trl="Y">
   <value column="Name" original="Yes">Sí</value>
-  <value column="Description" original="Allow concurrent execution">Permitir Ejecución Simultánea</value>
+  <value column="Description" original="Allow concurrent execution">Permitir la ejecución simultánea.</value>
  </row>
- <row id="200656" trl="N">
+ <row id="200656" trl="Y">
   <value column="Name" original="OpenID Connect">OpenID Connect</value>
   <value column="Description" original=""/>
  </row>
@@ -5986,43 +5986,43 @@
  </row>
  <row id="200692" trl="Y">
   <value column="Name" original="Charge">Concepto</value>
-  <value column="Description" original="Additional document charges">Conceptos adicionales del documento</value>
+  <value column="Description" original="Additional document charges">Conceptos adicionales del documento.</value>
  </row>
  <row id="200693" trl="Y">
   <value column="Name" original="Asset">Activo</value>
-  <value column="Description" original="Asset used internally or by customers">Activo utilizado internamente o por clientes</value>
+  <value column="Description" original="Asset used internally or by customers">Activo utilizado internamente o por clientes.</value>
  </row>
  <row id="200694" trl="Y">
   <value column="Name" original="Warehouse">Depósito</value>
-  <value column="Description" original="Storage Warehouse and Service Point">Depósito y Punto de Servicio</value>
+  <value column="Description" original="Storage Warehouse and Service Point">Depósito y punto de servicio.</value>
  </row>
  <row id="200695" trl="Y">
   <value column="Name" original="Employee">Empleado</value>
-  <value column="Description" original=" Business Partner is an employee"> El Socio Comercial es un empleado</value>
+  <value column="Description" original=" Business Partner is an employee">El Socio Comercial es un empleado.</value>
  </row>
  <row id="200696" trl="Y">
   <value column="Name" original="Department">Departamento</value>
-  <value column="Description" original="Department">Departamento</value>
+  <value column="Description" original="Department">Departamento.</value>
  </row>
  <row id="200697" trl="Y">
   <value column="Name" original="Cost Center">Centro de Costos</value>
-  <value column="Description" original="Cost Center">Centro de Costos</value>
+  <value column="Description" original="Cost Center">Centro de Costos.</value>
  </row>
  <row id="200698" trl="Y">
   <value column="Name" original="Custom Field 1">Campo Personalizado 1</value>
-  <value column="Description" original="Custom Field 1">Campo Personalizado 1</value>
+  <value column="Description" original="Custom Field 1">Campo Personalizado 1.</value>
  </row>
  <row id="200699" trl="Y">
   <value column="Name" original="Custom Field 2">Campo Personalizado 2</value>
-  <value column="Description" original="Custom Field 2">Campo Personalizado 2</value>
+  <value column="Description" original="Custom Field 2">Campo Personalizado 2.</value>
  </row>
  <row id="200700" trl="Y">
   <value column="Name" original="Custom Field 3">Campo Personalizado 3</value>
-  <value column="Description" original="Custom Field 3">Campo Personalizado 3</value>
+  <value column="Description" original="Custom Field 3">Campo Personalizado 3.</value>
  </row>
  <row id="200701" trl="Y">
   <value column="Name" original="Custom Field 4">Campo Personalizado 4</value>
-  <value column="Description" original="Custom Field 4">Campo Personalizado 4</value>
+  <value column="Description" original="Custom Field 4">Campo Personalizado 4.</value>
  </row>
  <row id="200703" trl="Y">
   <value column="Name" original="Chosen Multiple Selection List">Lista de Selección Múltiple</value>
@@ -6032,11 +6032,11 @@
   <value column="Name" original="Comma-separated values (CSV)">Valores Separados por Comas (CSV)</value>
   <value column="Description" original=""/>
  </row>
- <row id="200705" trl="N">
+ <row id="200705" trl="Y">
   <value column="Name" original="XLS">XLS</value>
   <value column="Description" original=""/>
  </row>
- <row id="200706" trl="N">
+ <row id="200706" trl="Y">
   <value column="Name" original="Excel (XLS/XLSX)">Excel (XLS/XLSX)</value>
   <value column="Description" original=""/>
  </row>
@@ -6074,7 +6074,7 @@
  </row>
  <row id="200724" trl="Y">
   <value column="Name" original="Database with Large Object Support">Base de Datos con Soporte de Objetos Grandes</value>
-  <value column="Description" original="Use blob for storage of big file and with lazy loading support">Utilizar BLOB para almacenar archivos grandes con soporte de carga diferida</value>
+  <value column="Description" original="Use blob for storage of big file and with lazy loading support">Utilizar BLOB para almacenar archivos grandes con soporte de carga diferida.</value>
  </row>
  <row id="200732" trl="Y">
   <value column="Name" original="None">Ninguno</value>
@@ -6092,15 +6092,15 @@
   <value column="Name" original="List in ZIP file">Lista en Archivo ZIP</value>
   <value column="Description" original=""/>
  </row>
- <row id="200739" trl="N">
+ <row id="200739" trl="Y">
   <value column="Name" original="SHA-512">SHA-512</value>
   <value column="Description" original=""/>
  </row>
- <row id="200740" trl="N">
+ <row id="200740" trl="Y">
   <value column="Name" original="PBKDF2">PBKDF2</value>
   <value column="Description" original=""/>
  </row>
- <row id="200741" trl="N">
+ <row id="200741" trl="Y">
   <value column="Name" original="Argon2">Argon2</value>
   <value column="Description" original=""/>
  </row>
@@ -6116,15 +6116,15 @@
   <value column="Name" original="Unknown">Desconocido</value>
   <value column="Description" original=""/>
  </row>
- <row id="200770" trl="N">
+ <row id="200770" trl="Y">
   <value column="Name" original="XML">XML</value>
   <value column="Description" original=""/>
  </row>
- <row id="200771" trl="N">
+ <row id="200771" trl="Y">
   <value column="Name" original="JSON">JSON</value>
   <value column="Description" original=""/>
  </row>
- <row id="200772" trl="N">
+ <row id="200772" trl="Y">
   <value column="Name" original="YAML">YAML</value>
   <value column="Description" original=""/>
  </row>

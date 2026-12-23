@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!--iDempiere(r) Release 13_2026-03-09 -Smart Suite ERP, CRM and SCM- (c) 1999-2026 iDempiere(r); Implementation: iDempiere - by nube ERP--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="es_PY" table="AD_FieldGroup">
+<!--iDempiere(r) Release 13_2026-03-09 -Smart Suite ERP, CRM and SCM- (c) 1999-2026 iDempiere(r); Implementation: iDempiere - nube ERP (tm)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="es_PY" table="AD_FieldGroup">
  <row id="101" trl="Y">
   <value column="Name" original="Status">Estado</value>
  </row>
@@ -7,7 +7,7 @@
   <value column="Name" original="Quantities">Cantidades</value>
  </row>
  <row id="103" trl="Y">
-  <value column="Name" original="Amounts">Totales</value>
+  <value column="Name" original="Amounts">Importes</value>
  </row>
  <row id="104" trl="Y">
   <value column="Name" original="Reference">Referencia</value>
@@ -25,16 +25,16 @@
   <value column="Name" original="Warehouse">Depósito</value>
  </row>
  <row id="109" trl="Y">
-  <value column="Name" original="Bank Accounts">Cuentas Banco/Caja</value>
+  <value column="Name" original="Bank Accounts">Cuentas Bancarias</value>
  </row>
  <row id="110" trl="Y">
-  <value column="Name" original="Cash Book Accounts">Cuentas Caja PDV</value>
+  <value column="Name" original="Cash Book Accounts">Cuentas del Libro de Caja</value>
  </row>
  <row id="111" trl="Y">
-  <value column="Name" original="Tax Accounts">Cuentas Impuesto</value>
+  <value column="Name" original="Tax Accounts">Cuentas de Impuestos</value>
  </row>
  <row id="112" trl="Y">
-  <value column="Name" original="Project Accounts">Cuentas Proyecto</value>
+  <value column="Name" original="Project Accounts">Cuentas de Proyecto</value>
  </row>
  <row id="113" trl="Y">
   <value column="Name" original="General">General</value>
@@ -70,7 +70,7 @@
   <value column="Name" original="Common">Común</value>
  </row>
  <row id="124" trl="Y">
-  <value column="Name" original="Shipment">Entrega</value>
+  <value column="Name" original="Shipment">entrega</value>
  </row>
  <row id="125" trl="Y">
   <value column="Name" original="Document">Documento</value>
@@ -94,7 +94,7 @@
   <value column="Name" original="Invoicing">Facturación</value>
  </row>
  <row id="132" trl="Y">
-  <value column="Name" original="Only ..">Sólo ..</value>
+  <value column="Name" original="Only ..">Solo ..</value>
  </row>
  <row id="133" trl="Y">
   <value column="Name" original="Selection">Selección</value>
@@ -106,7 +106,7 @@
   <value column="Name" original="Access">Acceso</value>
  </row>
  <row id="50000" trl="Y">
-  <value column="Name" original="Allow Info In Role">Permitir Información en Rol</value>
+  <value column="Name" original="Allow Info In Role">Permitir Información en el Rol</value>
  </row>
  <row id="50001" trl="Y">
   <value column="Name" original="Accounts">Cuentas</value>
@@ -136,7 +136,7 @@
   <value column="Name" original="Database">Base de Datos</value>
  </row>
  <row id="50010" trl="Y">
-  <value column="Name" original="Manufacturing Accounts">Cuentas Manufactura</value>
+  <value column="Name" original="Manufacturing Accounts">Cuentas de Manufactura</value>
  </row>
  <row id="50012" trl="Y">
   <value column="Name" original="Logo">Logo</value>
@@ -163,46 +163,46 @@
   <value column="Name" original="Web Position">Posición Web</value>
  </row>
  <row id="200003" trl="Y">
-  <value column="Name" original="User Locking">Bloqueo Usuario</value>
+  <value column="Name" original="User Locking">Bloqueo de Usuario</value>
  </row>
  <row id="200004" trl="Y">
-  <value column="Name" original="Overwritten From Column">Sobreescribe de Columna</value>
+  <value column="Name" original="Overwritten From Column">Sobrescritura de Valores de Columna</value>
  </row>
  <row id="200005" trl="Y">
-  <value column="Name" original="Customer Information">Información Cliente</value>
+  <value column="Name" original="Customer Information">Información del Cliente</value>
  </row>
  <row id="200006" trl="Y">
-  <value column="Name" original="Vendor Information">Información Proveedor</value>
+  <value column="Name" original="Vendor Information">Información del Proveedor</value>
  </row>
  <row id="200007" trl="Y">
-  <value column="Name" original="Sales Information">Información Ventas</value>
+  <value column="Name" original="Sales Information">Información de Ventas</value>
  </row>
  <row id="200008" trl="Y">
   <value column="Name" original="Document Preferences">Preferencias de Documentos</value>
  </row>
  <row id="200009" trl="Y">
-  <value column="Name" original="Charge Account">Cuenta Concepto</value>
+  <value column="Name" original="Charge Account">Cuenta de Cargo</value>
  </row>
  <row id="200010" trl="Y">
-  <value column="Name" original="Business Partner Accounts">Cuentas Socio Comercial</value>
+  <value column="Name" original="Business Partner Accounts">Cuentas de Socios Comerciales</value>
  </row>
  <row id="200011" trl="Y">
-  <value column="Name" original="Product Accounts">Cuentas Producto</value>
+  <value column="Name" original="Product Accounts">Cuentas de Producto</value>
  </row>
  <row id="200012" trl="Y">
-  <value column="Name" original="Warehouse Accounts">Cuentas Depósito</value>
+  <value column="Name" original="Warehouse Accounts">Cuentas de Depósito</value>
  </row>
  <row id="200013" trl="Y">
-  <value column="Name" original="Product Category Accounts">Cuentas Categoría Producto</value>
+  <value column="Name" original="Product Category Accounts">Cuentas de Categoría de Producto</value>
  </row>
  <row id="200014" trl="Y">
-  <value column="Name" original="Business Partner Group Accounts">Cuentas Grupo de Socios Comerciales</value>
+  <value column="Name" original="Business Partner Group Accounts">Cuentas del Grupo de Socios Comerciales</value>
  </row>
  <row id="200015" trl="Y">
   <value column="Name" original="Technical">Técnico</value>
  </row>
  <row id="200016" trl="Y">
-  <value column="Name" original="Foreign Key">Llave Foránea</value>
+  <value column="Name" original="Foreign Key">Clave Foránea</value>
  </row>
  <row id="200018" trl="Y">
   <value column="Name" original="Background Job">Tarea en Segundo Plano</value>
@@ -211,15 +211,15 @@
   <value column="Name" original="Placeholders">Textos de Ejemplo</value>
  </row>
  <row id="200024" trl="Y">
-  <value column="Name" original="FROM BANK ACCOUNT">CUENTA BANCARIA DE ORIGEN</value>
+  <value column="Name" original="FROM BANK ACCOUNT">Cuenta Bancaria de Origen</value>
  </row>
  <row id="200025" trl="Y">
-  <value column="Name" original="TO BANK ACCOUNT">CUENTA BANCARIA DE DESTINO</value>
+  <value column="Name" original="TO BANK ACCOUNT">Cuenta Bancaria de Destino</value>
  </row>
  <row id="200027" trl="Y">
-  <value column="Name" original="EMail">Correo Electrónico</value>
+  <value column="Name" original="EMail">EMail</value>
  </row>
- <row id="200028" trl="N">
+ <row id="200028" trl="Y">
   <value column="Name" original="TOTP">TOTP</value>
  </row>
  <row id="200029" trl="Y">
@@ -229,7 +229,7 @@
   <value column="Name" original="Printing">Impresión</value>
  </row>
  <row id="200031" trl="Y">
-  <value column="Name" original="( None )">( Ninguno )</value>
+  <value column="Name" original="( None )">(Ninguno)</value>
  </row>
  <row id="200032" trl="Y">
   <value column="Name" original="Additional Dimensions">Dimensiones Adicionales</value>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!--iDempiere(r) Release 13_2026-03-09 -Smart Suite ERP, CRM and SCM- (c) 1999-2026 iDempiere(r); Implementation: iDempiere - by nube ERP--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="es_PY" table="AD_Reference">
+<!--iDempiere(r) Release 13_2026-03-09 -Smart Suite ERP, CRM and SCM- (c) 1999-2026 iDempiere(r); Implementation: iDempiere - nube ERP (tm)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="es_PY" table="AD_Reference">
  <row id="1" trl="Y">
   <value column="Name" original="AD_Reference Data Types">AD_Reference Data Types</value>
   <value column="Description" original="Data Type selection">Selección de tipo de datos</value>
@@ -407,17 +407,17 @@
  </row>
  <row id="151" trl="Y">
   <value column="Name" original="C_Order DeliveryRule">C_Order DeliveryRule</value>
-  <value column="Description" original="Delivery Rules list">Lista de Reglas de Envío</value>
+  <value column="Description" original="Delivery Rules list">Lista de Reglas de entrega</value>
   <value column="Help" original=""/>
  </row>
  <row id="152" trl="Y">
   <value column="Name" original="C_Order DeliveryViaRule">C_Order DeliveryViaRule</value>
-  <value column="Description" original="Delivery via Rule list">Lista de Reglas de vías de envío</value>
+  <value column="Description" original="Delivery via Rule list">Lista de Reglas de vías de entrega</value>
   <value column="Help" original=""/>
  </row>
  <row id="153" trl="Y">
   <value column="Name" original="C_Order FreightCostRule">C_Order FreightCostRule</value>
-  <value column="Description" original="Freight cost Rule list">Lista de reglas de costo de envío</value>
+  <value column="Description" original="Freight cost Rule list">Lista de reglas de costo de entrega</value>
   <value column="Help" original=""/>
  </row>
  <row id="154" trl="Y">
